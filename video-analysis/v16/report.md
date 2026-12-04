@@ -68,11 +68,18 @@ Units: pixels per frame measured at 270x480 (multiply by 4 for 1080x1920). Image
 
 Shots with >=15% push-in: **12**; with >=15% pull-out: **9**. Frames where the camera is scaling in: 55.3%, scaling out: 32.6%.
 
+**Crash zooms** (>=3 consecutive frames each scaling >=4% in one direction): **50** (28 in, 22 out) = 28.42 per minute.
+
 | metric | mean | sd | min | p10 | median | p90 | max |
 |---|---|---|---|---|---|---|---|
-| Total scale change per shot (x) | 6.594 | 22.456 | 0.101 | 0.264 | 1.115 | 6.201 | 115.949 |
-| Zoom speed per shot (|%/s|) | 27.712 | 25.145 | 1.7 | 5.76 | 26.8 | 43.48 | 125.4 |
-| Camera roll (|deg| per frame) | 0.531 | 4.229 | 0.0 | 0.004 | 0.055 | 0.792 | 122.653 |
+| Crash zoom length (frames) | 9.12 | 4.236 | 3.0 | 3.9 | 9.0 | 15.0 | 24.0 |
+| Crash zoom total scale (x) | 1.811 | 1.878 | 0.102 | 0.208 | 1.188 | 3.939 | 9.934 |
+
+| metric | mean | sd | min | p10 | median | p90 | max |
+|---|---|---|---|---|---|---|---|
+| Total scale change per shot (x) | 6.516 | 22.073 | 0.101 | 0.264 | 1.115 | 6.201 | 113.98 |
+| Zoom speed per shot (|%/s|) | 27.7 | 25.129 | 1.7 | 5.76 | 26.8 | 43.48 | 125.4 |
+| Camera roll (|deg| per frame) | 0.05 | 0.15 | 0.0 | 0.0 | 0.006 | 0.115 | 2.119 |
 | Tracking inlier fraction | 0.614 | 0.289 | 0.0 | 0.186 | 0.635 | 0.982 | 1.0 |
 
 ## 3. Light, contrast, shadow
@@ -196,35 +203,35 @@ Frames with visual weight in the centre third horizontally: **99.0%**
 
 | measure | value |
 |---|---|
-| Captions | 124 |
-| Words | 283 |
-| Words per minute | 161.3 |
-| Words per caption (mean) | 2.28 |
-| Caption on-screen time mean / median (s) | 0.739 / 0.667 |
-| Gap between captions (median s) | 0.084 |
-| Runtime covered by captions | 86.8% |
+| Captions | 126 |
+| Words | 284 |
+| Words per minute | 161.9 |
+| Words per caption (mean) | 2.25 |
+| Caption on-screen time mean / median (s) | 0.718 / 0.667 |
+| Gap between captions (median s) | 0.125 |
+| Runtime covered by captions | 85.7% |
 | First caption at (s) | 0.083 |
-| Sentences | 42 |
-| Words per sentence (mean) | 6.74 |
+| Sentences | 43 |
+| Words per sentence (mean) | 6.6 |
 | Questions / exclamations | 0 / 0 |
-| Numerals | 2 |
+| Numerals | 1 |
 | Caption height (px at 1080 wide, median) | 65.0 |
-| Caption centre (x%, y% of frame) | 49.9 / 80.05 |
-| Mean OCR confidence | 94.3 |
+| Caption centre (x%, y% of frame) | 49.9 / 80.1 |
+| Mean OCR confidence | 94.2 |
 | Captions under 75% OCR confidence | 2 |
 
 | words on screen at once | captions |
 |---|---|
-| 1 | 10 |
-| 2 | 75 |
-| 3 | 33 |
+| 1 | 12 |
+| 2 | 76 |
+| 3 | 32 |
 | 4 | 6 |
 | 5 | 0 |
 | 6 | 0 |
 
 ### Full script
 
-> Six men ride up to the farm and shoot a man dead. His eight year old son watches it happen. An old neighbor puts a revolver in the boy's hands. May an old man's curse rest on you if you don't avenge your father. The boy ts scared and furious. His dad's only crime. Speaking out against slavery. The gun is so heavy. He needs both hands. But he practices every day for years. At 15, he walks into an army ' fort. The soldiers laugh. Go home kid. He outshoot every one of them. The Colonel calls him Pistol Pete Now he goes hunting. Two of the killers are hiding ina cabin. The kid rides up slowly. One of them runs out to the porch and grabs a rifle. Too slow. Kid shoots first. The second one reaches for his gun and the kid drops him too. Two down, four to go. He rides for days to find the third one, but someone shot him the night before. For cheating at poker, the kid goes to the funeral anyway, make sure. Three down. Next are two brothers. He calls them outside. Both draw at once. Both drop five down, one left. The last one runs far out west. Years later, the kid walks into his saloon. The killer laughs with two gunmen at his side. You came all this way to die, kid. Five shots. Three men hit the floor. The kid 15 bleeding, but he's still standing. All six are dead. Years later, a college makes the old gunfighter its mascot. Today, millions cheer for Pistol Pete at Oklahoma State games. Almost none. No. were bought to bury his father's killers.
+> Six men ride up to the farm and shoot a man dead. His eight year old son watches it happen. An old neighbor puts a revolver in the boy's hands. May an old man's curse rest on you if you don't avenge your father. The boy is scared and furious. His dad's only crime. Speaking out against slavery. The gun is so heavy. He needs both hands. But he practices every day for years. At 15, he walks info an army fort. The soldiers laugh. Go home kid. He outshoot every one of them. The Colonel calls him Pistol Pete. Now he goes hunting. Two of the killers are hiding ina cabin. The kid rides up slowly. One of them runs out to the porch and grabs a rifle. Too slow. Kid shoots first. The second one reaches for his gun and the kid drops him too. Two down, four to go. He rides for days to find the third one, but someone shot him the night before. For cheating at poker, the kid goes to the funeral anyway, just make sure. Three down. Next are two brothers. He calls them outside. Both draw at once. Both drop five down, one left. The last one runs far out west. Years later, the kid walks into his saloon. The killer laughs with gunmen at his side. You came all this way to die, kid. Five shots. Three men hit the floor. The kid 1s bleeding, but he's still standing. All six are dead. Years later, a college makes the old gunfighter its mascot. Today, millions cheer for Pistol Pete at Oklahoma State games. Almost none. No. Those guns were bought to bury his father's killers.
 
 ## 8. Pacing curve (runtime split into 10 equal slices)
 
@@ -232,14 +239,14 @@ Frames with visual weight in the centre third horizontally: **99.0%**
 |---|---|---|---|---|---|---|---|
 | 1 | 0.0-10.6 | 2 | 187.6 | 4.069 | 83.2 | 108.6 | -18.67 |
 | 2 | 10.6-21.1 | 3 | 142.1 | 3.18 | 117.5 | 92.0 | -19.17 |
-| 3 | 21.1-31.7 | 5 | 153.5 | 3.865 | 118.9 | 110.7 | -19.47 |
+| 3 | 21.1-31.7 | 5 | 147.8 | 3.865 | 118.9 | 110.7 | -19.47 |
 | 4 | 31.7-42.2 | 1 | 159.2 | 3.99 | 105.7 | 131.2 | -20.09 |
 | 5 | 42.2-52.8 | 2 | 181.9 | 4.052 | 76.2 | 128.6 | -18.85 |
 | 6 | 52.8-63.3 | 3 | 193.3 | 4.081 | 85.4 | 133.5 | -18.77 |
-| 7 | 63.3-73.9 | 3 | 130.8 | 3.777 | 139.9 | 107.7 | -20.25 |
-| 8 | 73.9-84.4 | 2 | 181.9 | 3.443 | 89.8 | 121.9 | -18.03 |
+| 7 | 63.3-73.9 | 3 | 136.4 | 3.777 | 139.9 | 107.7 | -20.25 |
+| 8 | 73.9-84.4 | 2 | 176.2 | 3.443 | 89.8 | 121.9 | -18.03 |
 | 9 | 84.4-95.0 | 2 | 153.5 | 3.298 | 98.9 | 109.3 | -21.02 |
-| 10 | 95.0-105.5 | 2 | 125.1 | 4.221 | 106.9 | 136.0 | -18.58 |
+| 10 | 95.0-105.5 | 2 | 136.4 | 4.221 | 106.9 | 136.0 | -18.58 |
 
 **First 3 seconds:** 1 shot(s), 12 words, mean motion 4.556. First sentence: "Six men ride up to the farm and shoot a man dead." (first full stop at 3.667 s).
 
@@ -247,28 +254,28 @@ Frames with visual weight in the centre third horizontally: **99.0%**
 
 | # | time (s) | dur | in | camera move (measured) | scale x | image shift x/y % | shot size | angle | subject / props | setting / light | narration over shot |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 0.00-9.88 | 9.875 | START | push-in | 115.949 | -37.4/14.6 | MS | eye | boy hands to face, watching | dark barn doorway | Six men ride up to the farm and shoot a man dead. His eight year old son watches it happen. An old neighbor puts a revolver in the boy's hands. |
+| 1 | 0.00-9.88 | 9.875 | START | push-in | 113.98 | -37.4/14.6 | MS | eye | boy hands to face, watching | dark barn doorway | Six men ride up to the farm and shoot a man dead. His eight year old son watches it happen. An old neighbor puts a revolver in the boy's hands. |
 | 2 | 10.08-12.96 | 2.875 | ZOOM | push-in | 1.978 | 15.7/6.2 | CU | low | dying father (hat, overalls) | sunset | May an old man's curse rest on you if you don't |
-| 3 | 13.08-13.96 | 0.875 | CUT | pull-out | 0.593 | 29.0/-6.2 | WS | high | father lying shot, killer walking off | ranch yard, dusk | avenge your father. |
-| 4 | 14.08-17.04 | 2.958 | CUT | push-in | 2.577 | -3.7/4.8 | MS | low | boy holding revolver toward camera | barn | The boy ts scared and furious. |
+| 3 | 13.08-13.96 | 0.875 | CUT | pull-out | 0.593 | 29.0/-6.2 | WS | high | father lying shot, killer walking off | ranch yard, dusk | avenge |
+| 4 | 14.08-17.04 | 2.958 | CUT | push-in | 2.577 | -3.7/4.8 | MS | low | boy holding revolver toward camera | barn | The boy is scared and furious. |
 | 5 | 17.08-21.00 | 3.917 | CUT | pull-out | 0.607 | -2.3/-1.7 | WS | eye | crowd at outdoor trial, man on stand | town, day | His dad's only crime. Speaking out against slavery. |
 | 6 | 21.54-26.12 | 4.583 | ZOOM | pull-out | 0.236 | -5.1/-19.4 | MS | eye | boy gripping pistol in both hands | sunset | The gun is so heavy. He needs both hands. But he practices every day |
 | 7 | 26.17-26.58 | 0.417 | MATCH | pan/truck camera-left | 1.033 | 20.7/3.6 | WS | eye | young man shooting bottles | night |  |
 | 8 | 26.62-26.92 | 0.292 | MATCH | static camera, subject motion | 1.016 | -0.8/4.6 | WS | eye | man practising shooting at fence | prairie, day |  |
 | 9 | 26.96-27.25 | 0.292 | MATCH | static camera, subject motion | 0.995 | -1.5/5.0 | WS | eye | man shooting at dusk | prairie, dusk | for years. |
-| 10 | 27.29-36.08 | 8.792 | MATCH | push-in | 1.333 | -14.6/17.6 | MS | eye | man among soldiers in gateway | fort, moon | At 15, he walks into an army ' fort. The soldiers laugh. Go home kid. He outshoot every one of them. |
-| 11 | 36.12-42.79 | 6.667 | CUT | push-in | 3.667 | -19.3/8.5 | CU | low | grown man, cold stare, hat | blue sky | The Colonel calls him Pistol Pete Now he goes hunting. Two of the killers are hiding ina cabin. The kid |
+| 10 | 27.29-36.08 | 8.792 | MATCH | push-in | 1.333 | -14.6/17.6 | MS | eye | man among soldiers in gateway | fort, moon | At 15, he walks info an army fort. The soldiers laugh. Go home kid. He outshoot every one of them. |
+| 11 | 36.12-42.79 | 6.667 | CUT | push-in | 3.667 | -19.3/8.5 | CU | low | grown man, cold stare, hat | blue sky | The Colonel calls him Pistol Pete. Now he goes hunting. Two of the killers are hiding ina cabin. The kid |
 | 12 | 42.92-48.83 | 5.917 | CUT | push-in | 5.167 | -3.0/65.6 | MS | low | outlaw with rifle | cabin, orange | rides up slowly. One of them runs out to the porch and grabs a rifle. Too slow. |
 | 13 | 49.17-53.00 | 3.833 | WIPE | pull-out | 0.146 | -26.7/42.4 | WS | eye | man in doorway, body on floor | cabin, backlit | The second one reaches for his gun and the kid drops him too. |
 | 14 | 53.04-54.92 | 1.875 | CUT | static / subtle drift | 1.115 | -0.6/-0.6 | MS | low | man holding smoking pistol | forest | Two down, |
 | 15 | 54.96-57.33 | 2.375 | CUT | push-in | 6.891 | -12.9/34.2 | WS | eye | man riding horse | sunset prairie | four to go. He rides for days |
 | 16 | 57.62-63.21 | 5.583 | ZOOM | pull-out | 0.101 | -55.0/23.9 | MS | eye | figure slumped over | orange interior | the third one, but someone shot him the night before. For cheating at poker, the kid goes to the funeral |
-| 17 | 63.33-68.67 | 5.333 | WHIP | push-in | 1.525 | -111.2/20.2 | WS | back | man in street, "three down" | western town | anyway, make sure. Three down. Next are two brothers. He calls them |
+| 17 | 63.33-68.67 | 5.333 | WHIP | push-in | 1.525 | -111.2/20.2 | WS | back | man in street, "three down" | western town | anyway, just make sure. Three down. Next are two brothers. He calls them |
 | 18 | 68.71-71.50 | 2.792 | CUT | pull-out | 0.736 | 7.5/-7.6 | WS | eye | two men outside saloon | western street | outside. Both draw at once. Both drop |
 | 19 | 71.79-73.96 | 2.167 | WHIP | push-in | 2.112 | -7.5/9.6 | MCU | low | man in blue shirt | sky | five down, one left. |
 | 20 | 74.00-76.62 | 2.625 | CUT | pull-out | 0.305 | -100.6/-19.5 | MS | eye | last outlaw fleeing on horse | sunset | The last one runs far out west. |
-| 21 | 76.75-84.79 | 8.042 | DISSOLVE | push-in | 11.239 | 0.7/-16.7 | MS | eye | killer laughing at poker table | saloon, chandelier | Years later, the kid walks into his saloon. The killer laughs with two gunmen at his side. You came all this way to die, kid. |
-| 22 | 85.00-91.00 | 6.0 | ZOOM | push-in | 1.799 | 112.4/5.2 | MS | eye | man in long coat, smoke | saloon | Five shots. Three men hit the floor. The kid 15 bleeding, but he's still standing. |
+| 21 | 76.75-84.79 | 8.042 | DISSOLVE | push-in | 11.239 | 0.7/-16.7 | MS | eye | killer laughing at poker table | saloon, chandelier | Years later, the kid walks into his saloon. The killer laughs with gunmen at his side. You came all this way to die, kid. |
+| 22 | 85.00-91.00 | 6.0 | ZOOM | push-in | 1.799 | 112.4/5.2 | MS | eye | man in long coat, smoke | saloon | Five shots. Three men hit the floor. The kid 1s bleeding, but he's still standing. |
 | 23 | 91.04-94.96 | 3.917 | CUT | push-in | 2.78 | -10.1/23.5 | MS | eye | man shaking hands with rich man | street, years later | All six are dead. Years later, a college makes the old gunfighter |
 | 24 | 95.17-97.25 | 2.083 | WIPE | pull-out | 0.567 | -11.0/-0.0 | MS | low | cartoon cowboy mascot, pistols up | stadium floodlights | its mascot. Today, millions |
-| 25 | 97.38-105.54 | 8.167 | WHIP | pull-out | 0.395 | -119.9/7.2 | MS | eye | mascot, pistols forward | stadium night | cheer for Pistol Pete at Oklahoma State games. Almost none. No. were bought to bury his father's killers. |
+| 25 | 97.38-105.54 | 8.167 | WHIP | pull-out | 0.395 | -119.9/7.2 | MS | eye | mascot, pistols forward | stadium night | cheer for Pistol Pete at Oklahoma State games. Almost none. No. Those guns were bought to bury his father's killers. |

@@ -69,11 +69,18 @@ Units: pixels per frame measured at 270x480 (multiply by 4 for 1080x1920). Image
 
 Shots with >=15% push-in: **15**; with >=15% pull-out: **5**. Frames where the camera is scaling in: 55.4%, scaling out: 23.7%.
 
+**Crash zooms** (>=3 consecutive frames each scaling >=4% in one direction): **22** (15 in, 7 out) = 15.46 per minute.
+
+| metric | mean | sd | min | p10 | median | p90 | max |
+|---|---|---|---|---|---|---|---|
+| Crash zoom length (frames) | 12.0 | 5.776 | 3.0 | 3.3 | 11.5 | 19.0 | 22.0 |
+| Crash zoom total scale (x) | 2.54 | 1.933 | 0.265 | 0.627 | 2.252 | 5.271 | 7.351 |
+
 | metric | mean | sd | min | p10 | median | p90 | max |
 |---|---|---|---|---|---|---|---|
 | Total scale change per shot (x) | 3.714 | 6.002 | 0.375 | 0.655 | 1.284 | 6.065 | 26.947 |
 | Zoom speed per shot (|%/s|) | 50.489 | 63.912 | 1.6 | 7.42 | 30.3 | 108.94 | 255.1 |
-| Camera roll (|deg| per frame) | 0.666 | 6.368 | 0.0 | 0.003 | 0.047 | 0.691 | 164.29 |
+| Camera roll (|deg| per frame) | 0.04 | 0.087 | 0.0 | 0.0 | 0.007 | 0.102 | 0.762 |
 | Tracking inlier fraction | 0.663 | 0.307 | 0.0 | 0.199 | 0.763 | 0.998 | 1.0 |
 
 ## 3. Light, contrast, shadow
@@ -197,81 +204,81 @@ Frames with visual weight in the centre third horizontally: **99.3%**
 
 | measure | value |
 |---|---|
-| Captions | 87 |
-| Words | 227 |
-| Words per minute | 160.7 |
-| Words per caption (mean) | 2.61 |
-| Caption on-screen time mean / median (s) | 0.896 / 0.876 |
+| Captions | 89 |
+| Words | 233 |
+| Words per minute | 165.0 |
+| Words per caption (mean) | 2.62 |
+| Caption on-screen time mean / median (s) | 0.872 / 0.875 |
 | Gap between captions (median s) | 0.083 |
-| Runtime covered by captions | 91.3% |
+| Runtime covered by captions | 91.0% |
 | First caption at (s) | 0.083 |
-| Sentences | 31 |
-| Words per sentence (mean) | 7.32 |
+| Sentences | 27 |
+| Words per sentence (mean) | 8.63 |
 | Questions / exclamations | 0 / 0 |
-| Numerals | 5 |
-| Caption height (px at 1080 wide, median) | 64.0 |
-| Caption centre (x%, y% of frame) | 50.0 / 80.3 |
-| Mean OCR confidence | 94.1 |
-| Captions under 75% OCR confidence | 2 |
+| Numerals | 4 |
+| Caption height (px at 1080 wide, median) | 63.0 |
+| Caption centre (x%, y% of frame) | 49.9 / 80.4 |
+| Mean OCR confidence | 92.9 |
+| Captions under 75% OCR confidence | 3 |
 
 | words on screen at once | captions |
 |---|---|
-| 1 | 6 |
-| 2 | 36 |
-| 3 | 33 |
-| 4 | 10 |
-| 5 | 2 |
+| 1 | 7 |
+| 2 | 35 |
+| 3 | 35 |
+| 4 | 9 |
+| 5 | 3 |
 | 6 | 0 |
 
 ### Full script
 
-> He walks straight toward while everyone else runs the other way Inside a classroom, a 16 year old witha rifle is holding 15 kids. The boy has already shot two students. The man walking in is the principal. No plan and no weapon. The rifle points right at his head. If you need a hostage, you have the principal now. Please let the kids go. Fine. Go. Go now. It's just him and the gunman. For 40 minutes, the principal talks with the rifle aimed at him. want a boombox. And my friend. I'll tell. Them. He wants a boom box. And his friend. The boy turns to watch and the police chief bursts in behind him. An officer crawling on the floor rips the rifle away. All 15 kids are safe, but it's not the first time he risked his life. 28 years earlier in college, he sees a wave drag aman out to sea. Another student tries to save him and get swept away to his girlfriend, begs him not to go. He ties around his waist and goes. He grabs the man and his friends drag them back over sharp rocks. The man lives. The other student doesn't. For that, he gets a medal for heroes for the classroom, asecond one. Only six people have ever won it. Twice. His name was Dan Stockwell.
+> He walks straight toward a gunman while everyone else runs the other way. Inside a classroom, a 16 year old with a rifle 1s holding 15 kids. The boy has already shot two students. The man walking in 1s the principal. No plan and no weapon. The rifle points right at his head. If you need a hostage, you have the principal now. Please let the kids go. Fine. Go. Go now. It's just him and the gunman. For 40 minutes, the principal talks with the rifle aimed at him. want a boombox. And my friend. I'll tell. Them. He wants a boom box And his friend. The boy turns to watch and the police chief bursts in behind him. An officer crawling on the floor rips the rifle away. All15 kids are safe, but it's not the first time he risked his life 28 years earlier in college, he sees a wave drag a man out to sea. Another student tries to save him and get swept away to his girlfriend, begs him not to go. He ties a rope around his waist and goes He grabs the man and his friends drag them back over sharp rocks. The man lives. The other student doesn't. For that, he gets a medal for heroes for the classroom, a second one. Only six people have ever won it Twice. His name was Dan Stockwell.
 
 ## 8. Pacing curve (runtime split into 10 equal slices)
 
 | slice | seconds | new shots | words/min | motion | luma | saturation | audio RMS dBFS |
 |---|---|---|---|---|---|---|---|
-| 1 | 0.0-8.5 | 2 | 168.7 | 5.742 | 88.5 | 124.0 | -18.17 |
+| 1 | 0.0-8.5 | 2 | 189.7 | 5.742 | 88.5 | 124.0 | -18.17 |
 | 2 | 8.5-17.1 | 1 | 133.5 | 3.423 | 99.5 | 117.2 | -19.19 |
 | 3 | 17.1-25.6 | 1 | 168.7 | 2.74 | 108.2 | 115.7 | -22.66 |
 | 4 | 25.6-34.2 | 8 | 161.6 | 5.122 | 95.7 | 113.4 | -20.94 |
 | 5 | 34.2-42.7 | 1 | 133.5 | 3.635 | 111.1 | 128.9 | -22.09 |
-| 6 | 42.7-51.2 | 3 | 175.7 | 3.51 | 90.5 | 142.9 | -19.37 |
-| 7 | 51.2-59.8 | 2 | 168.7 | 3.67 | 124.3 | 112.2 | -18.85 |
-| 8 | 59.8-68.3 | 5 | 189.7 | 5.334 | 113.6 | 113.3 | -18.71 |
+| 6 | 42.7-51.2 | 3 | 168.7 | 3.51 | 90.5 | 142.9 | -19.37 |
+| 7 | 51.2-59.8 | 2 | 175.7 | 3.67 | 124.3 | 112.2 | -18.85 |
+| 8 | 59.8-68.3 | 5 | 203.8 | 5.334 | 113.6 | 113.3 | -18.71 |
 | 9 | 68.3-76.8 | 4 | 168.7 | 2.814 | 103.0 | 106.0 | -20.23 |
-| 10 | 76.8-85.4 | 0 | 126.5 | 3.868 | 99.3 | 120.9 | -22.63 |
+| 10 | 76.8-85.4 | 0 | 133.5 | 3.868 | 99.3 | 120.9 | -22.63 |
 
-**First 3 seconds:** 1 shot(s), 8 words, mean motion 3.55. First sentence: "He walks straight toward while everyone else runs the other way Inside a classroom, a 16 year old witha rifle is holding 15 kids." (first full stop at 9.468 s).
+**First 3 seconds:** 1 shot(s), 10 words, mean motion 3.55. First sentence: "He walks straight toward a gunman while everyone else runs the other way." (first full stop at 4.296 s).
 
 ## 9. Shot list
 
 | # | time (s) | dur | in | camera move (measured) | scale x | image shift x/y % | shot size | angle | subject / props | setting / light | narration over shot |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 0.00-5.30 | 5.297 | START | push-in | 4.572 | 58.8/47.5 | WS | high | principal walking corridor, students fleeing | school corridor | He walks straight toward while everyone else runs the other way Inside a classroom, |
-| 2 | 5.34-9.63 | 4.296 | ZOOM | push-in | 1.574 | 119.9/-36.1 | MCU | low | student gunman with rifle | corridor | a 16 year old witha rifle is holding 15 kids. The boy has |
-| 3 | 9.93-19.39 | 9.468 | WHIP | push-in | 26.947 | -78.3/18.3 | MCU | eye | principal (moustache, tie), "no plan" | classroom | already shot two students. The man walking in is the principal. No plan and no weapon. The rifle points right at his head. |
+| 1 | 0.00-5.30 | 5.297 | START | push-in | 4.572 | 58.8/47.5 | WS | high | principal walking corridor, students fleeing | school corridor | He walks straight toward a gunman while everyone else runs the other way. Inside a classroom, |
+| 2 | 5.34-9.63 | 4.296 | ZOOM | push-in | 1.574 | 119.9/-36.1 | MCU | low | student gunman with rifle | corridor | a 16 year old with a rifle 1s holding 15 kids. The boy has |
+| 3 | 9.93-19.39 | 9.468 | WHIP | push-in | 26.947 | -78.3/18.3 | MCU | eye | principal (moustache, tie), "no plan" | classroom | already shot two students. The man walking in 1s the principal. No plan and no weapon. The rifle points right at his head. |
 | 4 | 19.44-25.61 | 6.173 | CUT | push-in | 2.503 | 71.0/-0.1 | MCU | eye | principal, rifle barrel in frame | classroom | If you need a hostage, you have the principal now. Please let the kids go. Fine. Go. |
 | 5 | 25.73-26.44 | 0.709 | FGWIPE | push-in | 2.437 | -12.3/2.2 | MS | eye | girl walking out, "go now" | corridor, low sun | Go now. |
 | 6 | 26.61-27.19 | 0.584 | WHIP | pull-out | 0.375 | -19.2/-1.9 | MS | back | girl from behind | corridor |  |
 | 7 | 27.24-27.69 | 0.459 | FGWIPE | static camera, subject motion | 0.873 | -6.6/-1.2 | MS | back | students leaving through door | doorway | It's just him |
 | 8 | 27.82-28.32 | 0.5 | FGWIPE | pull-out | 0.785 | -14.0/-1.3 | MS | eye | classroom door | corridor | and the gunman. |
 | 9 | 28.61-29.49 | 0.876 | WHIP | push-in | 1.161 | -23.2/2.7 | WS | eye | principal and gunman in classroom | window light |  |
-| 10 | 29.78-30.82 | 1.043 | WHIP | push-in | 3.75 | -3.5/-23.1 | INS | eye | wall clock, "40 minutes" | classroom, hard sun | the principal |
+| 10 | 29.78-30.82 | 1.043 | WHIP | push-in | 3.75 | -3.5/-23.1 | INS | eye | wall clock, "40 minutes" | classroom, hard sun |  |
 | 11 | 30.99-33.62 | 2.628 | WHIP | pull-out | 0.459 | -5.0/-22.4 | MS | eye | principal seated, palm out | classroom | talks with the rifle aimed at him. |
 | 12 | 33.66-36.08 | 2.419 | CUT | push-in | 1.284 | -2.7/-2.4 | MCU | low | gunman aiming rifle | classroom | want a boombox. And my friend. |
-| 13 | 36.29-43.75 | 7.466 | WHIP | push-in | 7.212 | -12.4/6.3 | WS | eye | principal at window, gunman behind | window frame | I'll tell. Them. He wants a boom box. And his friend. The boy turns to watch and the police chief bursts |
+| 13 | 36.29-43.75 | 7.466 | WHIP | push-in | 7.212 | -12.4/6.3 | WS | eye | principal at window, gunman behind | window frame | I'll tell. Them. He wants a boom box And his friend. The boy turns to watch and the police chief bursts |
 | 14 | 43.92-47.09 | 3.17 | FGWIPE | push-in | 1.535 | -8.9/36.5 | MS | low | gunman, officer crouched | classroom | in behind him. An officer crawling on the floor |
-| 15 | 47.34-50.68 | 3.337 | WHIP | push-in | 1.929 | -33.2/0.6 | WS | eye | 15 hostages hugging outside | autumn trees | away. All 15 kids are safe, |
-| 16 | 50.72-54.14 | 3.42 | CUT | push-in | 4.163 | 2.9/-1.0 | CU | eye | principal, "not the first time" | - | but it's not the first time he risked his life. |
-| 17 | 54.18-58.98 | 4.796 | CUT | push-in | 5.301 | 129.4/31.6 | MS | back | young principal watching sea | beach, flashback | 28 years earlier in college, he sees a wave drag aman out to sea. |
+| 15 | 47.34-50.68 | 3.337 | WHIP | push-in | 1.929 | -33.2/0.6 | WS | eye | 15 hostages hugging outside | autumn trees | away. All15 kids are safe, |
+| 16 | 50.72-54.14 | 3.42 | CUT | push-in | 4.163 | 2.9/-1.0 | CU | eye | principal, "not the first time" | - | but it's not the first time he risked his life |
+| 17 | 54.18-58.98 | 4.796 | CUT | push-in | 5.301 | 129.4/31.6 | MS | back | young principal watching sea | beach, flashback | 28 years earlier in college, he sees a wave drag a man out to sea. |
 | 18 | 59.14-60.27 | 1.126 | WHIP | tilt/crane camera-up | 1.131 | -24.1/76.3 | MS | eye | student sinking underwater | underwater light shafts | Another student tries to save him |
 | 19 | 60.35-62.52 | 2.169 | WHIP | pan/truck camera-right | 0.966 | -45.5/-12.1 | WS | high | man swept by wave | sea | and get swept away to |
 | 20 | 62.69-65.11 | 2.419 | WHIP | push-in | 5.228 | 50.6/-1.7 | MS | eye | girlfriend begs, tearful | beach, dusk | his girlfriend, begs him not to go. He ties |
 | 21 | 65.15-65.31 | 0.167 | CUT | static camera, subject motion | 1.145 | 2.6/-2.0 | MS | eye | tying rope round waist | beach |  |
-| 22 | 65.36-68.15 | 2.794 | CUT | pull-out | 0.391 | -33.2/-16.2 | WS | eye | walking into surf with rope | beach, dusk | around his waist and goes. He grabs the man |
+| 22 | 65.36-68.15 | 2.794 | CUT | pull-out | 0.391 | -33.2/-16.2 | WS | eye | walking into surf with rope | beach, dusk | a rope around his waist and goes He grabs the man |
 | 23 | 68.19-68.65 | 0.459 | CUT | pull-out | 0.846 | -0.6/-6.5 | MS | eye | swimming underwater, reaching | underwater |  |
 | 24 | 68.69-72.41 | 3.712 | CUT | static / subtle drift | 1.072 | -9.5/9.4 | MS | eye | dragging man back underwater | underwater | and his friends drag them back over sharp rocks. The man lives. |
 | 25 | 72.45-72.57 | 0.125 | CUT | static camera, subject motion | 0.906 | 0.0/7.0 | INS | eye | wave texture, rope | water |  |
 | 26 | 72.78-76.28 | 3.503 | WHIP | pan/truck camera-right | 1.08 | -153.0/2.7 | WS | eye | three sitting on beach | sunset | The other student doesn't. For that, he gets a medal for heroes |
-| 27 | 76.45-85.38 | 8.926 | WHIP | push-in | 20.646 | -171.7/84.7 | MS | eye | principal with medals at podium | stage spotlight | for the classroom, asecond one. Only six people have ever won it. Twice. His name was Dan Stockwell. |
+| 27 | 76.45-85.38 | 8.926 | WHIP | push-in | 20.646 | -171.7/84.7 | MS | eye | principal with medals at podium | stage spotlight | for the classroom, a second one. Only six people have ever won it Twice. His name was Dan Stockwell. |

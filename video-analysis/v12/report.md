@@ -63,11 +63,18 @@ Units: pixels per frame measured at 270x480 (multiply by 4 for 1080x1920). Image
 
 Shots with >=15% push-in: **8**; with >=15% pull-out: **9**. Frames where the camera is scaling in: 46.7%, scaling out: 42.2%.
 
+**Crash zooms** (>=3 consecutive frames each scaling >=4% in one direction): **39** (18 in, 21 out) = 25.7 per minute.
+
+| metric | mean | sd | min | p10 | median | p90 | max |
+|---|---|---|---|---|---|---|---|
+| Crash zoom length (frames) | 13.615 | 7.547 | 3.0 | 3.8 | 14.0 | 25.0 | 30.0 |
+| Crash zoom total scale (x) | 8.226 | 34.715 | 0.028 | 0.094 | 0.842 | 12.123 | 220.371 |
+
 | metric | mean | sd | min | p10 | median | p90 | max |
 |---|---|---|---|---|---|---|---|
 | Total scale change per shot (x) | 3.775 | 8.334 | 0.058 | 0.154 | 0.7 | 5.779 | 36.164 |
 | Zoom speed per shot (|%/s|) | 165.506 | 328.602 | 6.2 | 10.06 | 28.0 | 487.18 | 1258.6 |
-| Camera roll (|deg| per frame) | 0.279 | 1.919 | 0.0 | 0.007 | 0.077 | 0.531 | 74.327 |
+| Camera roll (|deg| per frame) | 0.085 | 0.203 | 0.0 | 0.0 | 0.022 | 0.214 | 4.328 |
 | Tracking inlier fraction | 0.683 | 0.261 | 0.0 | 0.295 | 0.732 | 0.987 | 1.0 |
 
 ## 3. Light, contrast, shadow
@@ -192,40 +199,40 @@ Frames with visual weight in the centre third horizontally: **99.2%**
 | measure | value |
 |---|---|
 | Captions | 92 |
-| Words | 221 |
-| Words per minute | 147.4 |
-| Words per caption (mean) | 2.4 |
-| Caption on-screen time mean / median (s) | 0.846 / 0.772 |
+| Words | 222 |
+| Words per minute | 148.1 |
+| Words per caption (mean) | 2.41 |
+| Caption on-screen time mean / median (s) | 0.845 / 0.772 |
 | Gap between captions (median s) | 0.084 |
-| Runtime covered by captions | 85.5% |
+| Runtime covered by captions | 85.4% |
 | First caption at (s) | 0.125 |
 | Sentences | 41 |
-| Words per sentence (mean) | 5.39 |
+| Words per sentence (mean) | 5.41 |
 | Questions / exclamations | 0 / 1 |
 | Numerals | 5 |
 | Caption height (px at 1080 wide, median) | 67.0 |
-| Caption centre (x%, y% of frame) | 50.0 / 78.05 |
-| Mean OCR confidence | 94.9 |
+| Caption centre (x%, y% of frame) | 49.9 / 78.2 |
+| Mean OCR confidence | 95.1 |
 | Captions under 75% OCR confidence | 0 |
 
 | words on screen at once | captions |
 |---|---|
 | 1 | 8 |
-| 2 | 43 |
-| 3 | 37 |
+| 2 | 42 |
+| 3 | 38 |
 | 4 | 4 |
 | 5 | 0 |
 | 6 | 0 |
 
 ### Full script
 
-> She squeezes a tiny bit of toothpaste onto her tongue. That's dinner. Her plane crashed ona frozen mountain. Now she and the pilot are stuck in the middle of nowhere. Her arm is broken. Her foot is turning black. It's 40 below. No winter coats. No sleeping bags. Just a few cans of food. Gone in ten days. Now all they have left is two tubes of toothpaste. They pretend to eat tonight. Tomato SOUP. I'll have cram chowder. More than 40 planes fly over. Not one sees them. Then the search stops. She's only 21. Some nights she wants to die, but she can't stand her mom, never knowing where she is. The pilot has no choice. He has to leave her behind. Now she's alone and she can't walk. After 39 days living on toothpaste, it's all gone. And a plane flies over below. Three giant letters in a frozen pond. That's why he left. She throws branches on the fire. Black smoke. The plane waves its wings, but it's too dark to land. One more night. Alone. Starving. Toes black. She might not make it at sunrise. A rescue pilot climbs up to her. She's so happy. She shouts. Come here! I'll give you a big kiss. She loses her toes and 40 pounds, but they both survive.
+> She squeezes a tiny bit of toothpaste onto her tongue. That's dinner. Her plane crashed on a frozen mountain. Now she and the pilot are stuck in the middle of nowhere. Her arm is broken. Her foot is turning black. It's 40 below. No winter coats. No sleeping bags. Just a few cans of food. Gone in ten days. Now all they have left is two tubes of toothpaste. They pretend to eat tonight. Tomato soup. I'll have cram chowder. More than 40 planes fly over. Not one sees them. Then the search stops. She's only 21. Some nights she wants to die, but she can't stand her mom, never knowing where she is. The pilot has no choice. He has to leave her behind. Now she's alone and she can't walk. After 39 days living on toothpaste, it's all gone. And a plane flies over below. Three giant letters in a frozen pond. That's why he left. She throws branches on the fire. Black smoke. The plane waves its wings, but it's too dark to land. One more night. Alone. Starving. Toes black. She might not make it at sunrise. A rescue pilot climbs up to her. She's so happy. She shouts. Come here! I'll give you a big kiss. She loses her toes and 40 pounds, but they both survive.
 
 ## 8. Pacing curve (runtime split into 10 equal slices)
 
 | slice | seconds | new shots | words/min | motion | luma | saturation | audio RMS dBFS |
 |---|---|---|---|---|---|---|---|
-| 1 | 0.0-9.1 | 2 | 164.7 | 2.745 | 94.1 | 126.2 | -20.17 |
+| 1 | 0.0-9.1 | 2 | 171.3 | 2.745 | 94.1 | 126.2 | -20.17 |
 | 2 | 9.1-18.2 | 1 | 171.3 | 4.826 | 84.5 | 126.4 | -19.01 |
 | 3 | 18.2-27.3 | 1 | 145.0 | 3.65 | 104.8 | 132.5 | -21.02 |
 | 4 | 27.3-36.4 | 1 | 131.8 | 5.722 | 110.2 | 124.5 | -20.08 |
@@ -245,7 +252,7 @@ Frames with visual weight in the centre third horizontally: **99.2%**
 | 1 | 0.00-5.42 | 5.422 | START | pull-out | 0.595 | -14.9/-10.5 | CU | eye | young woman, eyes shut, scarf | warm, snow | She squeezes a tiny bit of toothpaste onto her tongue. That's dinner. Her plane |
 | 2 | 5.55-12.22 | 6.673 | ZOOM | push-in | 1.97 | 24.1/-26.9 | EWS | top | snowy forest, title "Northern Canada" | sunlit snow | frozen mountain. Now she and the pilot are stuck in the middle of nowhere. Her arm is broken. |
 | 3 | 12.26-18.27 | 6.006 | CUT | pull-out | 0.296 | 17.4/16.2 | MS | eye | pilot and woman sitting in wreck, breath fog | plane wreck, cold | Her foot is turning black. It's 40 below. No winter coats. No sleeping bags. Just a few |
-| 4 | 18.31-31.11 | 12.804 | CUT | push-in | 7.564 | -106.2/32.7 | INS | eye | toothpaste tubes on stump | snow | cans of food. Gone in ten days. Now all they have left is two tubes of toothpaste. They pretend to eat tonight. Tomato SOUP. I'll have cram chowder. More than 40 |
+| 4 | 18.31-31.11 | 12.804 | CUT | push-in | 7.564 | -106.2/32.7 | INS | eye | toothpaste tubes on stump | snow | cans of food. Gone in ten days. Now all they have left is two tubes of toothpaste. They pretend to eat tonight. Tomato soup. I'll have cram chowder. More than 40 |
 | 5 | 31.16-37.29 | 6.131 | CUT | pull-out | 0.058 | 57.3/30.8 | EWS | top | plane flying over forest | snow, tree shadows | planes fly over. Not one sees them. Then the search stops. She's only 21. |
 | 6 | 37.33-41.71 | 4.379 | CUT | pull-out | 0.268 | -20.8/-17.6 | MS | eye | woman in red coat, bandaged | dusk forest | Some nights she wants to die, but she can't stand her mom, |
 | 7 | 41.96-42.54 | 0.584 | ZOOM | push-in | 4.589 | -1.2/5.3 | ECU | eye | mother's eye with reflection | - | never knowing |

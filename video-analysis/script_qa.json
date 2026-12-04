@@ -1,0 +1,219 @@
+[
+ {
+  "video": "01",
+  "captions": 93,
+  "words": 215,
+  "open_gaps_ge_0_3s": 0,
+  "open_gaps": [],
+  "rare_or_unknown_words": [],
+  "low_conf": 1,
+  "junk_removed": 5
+ },
+ {
+  "video": "02",
+  "captions": 100,
+  "words": 253,
+  "open_gaps_ge_0_3s": 3,
+  "open_gaps": [
+   [
+    27.65,
+    0.42
+   ],
+   [
+    28.49,
+    0.5
+   ],
+   [
+    75.7,
+    0.54
+   ]
+  ],
+  "rare_or_unknown_words": [],
+  "low_conf": 0,
+  "junk_removed": 0
+ },
+ {
+  "video": "03",
+  "captions": 92,
+  "words": 232,
+  "open_gaps_ge_0_3s": 0,
+  "open_gaps": [],
+  "rare_or_unknown_words": [],
+  "low_conf": 1,
+  "junk_removed": 1
+ },
+ {
+  "video": "04",
+  "captions": 89,
+  "words": 218,
+  "open_gaps_ge_0_3s": 1,
+  "open_gaps": [
+   [
+    70.96,
+    0.33
+   ]
+  ],
+  "rare_or_unknown_words": [],
+  "low_conf": 1,
+  "junk_removed": 0
+ },
+ {
+  "video": "05",
+  "captions": 82,
+  "words": 207,
+  "open_gaps_ge_0_3s": 0,
+  "open_gaps": [],
+  "rare_or_unknown_words": [
+   "cafe"
+  ],
+  "low_conf": 0,
+  "junk_removed": 0
+ },
+ {
+  "video": "06",
+  "captions": 78,
+  "words": 206,
+  "open_gaps_ge_0_3s": 1,
+  "open_gaps": [
+   [
+    15.77,
+    0.58
+   ]
+  ],
+  "rare_or_unknown_words": [],
+  "low_conf": 1,
+  "junk_removed": 1
+ },
+ {
+  "video": "07",
+  "captions": 85,
+  "words": 218,
+  "open_gaps_ge_0_3s": 0,
+  "open_gaps": [],
+  "rare_or_unknown_words": [
+   "olds"
+  ],
+  "low_conf": 0,
+  "junk_removed": 0
+ },
+ {
+  "video": "08",
+  "captions": 118,
+  "words": 280,
+  "open_gaps_ge_0_3s": 0,
+  "open_gaps": [],
+  "rare_or_unknown_words": [],
+  "low_conf": 1,
+  "junk_removed": 0
+ },
+ {
+  "video": "09",
+  "captions": 111,
+  "words": 255,
+  "open_gaps_ge_0_3s": 0,
+  "open_gaps": [],
+  "rare_or_unknown_words": [],
+  "low_conf": 0,
+  "junk_removed": 0
+ },
+ {
+  "video": "10",
+  "captions": 96,
+  "words": 246,
+  "open_gaps_ge_0_3s": 0,
+  "open_gaps": [],
+  "rare_or_unknown_words": [
+   "pickaxes"
+  ],
+  "low_conf": 2,
+  "junk_removed": 0
+ },
+ {
+  "video": "11",
+  "captions": 89,
+  "words": 229,
+  "open_gaps_ge_0_3s": 0,
+  "open_gaps": [],
+  "rare_or_unknown_words": [
+   "boombox",
+   "s"
+  ],
+  "low_conf": 3,
+  "junk_removed": 0
+ },
+ {
+  "video": "12",
+  "captions": 92,
+  "words": 217,
+  "open_gaps_ge_0_3s": 0,
+  "open_gaps": [],
+  "rare_or_unknown_words": [],
+  "low_conf": 0,
+  "junk_removed": 0
+ },
+ {
+  "video": "13",
+  "captions": 126,
+  "words": 308,
+  "open_gaps_ge_0_3s": 0,
+  "open_gaps": [],
+  "rare_or_unknown_words": [],
+  "low_conf": 3,
+  "junk_removed": 0
+ },
+ {
+  "video": "14",
+  "captions": 110,
+  "words": 288,
+  "open_gaps_ge_0_3s": 2,
+  "open_gaps": [
+   [
+    55.25,
+    0.67
+   ],
+   [
+    72.62,
+    0.92
+   ]
+  ],
+  "rare_or_unknown_words": [],
+  "low_conf": 2,
+  "junk_removed": 0
+ },
+ {
+  "video": "15",
+  "captions": 107,
+  "words": 271,
+  "open_gaps_ge_0_3s": 0,
+  "open_gaps": [],
+  "rare_or_unknown_words": [
+   "afternoon",
+   "ft",
+   "km"
+  ],
+  "low_conf": 0,
+  "junk_removed": 2
+ },
+ {
+  "video": "16",
+  "captions": 126,
+  "words": 283,
+  "open_gaps_ge_0_3s": 0,
+  "open_gaps": [],
+  "rare_or_unknown_words": [
+   "s"
+  ],
+  "low_conf": 2,
+  "junk_removed": 0
+ },
+ {
+  "video": "17",
+  "captions": 90,
+  "words": 199,
+  "open_gaps_ge_0_3s": 0,
+  "open_gaps": [],
+  "rare_or_unknown_words": [],
+  "low_conf": 0,
+  "junk_removed": 0
+ }
+]

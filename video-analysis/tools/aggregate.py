@@ -135,7 +135,7 @@ allsent = [(v, i, s) for v in VIDS for i, s in enumerate(SCR[v]['sentences'])]
 sl = [len(s.split()) for _, _, s in allsent]
 P['sentence_len_words'] = stats(sl)
 P['sentence_len_bins_pct'] = {n: round(100*sum(a <= x <= b for x in sl)/len(sl), 1) for a, b, n in [(1, 3, '1-3'), (4, 6, '4-6'), (7, 10, '7-10'), (11, 15, '11-15'), (16, 99, '16+')]}
-fw = collections.Counter(re.sub(r'[^A-Za-z\']', '', s.split()[0]).capitalize() for _, _, s in allsent if s.split())
+fw = collections.Counter((re.sub(r'[^A-Za-z0-9\']', '', s.split()[0]).capitalize() or '(quote mark)') for _, _, s in allsent if s.split())
 P['sentence_first_word_top'] = {k: dict(count=c, pct=round(100*c/len(allsent), 1)) for k, c in fw.most_common(20)}
 words = [w.lower() for v in VIDS for w in re.findall(r"[A-Za-z']+", SCR[v]['script'])]
 P['total_words'] = len(words)
@@ -157,6 +157,8 @@ def first_pos(v, pat):
 P['first_but_at_pct_runtime'] = stats([first_pos(v, r'\bBut\b') for v in VIDS]); P['videos_with_But'] = sum(first_pos(v, r'\bBut\b') is not None for v in VIDS)
 P['first_number_at_pct_runtime'] = stats([first_pos(v, r'\d') for v in VIDS]); P['videos_with_number'] = sum(first_pos(v, r'\d') is not None for v in VIDS)
 P['first_question_at_pct_runtime'] = stats([first_pos(v, r'\?') for v in VIDS]); P['videos_with_question'] = sum(first_pos(v, r'\?') is not None for v in VIDS)
+P['first_sentence_first_word'] = dict(collections.Counter(SCR[v]['sentences'][0].split()[0] for v in VIDS).most_common())
+P['first_sentence_present_tense'] = sum(bool(re.match(r"^(He|She|They|It)('s)?\s+(\w+ly\s+)?\w+s\b", SCR[v]['sentences'][0])) or bool(re.match(r"^(He|She|They)'s\s", SCR[v]['sentences'][0])) for v in VIDS)
 P['first_sentence_words'] = stats([len(SCR[v]['sentences'][0].split()) for v in VIDS]); P['last_sentence_words'] = stats([len(SCR[v]['sentences'][-1].split()) for v in VIDS])
 tw = [len(TITLES[v].split()) if isinstance(TITLES, dict) else len(TITLES[int(v) - 1].split()) for v in VIDS]
 P['title_words'] = stats(tw)

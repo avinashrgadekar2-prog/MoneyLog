@@ -94,6 +94,7 @@ tbl([[k, P['connective_counts'][k], x] for k, x in P['connectives_per_100_words'
 tbl([[k, x] for k, x in list(P['top_content_words'].items())[:30]], ['most frequent content word', 'count'])
 W('## 4. Structure markers (position as % of runtime)', '')
 tbl([st('First "But"', P['first_but_at_pct_runtime'], '% runtime'), st('First numeral', P['first_number_at_pct_runtime'], '% runtime'), st('First question', P['first_question_at_pct_runtime'], '% runtime')], SH)
+W(f"First word of the first sentence: {P['first_sentence_first_word']}. First sentences that open on a pronoun plus a present-tense action (\"He jumps…\", \"He's standing…\"): {P['first_sentence_present_tense']}/17.", '')
 W(f"Videos with a \"But\" turn: {P['videos_with_But']}/17. With a numeral: {P['videos_with_number']}/17. With a question: {P['videos_with_question']}/17.", '')
 W('## 5. Titles', '')
 tbl([st('Title length (words)', P['title_words'])], SH)

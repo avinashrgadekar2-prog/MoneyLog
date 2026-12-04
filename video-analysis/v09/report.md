@@ -66,11 +66,18 @@ Units: pixels per frame measured at 270x480 (multiply by 4 for 1080x1920). Image
 
 Shots with >=15% push-in: **17**; with >=15% pull-out: **7**. Frames where the camera is scaling in: 49.1%, scaling out: 26.5%.
 
+**Crash zooms** (>=3 consecutive frames each scaling >=4% in one direction): **35** (18 in, 17 out) = 20.61 per minute.
+
 | metric | mean | sd | min | p10 | median | p90 | max |
 |---|---|---|---|---|---|---|---|
-| Total scale change per shot (x) | 2.805 | 4.904 | 0.094 | 0.537 | 1.226 | 6.376 | 25.142 |
-| Zoom speed per shot (|%/s|) | 35.362 | 47.965 | 0.4 | 3.18 | 13.0 | 99.58 | 173.2 |
-| Camera roll (|deg| per frame) | 0.582 | 5.652 | 0.0 | 0.003 | 0.042 | 0.51 | 169.178 |
+| Crash zoom length (frames) | 9.771 | 5.667 | 3.0 | 3.0 | 9.0 | 18.0 | 24.0 |
+| Crash zoom total scale (x) | 2.923 | 5.679 | 0.154 | 0.253 | 1.135 | 5.576 | 28.888 |
+
+| metric | mean | sd | min | p10 | median | p90 | max |
+|---|---|---|---|---|---|---|---|
+| Total scale change per shot (x) | 2.916 | 5.015 | 0.094 | 0.537 | 1.226 | 7.432 | 25.142 |
+| Zoom speed per shot (|%/s|) | 37.531 | 54.522 | 0.4 | 3.18 | 13.0 | 99.58 | 222.8 |
+| Camera roll (|deg| per frame) | 0.041 | 0.097 | 0.0 | 0.0 | 0.01 | 0.111 | 2.189 |
 | Tracking inlier fraction | 0.682 | 0.302 | 0.0 | 0.21 | 0.762 | 1.0 | 1.0 |
 
 ## 3. Light, contrast, shadow
@@ -198,17 +205,17 @@ Frames with visual weight in the centre third horizontally: **99.5%**
 | Words | 259 |
 | Words per minute | 154.1 |
 | Words per caption (mean) | 2.33 |
-| Caption on-screen time mean / median (s) | 0.803 / 0.75 |
+| Caption on-screen time mean / median (s) | 0.789 / 0.75 |
 | Gap between captions (median s) | 0.083 |
-| Runtime covered by captions | 87.6% |
+| Runtime covered by captions | 86.0% |
 | First caption at (s) | 0.083 |
 | Sentences | 37 |
 | Words per sentence (mean) | 7.0 |
 | Questions / exclamations | 4 / 0 |
 | Numerals | 4 |
-| Caption height (px at 1080 wide, median) | 73.0 |
-| Caption centre (x%, y% of frame) | 50.0 / 81.4 |
-| Mean OCR confidence | 95.3 |
+| Caption height (px at 1080 wide, median) | 67.0 |
+| Caption centre (x%, y% of frame) | 50.0 / 81.7 |
+| Mean OCR confidence | 95.2 |
 | Captions under 75% OCR confidence | 0 |
 
 | words on screen at once | captions |
@@ -259,7 +266,7 @@ Frames with visual weight in the centre third horizontally: **99.5%**
 | 12 | 24.38-25.46 | 1.083 | ZOOM | pull-out | 0.576 | -9.0/-2.8 | MS | eye | young woman at witness stand | courtroom | He's been charged |
 | 13 | 25.50-33.08 | 7.583 | CUT | push-in | 4.878 | -223.0/31.1 | MS | eye | bully grinning, papers | courtroom | 21 times. Convicted? Never. This time, a jury finally says guilty. But he walks |
 | 14 | 33.12-39.54 | 6.417 | CUT | push-in | 1.375 | 78.2/12.2 | MS | eye | bully in doorway with rifle | bar doorway | right out on bail and straight into the town bar with a rifle, swearing he'll finish the job. The grocer |
-| 15 | 39.67-41.58 | 1.917 | WHIP | push-in | 6.238 | 146.5/62.0 | MS | eye | grocer peeking through door | dark doorway | is terrified. The town is |
+| 15 | 39.67-41.58 | 1.917 | WHIP | push-in | 9.454 | 146.5/62.0 | MS | eye | grocer peeking through door | dark doorway | is terrified. The town is |
 | 16 | 41.88-43.71 | 1.833 | WHIP | push-in | 3.112 | -5.2/25.2 | WS | eye | furious crowd in front of courthouse | daylight | furious. And the court? |
 | 17 | 43.75-46.42 | 2.667 | CUT | push-in | 12.101 | 0.1/6.2 | MS | eye | judge at bench | courtroom | It delays his hearing again. So one morning, |
 | 18 | 46.46-51.88 | 5.417 | CUT | pull-out | 0.598 | -155.1/-4.6 | WS | eye | town meeting in Legion Hall | hall, daylight | the townspeople meet at the Legion Hall to figure out how to protect themselves. Then word |

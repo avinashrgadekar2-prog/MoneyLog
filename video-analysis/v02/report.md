@@ -68,11 +68,18 @@ Units: pixels per frame measured at 270x480 (multiply by 4 for 1080x1920). Image
 
 Shots with >=15% push-in: **15**; with >=15% pull-out: **13**. Frames where the camera is scaling in: 48.0%, scaling out: 35.5%.
 
+**Crash zooms** (>=3 consecutive frames each scaling >=4% in one direction): **37** (19 in, 18 out) = 22.88 per minute.
+
 | metric | mean | sd | min | p10 | median | p90 | max |
 |---|---|---|---|---|---|---|---|
-| Total scale change per shot (x) | 1.317 | 1.399 | 0.08 | 0.165 | 1.114 | 1.998 | 7.897 |
-| Zoom speed per shot (|%/s|) | 30.012 | 19.928 | 1.3 | 5.88 | 29.3 | 56.78 | 74.5 |
-| Camera roll (|deg| per frame) | 0.858 | 3.726 | 0.0 | 0.008 | 0.123 | 2.064 | 93.334 |
+| Crash zoom length (frames) | 8.514 | 5.801 | 3.0 | 3.0 | 7.0 | 16.4 | 28.0 |
+| Crash zoom total scale (x) | 1.224 | 0.937 | 0.132 | 0.24 | 1.172 | 2.218 | 4.123 |
+
+| metric | mean | sd | min | p10 | median | p90 | max |
+|---|---|---|---|---|---|---|---|
+| Total scale change per shot (x) | 1.33 | 1.389 | 0.08 | 0.2 | 1.114 | 1.998 | 7.897 |
+| Zoom speed per shot (|%/s|) | 29.136 | 19.83 | 1.3 | 5.88 | 26.5 | 56.78 | 74.5 |
+| Camera roll (|deg| per frame) | 0.1 | 0.368 | 0.0 | 0.0 | 0.006 | 0.201 | 5.371 |
 | Tracking inlier fraction | 0.565 | 0.31 | 0.0 | 0.125 | 0.58 | 0.979 | 1.0 |
 
 ## 3. Light, contrast, shadow
@@ -196,77 +203,77 @@ Frames with visual weight in the centre third horizontally: **97.4%**
 
 | measure | value |
 |---|---|
-| Captions | 98 |
-| Words | 249 |
-| Words per minute | 154.9 |
-| Words per caption (mean) | 2.54 |
-| Caption on-screen time mean / median (s) | 0.849 / 0.793 |
+| Captions | 100 |
+| Words | 255 |
+| Words per minute | 158.7 |
+| Words per caption (mean) | 2.55 |
+| Caption on-screen time mean / median (s) | 0.833 / 0.792 |
 | Gap between captions (median s) | 0.125 |
 | Runtime covered by captions | 85.8% |
 | First caption at (s) | 0.083 |
-| Sentences | 31 |
-| Words per sentence (mean) | 8.03 |
+| Sentences | 33 |
+| Words per sentence (mean) | 7.73 |
 | Questions / exclamations | 0 / 1 |
 | Numerals | 1 |
 | Caption height (px at 1080 wide, median) | 65.0 |
 | Caption centre (x%, y% of frame) | 50.0 / 78.35 |
-| Mean OCR confidence | 94.8 |
+| Mean OCR confidence | 94.1 |
 | Captions under 75% OCR confidence | 0 |
 
 | words on screen at once | captions |
 |---|---|
 | 1 | 7 |
-| 2 | 39 |
+| 2 | 40 |
 | 3 | 44 |
-| 4 | 8 |
+| 4 | 9 |
 | 5 | 0 |
 | 6 | 0 |
 
 ### Full script
 
-> He's standing in fire asp train and he refuses to jump behind him. 400 people are fast asleep. It's the middle of the night. A huge burst of fire blasts out engine's furnace right into the driver's cabin. The driver and his two helpers are trapped in the flames. He tries to slam the furnace door shut. It won't close. The driver grabs the brake lever. It won't move It's stuck Now burning train with no brakes. Jump! Jump with us. The driver is scared too. He has a wife and alittle son home But first he shows his helpers how to jump off a moving train without breaking their necks. Right before they jump, one of the masks. And you forget that. Maybe in. My next life, if | jump, the train crashes the next station and everyone dies. I'm staying. The two helpers leap into the dark. The fire eats his clothes, his ar his fac Fight this fire till my last breath. Up ahead. The next station is getting closer. He throws his whole body onto the stuck brake. Pulls, pulls. It moves just a little. The train slows and it stops just before the station in the back. People have no clue. Not one of them knows a man just burned for them. His name was Johannes. He never leaves the hospital. A year later, his wife and little son stand before the President of India to receive the medal he earned with his life.
+> He's standing in fire on a speeding train and he refuses to jump behind him. 400 people are fast asleep. It's the middle of the night. A huge burst of fire blasts out of the engine's furnace right into the driver's cabin. The driver and his two helpers are trapped in the flames. He tries to slam the furnace door shut. It won't close. The driver grabs the brake lever. It won't move It's stuck Now burning train with no brakes. Jump! Jump with us. The driver is scared too. He has a wife and a little son at home. But first he shows his helpers how to jump off a moving train without breaking their necks. Right before they jump, one of the masks. And you forget that. Maybe in. My next life, if | jump, the train crashes into the next station and everyone dies. I'm staying. The two helpers leap into the dark. The fire eats his clothes, his his face. Fight this fire till my last breath. Up ahead. The next station is getting closer. He throws his whole body onto the stuck brake. Pulls, pulls. It moves just a little. The train slows and it stops just before the station in the back. People have no clue. Not one of them knows a man just burned for them. His name was Johannes. He never leaves the hospital. A year later, his wife and little son stand before the President of India to receive the medal he earned with his life.
 
 ## 8. Pacing curve (runtime split into 10 equal slices)
 
 | slice | seconds | new shots | words/min | motion | luma | saturation | audio RMS dBFS |
 |---|---|---|---|---|---|---|---|
-| 1 | 0.0-9.7 | 3 | 148.4 | 5.483 | 82.1 | 102.9 | -19.89 |
-| 2 | 9.7-19.4 | 3 | 173.2 | 5.626 | 108.4 | 137.1 | -18.39 |
+| 1 | 0.0-9.7 | 3 | 160.8 | 5.483 | 82.1 | 102.9 | -19.89 |
+| 2 | 9.7-19.4 | 3 | 185.5 | 5.626 | 108.4 | 137.1 | -18.39 |
 | 3 | 19.4-29.1 | 3 | 136.1 | 5.603 | 117.9 | 141.0 | -18.48 |
-| 4 | 29.1-38.8 | 4 | 160.8 | 4.843 | 95.5 | 118.7 | -19.3 |
+| 4 | 29.1-38.8 | 4 | 173.2 | 4.843 | 95.5 | 118.7 | -19.3 |
 | 5 | 38.8-48.5 | 4 | 142.2 | 4.464 | 85.7 | 137.6 | -19.88 |
-| 6 | 48.5-58.2 | 2 | 160.8 | 4.879 | 97.5 | 125.4 | -18.51 |
-| 7 | 58.2-67.9 | 3 | 167.0 | 5.713 | 92.0 | 122.8 | -19.89 |
+| 6 | 48.5-58.2 | 2 | 167.0 | 4.879 | 97.5 | 125.4 | -18.51 |
+| 7 | 58.2-67.9 | 3 | 160.8 | 5.713 | 92.0 | 122.8 | -19.89 |
 | 8 | 67.9-77.6 | 3 | 129.9 | 5.792 | 87.2 | 127.6 | -20.47 |
 | 9 | 77.6-87.3 | 3 | 148.4 | 3.473 | 75.9 | 102.8 | -21.28 |
 | 10 | 87.3-97.0 | 5 | 173.2 | 4.022 | 122.9 | 95.6 | -21.65 |
 
-**First 3 seconds:** 2 shot(s), 9 words, mean motion 4.838. First sentence: "He's standing in fire asp train and he refuses to jump behind him." (first full stop at 5.547 s).
+**First 3 seconds:** 2 shot(s), 11 words, mean motion 4.838. First sentence: "He's standing in fire on a speeding train and he refuses to jump behind him." (first full stop at 5.547 s).
 
 ## 9. Shot list
 
 | # | time (s) | dur | in | camera move (measured) | scale x | image shift x/y % | shot size | angle | subject / props | setting / light | narration over shot |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 0.00-1.92 | 1.919 | START | static camera, subject motion | 1.025 | -1.2/0.9 | MCU | low | train driver (cap, moustache) showing burned hands | cab, fire frame-right, dusk | He's standing in fire asp train |
+| 1 | 0.00-1.92 | 1.919 | START | static camera, subject motion | 1.025 | -1.2/0.9 | MCU | low | train driver (cap, moustache) showing burned hands | cab, fire frame-right, dusk | He's standing in fire on a speeding train |
 | 2 | 1.96-9.01 | 7.049 | CUT | pull-out | 0.568 | -213.8/-47.8 | WS | eye | passenger carriage, deep perspective | warm ceiling lamp | and he refuses to jump behind him. 400 people are fast asleep. It's the middle |
-| 3 | 9.38-13.10 | 3.712 | ZOOM | push-in | 7.897 | 74.0/21.0 | MS | eye | driver at controls, two helpers | engine cab, dusk blue | A huge burst of fire blasts out engine's furnace |
-| 4 | 13.18-16.02 | 2.836 | WIPE | pull-out | 0.164 | 95.4/-4.1 | MCU | back | driver over-shoulder facing fire | fire | right into the driver's cabin. The driver |
+| 3 | 9.38-13.10 | 3.712 | ZOOM | push-in | 7.897 | 74.0/21.0 | MS | eye | driver at controls, two helpers | engine cab, dusk blue | A huge burst of fire blasts out of the engine's furnace |
+| 4 | 13.18-16.02 | 2.836 | WIPE | pull-out | 0.463 | 95.4/-4.1 | MCU | back | driver over-shoulder facing fire | fire | right into the driver's cabin. The driver |
 | 5 | 16.06-17.48 | 1.418 | CUT | pull-out | 0.725 | 14.0/-22.7 | CU | eye | driver sweating | fire behind | and his two helpers are trapped |
 | 6 | 17.60-19.89 | 2.294 | WHIP | pan/truck camera-left | 0.967 | 40.1/21.5 | MS | high | helpers trapped in coal bunker | fire, coal | in the flames. He tries to slam the furnace |
 | 7 | 20.02-22.40 | 2.377 | CUT | pull-out | 0.859 | 2.0/18.5 | MS | eye | driver at door | fire | door shut. It won't close. |
 | 8 | 22.44-23.90 | 1.46 | WIPE | push-in | 1.858 | -27.8/1.2 | MS | eye | driver grabbing, shouting | fire | The driver grabs the brake lever. |
 | 9 | 24.02-30.99 | 6.965 | WHIP | pull-out | 0.08 | 47.8/19.2 | MCU | eye | driver red-faced, straining | fire | It won't move It's stuck Now burning train with no brakes. |
 | 10 | 31.03-33.45 | 2.419 | CUT | pull-out | 0.169 | 0.0/-10.4 | MS | eye | helper (afro) shouting "jump with us" | dark cab | Jump! Jump with us. The driver is |
-| 11 | 33.49-36.79 | 3.295 | CUT | push-in | 1.203 | 38.6/12.0 | INS | eye | hand holding photo of wife | fire edge | scared too. He has a wife and alittle son home |
+| 11 | 33.49-36.79 | 3.295 | CUT | push-in | 1.203 | 38.6/12.0 | INS | eye | hand holding photo of wife | fire edge | scared too. He has a wife and a little son at home. |
 | 12 | 36.83-38.08 | 1.251 | CUT | pull-out | 0.8 | 11.8/3.2 | ECU | eye | driver face, wide-lens distortion | warm | But first he shows |
 | 13 | 38.29-40.12 | 1.835 | WHIP | static camera, subject motion | 1.137 | -13.1/-13.6 | MS | back | driver facing helpers, palms outside | dusk | his helpers how to jump off |
 | 14 | 40.46-42.46 | 2.002 | FGWIPE | push-in | 1.477 | 9.0/18.1 | MS | low | driver, hands behind head | fire behind | without breaking their necks. |
 | 15 | 42.54-45.17 | 2.628 | CUT | push-in | 1.965 | -13.4/30.1 | MS | eye | helpers leaping from door | fire | Right before they jump, one of the masks. |
 | 16 | 45.34-46.80 | 1.46 | FGWIPE | push-in | 1.528 | -4.2/2.2 | MCU | eye | helper grimacing | dusk | And you |
-| 17 | 46.84-55.55 | 8.717 | CUT | pull-out | 0.153 | -111.1/-54.1 | MS | eye | driver 3/4 | fire | forget that. Maybe in. My next life, if | jump, the train crashes the next station and everyone dies. I'm staying. |
+| 17 | 46.84-55.55 | 8.717 | CUT | pull-out | 0.273 | -111.1/-54.1 | MS | eye | driver 3/4 | fire | forget that. Maybe in. My next life, if | jump, the train crashes into the next station and everyone dies. I'm staying. |
 | 18 | 55.72-57.39 | 1.668 | WHIP | pull-out | 0.187 | -122.8/-26.3 | WS | high | train exterior, helpers running in field | night | The two helpers leap into the dark. |
 | 19 | 57.60-60.10 | 2.502 | WHIP | push-in | 3.544 | 14.9/52.8 | MCU | eye | driver with burns | fire | The fire eats his clothes, |
-| 20 | 60.14-63.31 | 3.17 | CUT | push-in | 2.811 | -34.6/30.1 | MS | eye | driver pushing through fire | fire | his ar his fac Fight this fire |
+| 20 | 60.14-63.31 | 3.17 | CUT | push-in | 2.811 | -34.6/30.1 | MS | eye | driver pushing through fire | fire | his his face. Fight this fire |
 | 21 | 63.44-66.40 | 2.961 | WHIP | push-in | 2.006 | -83.4/39.9 | WS | eye | train seen past blurred flames | dusk, flame foreground | breath. Up ahead. The next station |
 | 22 | 67.11-72.70 | 5.589 | WHIP | push-in | 1.36 | -123.0/4.3 | MCU | eye | driver straining on lever | fire | He throws his whole body onto the stuck brake. Pulls, pulls. It moves |
 | 23 | 72.95-73.24 | 0.292 | WHIP | static camera, subject motion | 1.114 | 12.1/0.2 | INS | eye | flames | fire |  |

@@ -66,11 +66,18 @@ Units: pixels per frame measured at 270x480 (multiply by 4 for 1080x1920). Image
 
 Shots with >=15% push-in: **10**; with >=15% pull-out: **10**. Frames where the camera is scaling in: 51.3%, scaling out: 27.2%.
 
+**Crash zooms** (>=3 consecutive frames each scaling >=4% in one direction): **31** (14 in, 17 out) = 17.75 per minute.
+
+| metric | mean | sd | min | p10 | median | p90 | max |
+|---|---|---|---|---|---|---|---|
+| Crash zoom length (frames) | 13.903 | 9.348 | 3.0 | 4.0 | 12.0 | 24.0 | 45.0 |
+| Crash zoom total scale (x) | 2.281 | 3.594 | 0.045 | 0.203 | 0.808 | 5.478 | 18.514 |
+
 | metric | mean | sd | min | p10 | median | p90 | max |
 |---|---|---|---|---|---|---|---|
 | Total scale change per shot (x) | 3.472 | 7.157 | 0.105 | 0.189 | 0.975 | 5.585 | 33.898 |
 | Zoom speed per shot (|%/s|) | 34.629 | 31.239 | 3.9 | 7.4 | 24.8 | 82.8 | 118.9 |
-| Camera roll (|deg| per frame) | 0.235 | 1.896 | 0.0 | 0.004 | 0.044 | 0.268 | 62.818 |
+| Camera roll (|deg| per frame) | 0.056 | 0.087 | 0.0 | 0.0 | 0.021 | 0.166 | 0.926 |
 | Tracking inlier fraction | 0.731 | 0.243 | 0.012 | 0.37 | 0.787 | 0.998 | 1.0 |
 
 ## 3. Light, contrast, shadow
@@ -194,75 +201,75 @@ Frames with visual weight in the centre third horizontally: **99.8%**
 
 | measure | value |
 |---|---|
-| Captions | 117 |
-| Words | 275 |
-| Words per minute | 157.7 |
-| Words per caption (mean) | 2.35 |
-| Caption on-screen time mean / median (s) | 0.829 / 0.751 |
-| Gap between captions (median s) | 0.062 |
-| Runtime covered by captions | 92.6% |
-| First caption at (s) | 0.0 |
-| Sentences | 41 |
-| Words per sentence (mean) | 6.71 |
+| Captions | 118 |
+| Words | 279 |
+| Words per minute | 160.1 |
+| Words per caption (mean) | 2.36 |
+| Caption on-screen time mean / median (s) | 0.81 / 0.751 |
+| Gap between captions (median s) | 0.083 |
+| Runtime covered by captions | 91.3% |
+| First caption at (s) | 0.083 |
+| Sentences | 42 |
+| Words per sentence (mean) | 6.64 |
 | Questions / exclamations | 0 / 1 |
 | Numerals | 0 |
 | Caption height (px at 1080 wide, median) | 79.0 |
-| Caption centre (x%, y% of frame) | 50.0 / 79.6 |
-| Mean OCR confidence | 95.1 |
-| Captions under 75% OCR confidence | 0 |
+| Caption centre (x%, y% of frame) | 49.9 / 79.6 |
+| Mean OCR confidence | 94.9 |
+| Captions under 75% OCR confidence | 1 |
 
 | words on screen at once | captions |
 |---|---|
-| 1 | 10 |
-| 2 | 60 |
-| 3 | 43 |
-| 4 | 4 |
+| 1 | 7 |
+| 2 | 64 |
+| 3 | 44 |
+| 4 | 3 |
 | 5 | 0 |
 | 6 | 0 |
 
 ### Full script
 
-> They couldn't beat,an empire with an army, so they trained a village girl to destroy it with love. One mistake and she's dead. Her king had just lost a war and become the Conqueror's servant. The Conqueror's old general warned. Kill him now! He didn't. When the conqueror fell sick, her'king actually tasted his poop to diagnose him. Good news. You'll live. Grossed out yet strangely moved. The conqueror set him free. Back home, her king slept on bare sticks and licked a bitter gallbladder every morning. So he'd never forget his rage. Then he found his weapon. A silk washers Legend says fish forgot to swim when they saw her. Three years of training. Dance, music walking like she floated. Her trainer fell in love with her. She loved him back. Mission. First he handed her to the Conqueror himself. One look andithe Conqueror was hooked. He built her a palace over giant hollow jars. So every step she took rang like music. He stopped ruling. The old general warned one last time. That girl will destroy us. The Conqueror handed him asword and ordered him to end his life, his dying wish. Cut out my eyes. Hang them on. The city gates so | can watch our enemies march. In years later. They marched right through that gate. Cornered, the conqueror covered his face and ended his life. Too ashamed to meet his general in death. And the girl who brought down an empire. Some say her own king drowned her. Too dangerous to keep alive. Others say her trainer came back and they vanished by boat forever. Her name was. Xi Shis
+> They couldn't beat an empire with an army, so they trained a village girl to destroy it with love. One mistake and she's dead. Her king had just lost a war and become the Conqueror's servant. The Conqueror's old general warned. Kill him now! He didn't. When the conqueror fell sick, her king actually tasted his poop to diagnose him. Good news. You'll live. Grossed out yet strangely moved. The conqueror set him free. Back home, her king slept on bare sticks and licked a bitter gallbladder every morning. So he'd never forget his rage. Then he found his weapon. A silk washer' So beautiful. Legend says fish forgot to swim when they saw her. Three years of training. Dance, music walking like she floated. Her trainer fell in love with her. She loved him back. Mission. First he handed her to the Conqueror himself. One look and,the Conqueror was hooked. He built her a palace over giant hollow jars. So every step she took rang like music. He stopped ruling. The old general warned one last time. That girl will destroy us. The Conqueror handed him a sword and ordered him to end his life, his dying wish. Cut out my eyes. Hang them on. The city gates so can watch our enemies march. In years later. They marched right through that gate. Cornered, the conqueror covered his face and ended his life. Too ashamed to meet his general in death. And the girl who brought down an empire. Some say her own king drowned her. Too dangerous to keep alive. Others say her trainer came back and they vanished by boat forever. Her name was. Xi Shi.
 
 ## 8. Pacing curve (runtime split into 10 equal slices)
 
 | slice | seconds | new shots | words/min | motion | luma | saturation | audio RMS dBFS |
 |---|---|---|---|---|---|---|---|
-| 1 | 0.0-10.5 | 2 | 171.8 | 2.503 | 90.2 | 140.4 | -12.42 |
-| 2 | 10.5-21.0 | 4 | 143.2 | 3.978 | 102.8 | 143.9 | -10.36 |
+| 1 | 0.0-10.5 | 2 | 177.5 | 2.503 | 90.2 | 140.4 | -12.42 |
+| 2 | 10.5-21.0 | 4 | 148.9 | 3.978 | 102.8 | 143.9 | -10.36 |
 | 3 | 21.0-31.4 | 2 | 137.4 | 4.275 | 88.4 | 114.1 | -11.54 |
-| 4 | 31.4-41.9 | 2 | 137.4 | 2.944 | 109.5 | 112.6 | -10.88 |
+| 4 | 31.4-41.9 | 2 | 148.9 | 2.944 | 109.5 | 112.6 | -10.88 |
 | 5 | 41.9-52.4 | 3 | 160.3 | 2.918 | 95.9 | 115.0 | -11.89 |
 | 6 | 52.4-62.9 | 2 | 160.3 | 4.777 | 102.1 | 142.6 | -10.81 |
-| 7 | 62.9-73.3 | 1 | 160.3 | 2.38 | 86.3 | 150.1 | -10.69 |
-| 8 | 73.3-83.8 | 2 | 177.5 | 2.537 | 104.1 | 149.4 | -11.57 |
+| 7 | 62.9-73.3 | 1 | 166.1 | 2.38 | 86.3 | 150.1 | -10.69 |
+| 8 | 73.3-83.8 | 2 | 171.8 | 2.537 | 104.1 | 149.4 | -11.57 |
 | 9 | 83.8-94.3 | 1 | 189.0 | 3.407 | 84.5 | 141.5 | -10.65 |
 | 10 | 94.3-104.8 | 2 | 137.4 | 2.867 | 132.3 | 96.8 | -12.23 |
 
-**First 3 seconds:** 1 shot(s), 10 words, mean motion 2.563. First sentence: "They couldn't beat,an empire with an army, so they trained a village girl to destroy it with love." (first full stop at 6.131 s).
+**First 3 seconds:** 1 shot(s), 11 words, mean motion 2.563. First sentence: "They couldn't beat an empire with an army, so they trained a village girl to destroy it with love." (first full stop at 6.048 s).
 
 ## 9. Shot list
 
 | # | time (s) | dur | in | camera move (measured) | scale x | image shift x/y % | shot size | angle | subject / props | setting / light | narration over shot |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 0.00-8.51 | 8.508 | START | push-in | 2.406 | -10.2/-5.6 | EWS | high | palace hall, ranks of soldiers, girl in centre | red pillars, deep perspective | They couldn't beat,an empire with an army, so they trained a village girl to destroy it with love. One mistake and she's dead. |
+| 1 | 0.00-8.51 | 8.508 | START | push-in | 2.406 | -10.2/-5.6 | EWS | high | palace hall, ranks of soldiers, girl in centre | red pillars, deep perspective | They couldn't beat an empire with an army, so they trained a village girl to destroy it with love. One mistake and she's dead. |
 | 2 | 8.55-11.68 | 3.128 | CUT | pull-out | 0.399 | 23.4/21.5 | MS | eye | defeated king, conqueror enthroned behind | red/gold throne, depth staging | Her king had just lost a war and become the Conqueror's |
 | 3 | 11.76-14.47 | 2.711 | WHIP | push-in | 2.042 | 58.5/27.7 | MCU | low | conqueror (bead crown, moustache) | gold robe | servant. The Conqueror's old general warned. |
 | 4 | 14.60-16.27 | 1.668 | WHIP | pull-out | 0.786 | 18.2/5.6 | MCU | eye | old general pointing, "kill him now" | dark armour | Kill him now! |
 | 5 | 16.43-17.14 | 0.709 | WHIP | push-in | 1.743 | -0.8/-0.4 | MS | eye | conqueror enthroned, king foreground | red hall | He didn't. |
-| 6 | 17.18-24.52 | 7.341 | ZOOM | pull-out | 0.165 | -21.2/-44.8 | CU | eye | king tasting stool sample | blue | When the conqueror fell sick, her'king actually tasted his poop to diagnose him. Good news. You'll live. |
+| 6 | 17.18-24.52 | 7.341 | ZOOM | pull-out | 0.165 | -21.2/-44.8 | CU | eye | king tasting stool sample | blue | When the conqueror fell sick, her king actually tasted his poop to diagnose him. Good news. You'll live. |
 | 7 | 24.65-30.16 | 5.505 | WHIP | push-in | 5.585 | 150.5/-0.2 | MS | back | king beside sick conqueror's bed | red bedroom | Grossed out yet strangely moved. The conqueror set him free. Back home, |
 | 8 | 30.49-36.41 | 5.923 | ZOOM | push-in | 4.711 | 2.8/9.0 | CU | eye | king licking gallbladder | blue | her king slept on bare sticks and licked a bitter gallbladder every morning. So he'd never forget his rage. |
-| 9 | 36.58-41.67 | 5.088 | ZOOM | pull-out | 0.239 | -22.7/-71.6 | MS | eye | girl in red silk, trainer behind | river at sunset | Then he found his weapon. A silk washers Legend says |
+| 9 | 36.58-41.67 | 5.088 | ZOOM | pull-out | 0.239 | -22.7/-71.6 | MS | eye | girl in red silk, trainer behind | river at sunset | Then he found his weapon. A silk washer' So beautiful. Legend says |
 | 10 | 41.71-43.50 | 1.793 | CUT | push-in | 1.693 | 20.1/-37.0 | MS | eye | fish staring | underwater, blue light | fish forgot to swim |
 | 11 | 43.63-46.00 | 2.377 | WHIP | pull-out | 0.832 | 51.0/75.1 | MS | eye | girl dancing with silk ribbons | rainy courtyard | when they saw her. Three years of training. |
 | 12 | 46.05-46.67 | 0.626 | MATCH | pan/truck camera-left | 0.975 | 18.9/0.0 | MS | eye | girl dancing, flute | rain, pink light | Dance, music |
 | 13 | 46.71-56.43 | 9.718 | MATCH | pull-out | 0.444 | -114.2/1.8 | MS | eye | girl and trainer face to face | rain, bamboo | walking like she floated. Her trainer fell in love with her. She loved him back. Mission. First he handed her to the Conqueror himself. |
-| 14 | 56.47-59.18 | 2.711 | CUT | push-in | 3.369 | -0.5/-1.2 | CU | eye | conqueror blushing | bead crown | One look andithe Conqueror was hooked. |
+| 14 | 56.47-59.18 | 2.711 | CUT | push-in | 3.369 | -0.5/-1.2 | CU | eye | conqueror blushing | bead crown | One look and,the Conqueror was hooked. |
 | 15 | 59.23-71.45 | 12.221 | CUT | pull-out | 0.575 | 178.5/20.5 | WS | eye | girl walking corridor over jars, lanterns | night, warm lanterns | He built her a palace over giant hollow jars. So every step she took rang like music. He stopped ruling. The old general warned one last time. That girl will destroy us. |
-| 16 | 71.49-81.54 | 10.052 | CUT | push-in | 9.28 | 36.2/13.1 | MS | eye | old general holding sword | red pillars | The Conqueror handed him asword and ordered him to end his life, his dying wish. Cut out my eyes. Hang them on. The city gates so | can watch our enemies march. In years later. |
+| 16 | 71.49-81.54 | 10.052 | CUT | push-in | 9.28 | 36.2/13.1 | MS | eye | old general holding sword | red pillars | The Conqueror handed him a sword and ordered him to end his life, his dying wish. Cut out my eyes. Hang them on. The city gates so can watch our enemies march. In years later. |
 | 17 | 81.79-82.37 | 0.584 | ZOOM | pull-out | 0.357 | -2.4/-5.7 | INS | eye | two eyeballs hung on gate | blue wall |  |
 | 18 | 82.67-89.42 | 6.757 | ZOOM | pull-out | 0.189 | -65.9/-53.6 | WS | eye | city gate, army marching through | fog, fire glow | They marched right through that gate. Cornered, the conqueror covered his face and ended his life. Too ashamed |
 | 19 | 89.46-94.30 | 4.838 | CUT | push-in | 33.898 | 197.1/1.8 | WS | eye | empty gate, red pillars | dusk blue | to meet his general in death. And the girl who brought down an empire. Some say her own king |
 | 20 | 94.39-98.10 | 3.712 | CUT | pull-out | 0.105 | 0.5/-26.0 | WS | eye | king, guards, girl in sack on water | dock | drowned her. Too dangerous to keep alive. Others say |
-| 21 | 98.22-104.77 | 6.548 | ZOOM | push-in | 3.128 | -99.8/8.7 | MS | eye | girl and trainer in boat | misty lake, mountains | her trainer came back and they vanished by boat forever. Her name was. Xi Shis |
+| 21 | 98.22-104.77 | 6.548 | ZOOM | push-in | 3.128 | -99.8/8.7 | MS | eye | girl and trainer in boat | misty lake, mountains | her trainer came back and they vanished by boat forever. Her name was. Xi Shi. |

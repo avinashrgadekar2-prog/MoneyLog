@@ -65,11 +65,18 @@ Units: pixels per frame measured at 270x480 (multiply by 4 for 1080x1920). Image
 
 Shots with >=15% push-in: **19**; with >=15% pull-out: **9**. Frames where the camera is scaling in: 50.8%, scaling out: 27.2%.
 
+**Crash zooms** (>=3 consecutive frames each scaling >=4% in one direction): **40** (22 in, 18 out) = 23.96 per minute.
+
+| metric | mean | sd | min | p10 | median | p90 | max |
+|---|---|---|---|---|---|---|---|
+| Crash zoom length (frames) | 9.6 | 6.704 | 3.0 | 3.0 | 8.0 | 19.0 | 35.0 |
+| Crash zoom total scale (x) | 1.585 | 1.626 | 0.025 | 0.127 | 1.295 | 3.659 | 6.388 |
+
 | metric | mean | sd | min | p10 | median | p90 | max |
 |---|---|---|---|---|---|---|---|
 | Total scale change per shot (x) | 2.948 | 8.336 | 0.005 | 0.128 | 1.317 | 3.212 | 47.455 |
 | Zoom speed per shot (|%/s|) | 38.123 | 64.769 | 2.1 | 4.02 | 22.65 | 63.0 | 368.3 |
-| Camera roll (|deg| per frame) | 0.388 | 2.093 | 0.0 | 0.001 | 0.026 | 0.572 | 66.905 |
+| Camera roll (|deg| per frame) | 0.031 | 0.106 | 0.0 | 0.0 | 0.003 | 0.071 | 1.981 |
 | Tracking inlier fraction | 0.666 | 0.318 | 0.013 | 0.175 | 0.739 | 1.0 | 1.0 |
 
 ## 3. Light, contrast, shadow
@@ -194,34 +201,34 @@ Frames with visual weight in the centre third horizontally: **99.3%**
 | measure | value |
 |---|---|
 | Captions | 96 |
-| Words | 252 |
-| Words per minute | 152.5 |
-| Words per caption (mean) | 2.62 |
-| Caption on-screen time mean / median (s) | 0.868 / 0.833 |
+| Words | 250 |
+| Words per minute | 151.3 |
+| Words per caption (mean) | 2.6 |
+| Caption on-screen time mean / median (s) | 0.865 / 0.833 |
 | Gap between captions (median s) | 0.125 |
-| Runtime covered by captions | 83.2% |
+| Runtime covered by captions | 82.9% |
 | First caption at (s) | 0.125 |
-| Sentences | 24 |
-| Words per sentence (mean) | 10.5 |
+| Sentences | 17 |
+| Words per sentence (mean) | 14.71 |
 | Questions / exclamations | 2 / 1 |
 | Numerals | 4 |
-| Caption height (px at 1080 wide, median) | 76.0 |
-| Caption centre (x%, y% of frame) | 50.0 / 82.8 |
-| Mean OCR confidence | 94.6 |
-| Captions under 75% OCR confidence | 0 |
+| Caption height (px at 1080 wide, median) | 72.0 |
+| Caption centre (x%, y% of frame) | 49.95 / 82.8 |
+| Mean OCR confidence | 93.1 |
+| Captions under 75% OCR confidence | 2 |
 
 | words on screen at once | captions |
 |---|---|
 | 1 | 3 |
-| 2 | 44 |
+| 2 | 45 |
 | 3 | 36 |
-| 4 | 12 |
+| 4 | 11 |
 | 5 | 1 |
 | 6 | 0 |
 
 ### Full script
 
-> He bought every shovel in town, but there's nothing to dig. His store 1s packed with pans and pickaxes that nobody is buying Everyone in town thinks he's going crazy. He just pulls a little bottle out of his pocket and smiles. So what's in the bottle? Up the river at his other store. Customers have started paying for whiskey with something that is definitely not money. One morning he marches into the middle of the street, holds up the bottle and yells, gold, gold, gold from the American River. The whole town laughs at him. A neighbor yells, Sam! The only gold in this town ismy grandma's tooth and she's still using it. What's in the bottle? He tips it and gold dust pours into his hand Here's the catch. It's 1848, in San Francisco. News crawls in on horseback and gold. Rumors come and Nobody moves for a rumor. They move for And that bottle is the proof. Upriver men are digging gold out with kitchen And the only store on the road to the gold is his The neighbor is still laughing when the first man runs for the river. Then ten more, then the neighbor. Within days, the town is empty and almost everyone stops at his store on the way out. They pay 15 for a pan that cost him $0.20. That's 75 times what he paid. He becomes California's first millionaire. The real gold wasn't in the river. It wasin selling the tools to find it.
+> He bought every shovel in town, but there's nothing to dig His store is packed with pans and pickaxes that nobody is buying Everyone in town thinks he's going crazy. He just pulls a little bottle out of his pocket and smiles. So what's in the bottle? Up the river at his other store. Customers have started for whiskey with something that is definitely not money One morning he marches into the middle of the street, holds up the bottle and yells, gold, gold, gold from the American River. The whole town laughs at him. A neighbor yells, Sam! The only gold in this town is my grandma's tooth and she's still using it, What's in the bottle? He tips it and gold dust pours into his hand Here's the catch. It's 1848, in San Francisco News crawls in on horseback and gold. Rumors come and Nobody moves fora rumor They move for And that bottle is the proof Upriver men are digging gold out with kitchen And the only store on the road to the gold is his. The neighbor is still laughing when the first man runs for the river. Then ten more, then the neighbor. Within days, the town is empty and almost everyone stops at his store on the way out They pay 15 for a pan that cost him $0.20. That's 75 times what he paid. He becomes California's first millionaire The real gold the river. It was in selling the tools to find it.
 
 ## 8. Pacing curve (runtime split into 10 equal slices)
 
@@ -229,48 +236,48 @@ Frames with visual weight in the centre third horizontally: **99.3%**
 |---|---|---|---|---|---|---|---|
 | 1 | 0.0-10.0 | 4 | 167.7 | 6.34 | 114.9 | 131.6 | -18.34 |
 | 2 | 10.0-20.0 | 2 | 167.7 | 3.897 | 110.0 | 125.2 | -19.08 |
-| 3 | 20.0-30.1 | 3 | 173.7 | 6.328 | 134.8 | 115.7 | -17.47 |
-| 4 | 30.1-40.1 | 4 | 143.8 | 4.863 | 154.2 | 111.2 | -17.67 |
+| 3 | 20.0-30.1 | 3 | 167.7 | 6.328 | 134.8 | 115.7 | -17.47 |
+| 4 | 30.1-40.1 | 4 | 149.8 | 4.863 | 154.2 | 111.2 | -17.67 |
 | 5 | 40.1-50.1 | 3 | 113.8 | 2.565 | 132.6 | 107.5 | -19.88 |
-| 6 | 50.1-60.1 | 2 | 137.8 | 3.462 | 138.3 | 109.7 | -18.8 |
+| 6 | 50.1-60.1 | 2 | 131.8 | 3.462 | 138.3 | 109.7 | -18.8 |
 | 7 | 60.1-70.1 | 4 | 173.7 | 4.694 | 137.0 | 113.5 | -18.15 |
 | 8 | 70.1-80.1 | 3 | 149.8 | 5.47 | 155.0 | 109.8 | -16.48 |
 | 9 | 80.1-90.2 | 3 | 143.8 | 4.502 | 128.9 | 116.8 | -18.85 |
-| 10 | 90.2-100.2 | 2 | 137.8 | 4.095 | 118.6 | 122.9 | -21.4 |
+| 10 | 90.2-100.2 | 2 | 131.8 | 4.095 | 118.6 | 122.9 | -21.4 |
 
-**First 3 seconds:** 1 shot(s), 8 words, mean motion 6.199. First sentence: "He bought every shovel in town, but there's nothing to dig." (first full stop at 4.333 s).
+**First 3 seconds:** 1 shot(s), 8 words, mean motion 6.199. First sentence: "He bought every shovel in town, but there's nothing to dig His store is packed with pans and pickaxes that nobody is buying Everyone in town thinks he's going crazy." (first full stop at 11.5 s).
 
 ## 9. Shot list
 
 | # | time (s) | dur | in | camera move (measured) | scale x | image shift x/y % | shot size | angle | subject / props | setting / light | narration over shot |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | 0.00-2.71 | 2.708 | START | pull-out | 0.118 | 10.4/-24.7 | CU | eye | storekeeper (top hat, green coat) smug | blue planks, pink | He bought every shovel in town, but there's |
-| 2 | 3.12-4.71 | 1.583 | ZOOM | push-in | 1.692 | 5.1/-21.4 | WS | eye | miner digging empty holes outside General Store | pink street, day | nothing to dig. His store 1s packed |
+| 2 | 3.12-4.71 | 1.583 | ZOOM | push-in | 1.692 | 5.1/-21.4 | WS | eye | miner digging empty holes outside General Store | pink street, day | nothing to dig His store is packed |
 | 3 | 4.92-9.00 | 4.083 | WHIP | push-in | 5.431 | -197.8/39.2 | MS | eye | rack of shovels and pickaxes | shop wall, hard shadows | with pans and pickaxes that nobody is buying Everyone in town |
 | 4 | 9.08-11.46 | 2.375 | WHIP | push-in | 1.308 | -36.5/-0.4 | MS | eye | townsfolk peering through window | shop window | thinks he's going crazy. |
 | 5 | 11.67-17.25 | 5.583 | WHIP | push-in | 3.17 | 43.4/30.6 | MS | eye | storekeeper's torso, hand in pocket | green coat | He just pulls a little bottle out of his pocket and smiles. So what's in the bottle? |
-| 6 | 17.29-21.50 | 4.208 | CUT | tilt/crane camera-down | 0.902 | 1.1/-45.2 | WS | high | empty store, a few customers | interior, hard shadows | Up the river at his other store. Customers have started paying for whiskey |
-| 7 | 21.67-24.58 | 2.917 | WHIP | push-in | 1.805 | -85.7/65.7 | INS | top | gold flake on table, bottle | wooden counter | that is definitely not money. |
+| 6 | 17.29-21.50 | 4.208 | CUT | tilt/crane camera-down | 0.902 | 1.1/-45.2 | WS | high | empty store, a few customers | interior, hard shadows | Up the river at his other store. Customers have started for whiskey |
+| 7 | 21.67-24.58 | 2.917 | WHIP | push-in | 1.805 | -85.7/65.7 | INS | top | gold flake on table, bottle | wooden counter | that is definitely not money |
 | 8 | 24.67-29.42 | 4.75 | ZOOM | pull-out | 0.129 | 41.3/12.6 | WS | eye | storekeeper bursts out of store | pink street | he marches into the middle of the street, holds up the bottle and yells, gold, gold, |
 | 9 | 29.46-29.92 | 0.458 | CUT | push-in | 1.16 | -0.4/0.8 | CU | eye | storekeeper screaming "gold!" | - |  |
 | 10 | 30.17-30.92 | 0.75 | WHIP | push-in | 1.176 | 0.4/-0.0 | INS | eye | hand holding bottle of gold dust | street |  |
 | 11 | 31.00-35.58 | 4.583 | CUT | pull-out | 0.529 | -325.5/-4.5 | WS | eye | storekeeper waving bottle, crowd | street | gold from the American River. The whole town laughs at him. |
-| 12 | 35.62-39.71 | 4.083 | CUT | pull-out | 0.838 | -90.7/-26.0 | CU | eye | miner shouting, hand cupped | pink | A neighbor yells, Sam! The only gold in this town ismy grandma's tooth |
-| 13 | 39.88-42.46 | 2.583 | WHIP | pull-out | 0.783 | 2.8/0.0 | CU | eye | old woman with chicken leg | - | and she's still using it. |
+| 12 | 35.62-39.71 | 4.083 | CUT | pull-out | 0.838 | -90.7/-26.0 | CU | eye | miner shouting, hand cupped | pink | A neighbor yells, Sam! The only gold in this town is my grandma's tooth |
+| 13 | 39.88-42.46 | 2.583 | WHIP | pull-out | 0.783 | 2.8/0.0 | CU | eye | old woman with chicken leg | - | and she's still using it, |
 | 14 | 42.92-45.29 | 2.375 | WHIP | push-in | 1.506 | 14.8/-0.9 | MS | eye | boy in cap | crowd | What's in |
 | 15 | 45.50-48.96 | 3.458 | WHIP | push-in | 2.263 | 10.7/-11.9 | INS | eye | hand tipping gold from bottle | green coat | the bottle? He tips it and gold dust pours |
-| 16 | 49.00-54.62 | 5.625 | CUT | pull-out | 0.005 | -27.9/32.9 | WS | eye | storekeeper in crowd, "It's 1848" | street crowd | into his hand Here's the catch. It's 1848, in San Francisco. News crawls in |
+| 16 | 49.00-54.62 | 5.625 | CUT | pull-out | 0.005 | -27.9/32.9 | WS | eye | storekeeper in crowd, "It's 1848" | street crowd | into his hand Here's the catch. It's 1848, in San Francisco News crawls in |
 | 17 | 54.67-58.17 | 3.5 | CUT | pull-out | 0.098 | -25.2/-29.1 | WS | eye | rider on horse, "and gold" | street | on horseback and gold. Rumors come and |
-| 18 | 58.42-60.25 | 1.833 | WHIP | push-in | 1.42 | 5.0/1.0 | MS | eye | townsfolk motionless | street | Nobody moves for a rumor. |
-| 19 | 60.38-64.17 | 3.792 | WHIP | push-in | 1.302 | 73.9/-11.5 | MS | eye | storekeeper holding bottle | street | They move for And that bottle is the proof. |
+| 18 | 58.42-60.25 | 1.833 | WHIP | push-in | 1.42 | 5.0/1.0 | MS | eye | townsfolk motionless | street | Nobody moves fora rumor |
+| 19 | 60.38-64.17 | 3.792 | WHIP | push-in | 1.302 | 73.9/-11.5 | MS | eye | storekeeper holding bottle | street | They move for And that bottle is the proof |
 | 20 | 64.42-66.71 | 2.292 | ZOOM | push-in | 3.592 | -1.2/43.0 | WS | eye | men panning in river | river valley, glints | Upriver men are digging gold out |
 | 21 | 66.79-68.25 | 1.458 | CUT | push-in | 1.328 | 0.1/6.1 | CU | eye | bearded miner with spoon of gold | - | with kitchen And the only |
-| 22 | 68.38-70.88 | 2.5 | WHIP | push-in | 47.455 | -11.7/68.2 | EWS | eye | lone store on river road | valley | store on the road to the gold is his |
+| 22 | 68.38-70.88 | 2.5 | WHIP | push-in | 47.455 | -11.7/68.2 | EWS | eye | lone store on river road | valley | store on the road to the gold is his. |
 | 23 | 71.08-73.04 | 1.958 | ZOOM | push-in | 1.596 | -5.3/1.7 | CU | eye | neighbour grinning | - | The neighbor is still laughing |
 | 24 | 73.38-79.04 | 5.667 | WHIP | push-in | 1.502 | 15.8/12.0 | EWS | high | miners walking out of town | empty street | man runs for the river. Then ten more, then the neighbor. Within days, |
 | 25 | 79.17-82.88 | 3.708 | WHIP | push-in | 1.325 | -53.7/-3.2 | EWS | eye | empty town | day | the town is empty and almost everyone stops |
-| 26 | 83.08-84.25 | 1.167 | WHIP | push-in | 1.994 | -0.8/4.0 | MS | eye | storekeeper at counter, pan "$15" | shop | on the way out. |
+| 26 | 83.08-84.25 | 1.167 | WHIP | push-in | 1.994 | -0.8/4.0 | MS | eye | storekeeper at counter, pan "$15" | shop | on the way out |
 | 27 | 84.38-86.67 | 2.292 | WHIP | push-in | 1.604 | 83.1/18.9 | CU | eye | storekeeper holding pan "$15" | - | They pay 15 for a pan |
-| 28 | 86.88-94.17 | 7.292 | WHIP | pull-out | 0.849 | -45.8/11.9 | INS | eye | coin stack "x75" graphic | shop front | that cost him $0.20. That's 75 times what he paid. He becomes California's first millionaire. |
-| 29 | 94.42-96.25 | 1.833 | WHIP | tilt/crane camera-down | 1.04 | -0.0/-37.8 | MS | eye | miner holding empty pan | forest river | The real gold wasn't in the river. |
-| 30 | 96.38-100.17 | 3.792 | ZOOM | pull-out | 0.508 | 9.5/22.9 | MS | eye | storekeeper holding pan, smiling | shop | It wasin selling the tools to find it. |
+| 28 | 86.88-94.17 | 7.292 | WHIP | pull-out | 0.849 | -45.8/11.9 | INS | eye | coin stack "x75" graphic | shop front | that cost him $0.20. That's 75 times what he paid. He becomes California's first millionaire |
+| 29 | 94.42-96.25 | 1.833 | WHIP | tilt/crane camera-down | 1.04 | -0.0/-37.8 | MS | eye | miner holding empty pan | forest river | The real gold the river. |
+| 30 | 96.38-100.17 | 3.792 | ZOOM | pull-out | 0.508 | 9.5/22.9 | MS | eye | storekeeper holding pan, smiling | shop | It was in selling the tools to find it. |

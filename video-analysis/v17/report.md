@@ -67,11 +67,18 @@ Units: pixels per frame measured at 270x480 (multiply by 4 for 1080x1920). Image
 
 Shots with >=15% push-in: **11**; with >=15% pull-out: **9**. Frames where the camera is scaling in: 48.2%, scaling out: 24.9%.
 
+**Crash zooms** (>=3 consecutive frames each scaling >=4% in one direction): **17** (10 in, 7 out) = 12.02 per minute.
+
 | metric | mean | sd | min | p10 | median | p90 | max |
 |---|---|---|---|---|---|---|---|
-| Total scale change per shot (x) | 1.412 | 1.427 | 0.032 | 0.357 | 1.016 | 2.851 | 7.221 |
-| Zoom speed per shot (|%/s|) | 33.752 | 51.504 | 0.0 | 2.08 | 13.6 | 84.76 | 246.1 |
-| Camera roll (|deg| per frame) | 0.535 | 6.073 | 0.0 | 0.004 | 0.044 | 0.571 | 166.972 |
+| Crash zoom length (frames) | 7.882 | 4.269 | 3.0 | 3.0 | 8.0 | 13.6 | 17.0 |
+| Crash zoom total scale (x) | 1.276 | 0.945 | 0.238 | 0.404 | 1.178 | 2.354 | 3.937 |
+
+| metric | mean | sd | min | p10 | median | p90 | max |
+|---|---|---|---|---|---|---|---|
+| Total scale change per shot (x) | 1.444 | 1.402 | 0.339 | 0.444 | 1.016 | 2.851 | 7.221 |
+| Zoom speed per shot (|%/s|) | 30.788 | 49.77 | 0.0 | 2.08 | 13.6 | 74.98 | 246.1 |
+| Camera roll (|deg| per frame) | 0.075 | 0.163 | 0.0 | 0.0 | 0.023 | 0.192 | 1.784 |
 | Tracking inlier fraction | 0.748 | 0.269 | 0.0 | 0.334 | 0.85 | 1.0 | 1.0 |
 
 ## 3. Light, contrast, shadow
@@ -195,27 +202,27 @@ Frames with visual weight in the centre third horizontally: **94.7%**
 
 | measure | value |
 |---|---|
-| Captions | 89 |
+| Captions | 90 |
 | Words | 201 |
 | Words per minute | 144.3 |
-| Words per caption (mean) | 2.26 |
-| Caption on-screen time mean / median (s) | 0.876 / 0.875 |
-| Gap between captions (median s) | 0.042 |
-| Runtime covered by captions | 92.0% |
+| Words per caption (mean) | 2.23 |
+| Caption on-screen time mean / median (s) | 0.854 / 0.875 |
+| Gap between captions (median s) | 0.083 |
+| Runtime covered by captions | 90.6% |
 | First caption at (s) | 0.083 |
 | Sentences | 35 |
 | Words per sentence (mean) | 5.74 |
 | Questions / exclamations | 1 / 0 |
 | Numerals | 2 |
-| Caption height (px at 1080 wide, median) | 78.0 |
-| Caption centre (x%, y% of frame) | 50.0 / 80.4 |
-| Mean OCR confidence | 95.1 |
+| Caption height (px at 1080 wide, median) | 70.0 |
+| Caption centre (x%, y% of frame) | 49.95 / 80.4 |
+| Mean OCR confidence | 94.9 |
 | Captions under 75% OCR confidence | 0 |
 
 | words on screen at once | captions |
 |---|---|
-| 1 | 11 |
-| 2 | 49 |
+| 1 | 13 |
+| 2 | 48 |
 | 3 | 24 |
 | 4 | 5 |
 | 5 | 0 |
@@ -223,20 +230,20 @@ Frames with visual weight in the centre third horizontally: **94.7%**
 
 ### Full script
 
-> One of the smartest men on earth, is about to lose a fortune over one dumb decision. His math still sends rockets to space today. His name? lsaac Newton. And right now, he can't stop staring ata stock he already sold. He doubled his money. Smart move. But the price won't stop climbing. The stock is the South Sea Company. Everyone in London is buying. Lords, shopkeepers. Even the King himself. Every day, someone he knows gets rich. He can't stand watching everyone else win. So he buys back in at double the price he sold for. And this time he goes big. A huge part of his life savings. At 77 years old. Now he's part of the madness for a few weeks. It feels perfect. Then it cracks. People realize the company barely makes any money. No ships full of treasure. Just big promises. The price falls. Then it falls faster. People run the streets begging anyone to buy their shares. Nobody, will. Thousands of families lose everything. And Newton loses 20,000 pounds. That's millions of dollars in today's money. Newton is crushed. He sighs. I can. Calculate the motion of the stars, but not the madness of people.
+> One of the smartest men on earth, is about to lose a fortune over one dumb decision. His math still sends rockets to space today. His name? Isaac Newton. And right now, he can't stop staring stock he already sold. He doubled his money. Smart move. But the price won't stop climbing. The stock is the South Sea Company. Everyone in London is buying. Lords, shopkeepers. Even the King himself. Every day, someone he knows gets rich. He can't stand watching everyone else win. So he buys back in at double the price he sold for. And this time he goes big. A huge part of his life savings. At 77 years old. Now he's part of the madness for a few weeks. It feels perfect. Then it cracks. People realize the company barely makes any money. No ships full of treasure. Just big promises. The price falls. Then it falls faster. People run through the streets begging anyone to buy their shares. Nobody will. Thousands of families lose everything. And Newton loses 20,000 pounds. That's millions of dollars in today's money. Newton is crushed. He sighs. I can. Calculate the motion of the stars, but not the madness of people.
 
 ## 8. Pacing curve (runtime split into 10 equal slices)
 
 | slice | seconds | new shots | words/min | motion | luma | saturation | audio RMS dBFS |
 |---|---|---|---|---|---|---|---|
 | 1 | 0.0-8.5 | 2 | 176.8 | 2.805 | 103.8 | 122.2 | -19.51 |
-| 2 | 8.5-17.0 | 2 | 127.3 | 2.467 | 88.6 | 129.3 | -19.83 |
+| 2 | 8.5-17.0 | 2 | 120.2 | 2.467 | 88.6 | 129.3 | -19.83 |
 | 3 | 17.0-25.4 | 4 | 155.6 | 3.14 | 103.6 | 102.5 | -21.37 |
 | 4 | 25.4-33.9 | 2 | 120.2 | 2.873 | 103.5 | 117.2 | -19.9 |
 | 5 | 33.9-42.4 | 3 | 176.8 | 3.236 | 102.0 | 104.5 | -20.86 |
 | 6 | 42.4-50.9 | 1 | 141.5 | 2.288 | 105.5 | 109.0 | -20.71 |
 | 7 | 50.9-59.4 | 4 | 134.4 | 1.941 | 94.7 | 123.5 | -20.63 |
-| 8 | 59.4-67.9 | 1 | 134.4 | 2.631 | 82.4 | 126.6 | -18.38 |
+| 8 | 59.4-67.9 | 1 | 141.5 | 2.631 | 82.4 | 126.6 | -18.38 |
 | 9 | 67.9-76.3 | 4 | 120.2 | 3.074 | 102.5 | 117.0 | -20.07 |
 | 10 | 76.3-84.8 | 2 | 134.4 | 2.34 | 90.9 | 123.2 | -20.9 |
 
@@ -248,11 +255,11 @@ Frames with visual weight in the centre third horizontally: **94.7%**
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | 0.00-6.17 | 6.167 | START | pull-out | 0.454 | 29.7/17.3 | MS | eye | scientist (white wig) handing money bag | window grid, warm | One of the smartest men on earth, is about to lose a fortune over one dumb decision. |
 | 2 | 6.62-9.67 | 3.042 | ZOOM | pull-out | 0.642 | 3.8/7.9 | WS | low | rocket on launch pad | night, smoke | sends rockets to space today. |
-| 3 | 10.00-16.38 | 6.375 | ZOOM | push-in | 1.565 | -23.0/1.3 | MS | back | scientist from behind | office, window light | lsaac Newton. And right now, he can't stop staring ata stock he already sold. |
+| 3 | 10.00-16.38 | 6.375 | ZOOM | push-in | 1.565 | -23.0/1.3 | MS | back | scientist from behind | office, window light | Isaac Newton. And right now, he can't stop staring stock he already sold. |
 | 4 | 16.50-19.00 | 2.5 | WHIP | static camera, subject motion | 0.951 | -1.9/2.1 | MS | eye | scientist with money bags | window, backlit | his money. Smart move. |
 | 5 | 19.04-20.88 | 1.833 | CUT | push-in | 1.283 | -41.9/15.9 | INS | eye | share price board 640/510/420/350 | blue board | But the price won't stop climbing. |
 | 6 | 21.00-24.17 | 3.167 | WHIP | push-in | 1.557 | 13.9/4.5 | MS | eye | scientist holding apple | window light | The stock is the South Sea Company. Everyone |
-| 7 | 24.21-24.67 | 0.458 | FGWIPE | pull-out | 0.204 | 4.0/3.8 | WS | eye | crowd queuing in street | London street, sun |  |
+| 7 | 24.21-24.67 | 0.458 | FGWIPE | pull-out | 0.438 | 4.0/3.8 | WS | eye | crowd queuing in street | London street, sun |  |
 | 8 | 24.83-28.88 | 4.042 | WHIP | push-in | 7.221 | -101.3/13.2 | MS | eye | shopkeeper (tricorn) with money bag | street | is buying. Lords, shopkeepers. Even the King himself. |
 | 9 | 29.04-30.50 | 1.458 | WHIP | push-in | 1.281 | -6.2/-0.9 | MS | eye | king with charter, glow | gold light | Every day, |
 | 10 | 30.54-36.04 | 5.5 | FGWIPE | push-in | 3.112 | -48.7/6.7 | MCU | eye | scientist holding apple | window | someone he knows gets rich. He can't stand watching everyone else win. So he buys |
@@ -262,9 +269,9 @@ Frames with visual weight in the centre third horizontally: **94.7%**
 | 14 | 47.08-52.08 | 5.0 | ZOOM | pull-out | 0.52 | 12.5/28.3 | MS | eye | scientist, coins | window | part of the madness for a few weeks. It feels perfect. Then it cracks. |
 | 15 | 52.12-53.88 | 1.75 | CUT | push-in | 2.876 | 1.9/0.9 | INS | eye | price board 1000, crash line | blue board | People realize |
 | 16 | 54.42-57.17 | 2.75 | ZOOM | pull-out | 0.868 | 2.0/-1.6 | MS | eye | three investors with ledger | board | barely makes any money. No ships full of treasure. |
-| 17 | 57.42-59.17 | 1.75 | FGWIPE | pull-out | 0.032 | 19.1/2.9 | WS | eye | sailing ship at harbour | city, daylight | Just big promises. |
-| 18 | 59.21-64.08 | 4.875 | CUT | push-in | 1.958 | -23.8/-28.5 | MS | back | man at board, price falls | blue board | The price falls. Then it falls faster. People run the streets |
-| 19 | 64.46-68.92 | 4.458 | FGWIPE | pull-out | 0.563 | 10.5/-6.8 | MS | eye | ruined man in street | alley | begging anyone to buy their shares. Nobody, will. Thousands of families |
+| 17 | 57.42-59.17 | 1.75 | FGWIPE | pull-out | 0.6 | 19.1/2.9 | WS | eye | sailing ship at harbour | city, daylight | Just big promises. |
+| 18 | 59.21-64.08 | 4.875 | CUT | push-in | 1.958 | -23.8/-28.5 | MS | back | man at board, price falls | blue board | The price falls. Then it falls faster. People run through the streets |
+| 19 | 64.46-68.92 | 4.458 | FGWIPE | pull-out | 0.563 | 10.5/-6.8 | MS | eye | ruined man in street | alley | begging anyone to buy their shares. Nobody will. Thousands of families |
 | 20 | 68.96-69.62 | 0.667 | CUT | static camera, subject motion | 0.926 | -2.3/-1.8 | MS | eye | man in tricorn at door | brick, lamp | lose everything. |
 | 21 | 69.83-71.75 | 1.917 | WHIP | pull-out | 0.339 | -23.6/-13.9 | WS | high | street, people walking | dusk | And Newton loses |
 | 22 | 71.79-72.62 | 0.833 | CUT | push-in | 2.813 | -8.4/-26.6 | INS | eye | candles, "20,000 pounds" | candlelight | 20,000 pounds. |

@@ -68,11 +68,18 @@ Units: pixels per frame measured at 270x480 (multiply by 4 for 1080x1920). Image
 
 Shots with >=15% push-in: **13**; with >=15% pull-out: **4**. Frames where the camera is scaling in: 43.9%, scaling out: 23.8%.
 
+**Crash zooms** (>=3 consecutive frames each scaling >=4% in one direction): **26** (16 in, 10 out) = 19.01 per minute.
+
 | metric | mean | sd | min | p10 | median | p90 | max |
 |---|---|---|---|---|---|---|---|
-| Total scale change per shot (x) | 4.14 | 8.773 | 0.536 | 0.772 | 1.312 | 7.01 | 42.558 |
-| Zoom speed per shot (|%/s|) | 240.405 | 669.875 | 1.3 | 3.87 | 10.45 | 277.26 | 3025.2 |
-| Camera roll (|deg| per frame) | 0.619 | 4.091 | 0.0 | 0.002 | 0.046 | 0.727 | 84.762 |
+| Crash zoom length (frames) | 10.923 | 7.985 | 3.0 | 3.5 | 8.5 | 25.0 | 31.0 |
+| Crash zoom total scale (x) | 3.478 | 6.25 | 0.286 | 0.463 | 1.281 | 8.088 | 31.759 |
+
+| metric | mean | sd | min | p10 | median | p90 | max |
+|---|---|---|---|---|---|---|---|
+| Total scale change per shot (x) | 4.157 | 8.769 | 0.536 | 0.772 | 1.317 | 7.01 | 42.558 |
+| Zoom speed per shot (|%/s|) | 240.523 | 669.833 | 1.3 | 5.42 | 10.45 | 277.26 | 3025.2 |
+| Camera roll (|deg| per frame) | 0.05 | 0.153 | 0.0 | 0.0 | 0.005 | 0.134 | 3.398 |
 | Tracking inlier fraction | 0.64 | 0.3 | 0.0 | 0.191 | 0.689 | 1.0 | 1.0 |
 
 ## 3. Light, contrast, shadow
@@ -197,34 +204,34 @@ Frames with visual weight in the centre third horizontally: **99.0%**
 | measure | value |
 |---|---|
 | Captions | 82 |
-| Words | 212 |
-| Words per minute | 155.4 |
-| Words per caption (mean) | 2.59 |
-| Caption on-screen time mean / median (s) | 0.871 / 0.834 |
+| Words | 210 |
+| Words per minute | 154.0 |
+| Words per caption (mean) | 2.56 |
+| Caption on-screen time mean / median (s) | 0.865 / 0.833 |
 | Gap between captions (median s) | 0.125 |
-| Runtime covered by captions | 87.1% |
+| Runtime covered by captions | 86.5% |
 | First caption at (s) | 0.083 |
 | Sentences | 23 |
-| Words per sentence (mean) | 9.22 |
+| Words per sentence (mean) | 9.13 |
 | Questions / exclamations | 0 / 2 |
 | Numerals | 3 |
 | Caption height (px at 1080 wide, median) | 67.0 |
 | Caption centre (x%, y% of frame) | 50.0 / 78.7 |
-| Mean OCR confidence | 95.3 |
+| Mean OCR confidence | 94.9 |
 | Captions under 75% OCR confidence | 0 |
 
 | words on screen at once | captions |
 |---|---|
 | 1 | 6 |
-| 2 | 33 |
+| 2 | 34 |
 | 3 | 32 |
-| 4 | 11 |
+| 4 | 10 |
 | 5 | 0 |
 | 6 | 0 |
 
 ### Full script
 
-> He jumps out of a moving train and a cowboy jumps right after. Two years earlier, that same cowboy meets a friendly man who shares his secret how to make a lot of money on the stock market. Frank has big dreams, so he borrows $45,000 in cash and hands it to the man. The man takes the money and disappears. Frank panics. He goes straight to The police do nothing. Now Frank is furious. He grabs a gun and he goes on a manhunt. 18 states, and two years later, Frank walks into a small cafe in Florida. The thief sees him and panics. Frank grabs him. The thief yells, help! He's robbing me! The whole cafe takes Frank down and the thief gets away again. Or so he thinks. Outside. Frank's son is waiting for him with a gun. Frank puts the thief on a train home to finally get justice, but the thief jumps off the train and Frank jumps with him. He catches him and drags him all the way back to Texas. Frank never sees his money again, so he makes it his life's mission. Take down every thief he can find. He stops over 100 criminals and the man who robbed him. He never walks out.
+> He jumps out of a moving train and a cowboy jumps right after. Two years earlier, that same cowboy meets a friendly man who shares his secret how to make a lot of money on the stock market. Frank has big dreams, so he borrows $45,000 in cash and hands it to the man. The man takes the money and disappears. Frank panics. He goes straight to the police. do nothing. Now Frank is furious. He grabs a gun and he goes on a manhunt. 18 states, and two years later, Frank walks into a small cafe in Florida. The thief sees him and panics. Frank grabs him. The thief yells, help! He's robbing me! The whole cafe takes Frank down and the thief gets away again. Or so he thinks. Outside. Frank's son is waiting for him with a gun. Frank puts the thief train home to finally get justice, but the thief jumps off the train and Frank jumps with him. He catches him and drags him all the way back to Texas. Frank never sees his money again, so he makes it his life's mission. Take down every thief he can find. He stops over 100 criminals and the man who robbed him. He never walks out.
 
 ## 8. Pacing curve (runtime split into 10 equal slices)
 
@@ -237,7 +244,7 @@ Frames with visual weight in the centre third horizontally: **99.0%**
 | 5 | 32.8-41.0 | 1 | 146.3 | 4.282 | 111.4 | 123.8 | -20.37 |
 | 6 | 41.0-49.2 | 3 | 139.0 | 3.654 | 102.5 | 132.3 | -18.39 |
 | 7 | 49.2-57.4 | 2 | 131.6 | 4.26 | 132.9 | 89.2 | -20.24 |
-| 8 | 57.4-65.6 | 1 | 190.1 | 3.966 | 100.6 | 114.7 | -18.0 |
+| 8 | 57.4-65.6 | 1 | 175.5 | 3.966 | 100.6 | 114.7 | -18.0 |
 | 9 | 65.6-73.8 | 1 | 175.5 | 3.171 | 111.0 | 153.1 | -18.32 |
 | 10 | 73.8-82.0 | 2 | 146.3 | 4.342 | 90.1 | 141.6 | -19.52 |
 
@@ -251,11 +258,11 @@ Frames with visual weight in the centre third horizontally: **99.0%**
 | 2 | 4.25-5.46 | 1.208 | CUT | static camera, subject motion | 0.913 | 12.3/-7.1 | EWS | eye | train across prairie, title "Dallas Texas 191x" | golden prairie | Two years earlier, |
 | 3 | 5.54-8.75 | 3.208 | DISSOLVE | push-in | 3.66 | -29.8/1.0 | MS | low | cowboy (blond quiff, bandana) | bank hall, window light shafts | that same cowboy meets a friendly man who shares |
 | 4 | 8.79-11.29 | 2.5 | CUT | push-in | 1.245 | -6.3/18.4 | MCU | eye | conman grinning, pinstripe suit | blue hall | his secret how to make a lot of money |
-| 5 | 11.33-13.54 | 2.208 | CUT | push-in | 1.379 | 30.2/-2.5 | INS | eye | handshake | chequered floor, warm | on the stock market. |
+| 5 | 11.33-13.54 | 2.208 | CUT | push-in | 1.39 | 30.2/-2.5 | INS | eye | handshake | chequered floor, warm | on the stock market. |
 | 6 | 13.58-14.62 | 1.042 | CUT | static / subtle drift | 0.944 | 8.2/-1.4 | CU | eye | cowboy grinning, big dreams | warm | Frank has big dreams, |
 | 7 | 14.79-23.54 | 8.75 | ZOOM | pull-out | 0.771 | -44.0/6.8 | MS | eye | cowboy hands money bag to conman | window light | so he borrows $45,000 in cash and hands it to the man. The man takes the money and disappears. |
 | 8 | 23.58-25.25 | 1.667 | CUT | push-in | 7.09 | 2.7/1.7 | MCU | eye | cowboy panics | wall clock | Frank panics. He goes |
-| 9 | 25.83-28.62 | 2.792 | WHIP | push-in | 42.558 | -39.2/22.1 | MS | back | cowboy to sheriff | police office | The police do nothing. |
+| 9 | 25.83-28.62 | 2.792 | WHIP | push-in | 42.558 | -39.2/22.1 | MS | back | cowboy to sheriff | police office | the police. do nothing. |
 | 10 | 28.83-30.54 | 1.708 | WHIP | static camera, subject motion | 0.906 | 6.7/-4.5 | CU | eye | cowboy furious, fist raised | jail bars | Now Frank is furious. |
 | 11 | 30.67-30.71 | 0.042 | CUT | push-in | 1.156 | 26.8/1.5 | WS | eye | cowboy at workbench | dark blue room |  |
 | 12 | 30.96-38.92 | 7.958 | ZOOM | pan/truck camera-left | 1.105 | 74.6/74.3 | MCU | eye | cowboy, "18 states" | night street | He grabs a gun and he goes on a manhunt. 18 states, and two years later, Frank walks into a small cafe in Florida. |
@@ -265,7 +272,7 @@ Frames with visual weight in the centre third horizontally: **99.0%**
 | 16 | 48.54-49.46 | 0.917 | WHIP | pull-out | 0.784 | 4.2/1.5 | WS | top | brawl from above | patterned floor | and the thief |
 | 17 | 49.71-53.92 | 4.208 | WHIP | push-in | 1.545 | 21.7/-8.8 | MS | eye | conman adjusting tie | shopfront, awning | Or so he thinks. Outside. |
 | 18 | 54.21-58.04 | 3.833 | WHIP | pull-out | 0.668 | -81.5/-2.7 | MS | back | conman with gun at shop door | street, daylight | Frank's son is waiting for him with a gun. Frank puts the thief |
-| 19 | 58.08-68.54 | 10.458 | WHIP | push-in | 1.466 | 87.5/56.1 | MS | eye | figure flying through debris | desert, orange | on a train home to finally get justice, but the thief jumps off the train and Frank jumps with him. He catches him and drags him all the way back to Texas. |
+| 19 | 58.08-68.54 | 10.458 | WHIP | push-in | 1.821 | 87.5/56.1 | MS | eye | figure flying through debris | desert, orange | train home to finally get justice, but the thief jumps off the train and Frank jumps with him. He catches him and drags him all the way back to Texas. |
 | 20 | 68.67-76.79 | 8.125 | WHIP | push-in | 1.955 | 17.4/4.0 | MS | back | cowboy facing wall of wanted posters | blue, slatted light | Frank never sees his money again, so he makes it his life's mission. Take down every thief he can find. He stops over |
 | 21 | 77.21-77.38 | 0.167 | ZOOM | push-in | 1.564 | 0.3/0.3 | CU | eye | conman, aged, red monochrome | red full-frame tint |  |
 | 22 | 77.42-82.04 | 4.625 | DISSOLVE | push-in | 11.367 | -11.8/14.5 | MS | eye | conman behind bars | blue jail | 100 criminals and the man who robbed him. He never walks out. |

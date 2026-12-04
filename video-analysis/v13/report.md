@@ -68,11 +68,18 @@ Units: pixels per frame measured at 270x480 (multiply by 4 for 1080x1920). Image
 
 Shots with >=15% push-in: **20**; with >=15% pull-out: **5**. Frames where the camera is scaling in: 40.8%, scaling out: 19.5%.
 
+**Crash zooms** (>=3 consecutive frames each scaling >=4% in one direction): **37** (28 in, 9 out) = 18.72 per minute.
+
 | metric | mean | sd | min | p10 | median | p90 | max |
 |---|---|---|---|---|---|---|---|
-| Total scale change per shot (x) | 10.721 | 43.836 | 0.03 | 0.487 | 2.042 | 5.535 | 250.418 |
-| Zoom speed per shot (|%/s|) | 42.732 | 57.559 | 0.3 | 3.1 | 28.9 | 69.8 | 319.3 |
-| Camera roll (|deg| per frame) | 0.868 | 7.992 | 0.0 | 0.003 | 0.053 | 0.656 | 178.272 |
+| Crash zoom length (frames) | 9.054 | 4.964 | 3.0 | 3.0 | 8.0 | 14.8 | 25.0 |
+| Crash zoom total scale (x) | 2.103 | 1.519 | 0.074 | 0.426 | 1.766 | 3.884 | 7.149 |
+
+| metric | mean | sd | min | p10 | median | p90 | max |
+|---|---|---|---|---|---|---|---|
+| Total scale change per shot (x) | 10.718 | 43.836 | 0.03 | 0.487 | 2.042 | 5.535 | 250.418 |
+| Zoom speed per shot (|%/s|) | 42.055 | 57.377 | 0.3 | 3.1 | 27.5 | 65.2 | 319.3 |
+| Camera roll (|deg| per frame) | 0.07 | 0.186 | 0.0 | 0.0 | 0.009 | 0.209 | 3.391 |
 | Tracking inlier fraction | 0.653 | 0.289 | 0.0 | 0.198 | 0.688 | 0.996 | 1.0 |
 
 ## 3. Light, contrast, shadow
@@ -196,35 +203,35 @@ Frames with visual weight in the centre third horizontally: **95.9%**
 
 | measure | value |
 |---|---|
-| Captions | 124 |
-| Words | 315 |
-| Words per minute | 160.4 |
-| Words per caption (mean) | 2.54 |
-| Caption on-screen time mean / median (s) | 0.839 / 0.772 |
+| Captions | 126 |
+| Words | 316 |
+| Words per minute | 161.0 |
+| Words per caption (mean) | 2.51 |
+| Caption on-screen time mean / median (s) | 0.811 / 0.751 |
 | Gap between captions (median s) | 0.084 |
-| Runtime covered by captions | 87.8% |
-| First caption at (s) | 0.083 |
+| Runtime covered by captions | 86.2% |
+| First caption at (s) | 0.125 |
 | Sentences | 44 |
-| Words per sentence (mean) | 7.16 |
+| Words per sentence (mean) | 7.18 |
 | Questions / exclamations | 2 / 2 |
 | Numerals | 7 |
-| Caption height (px at 1080 wide, median) | 79.0 |
+| Caption height (px at 1080 wide, median) | 78.5 |
 | Caption centre (x%, y% of frame) | 50.0 / 79.1 |
-| Mean OCR confidence | 94.9 |
-| Captions under 75% OCR confidence | 1 |
+| Mean OCR confidence | 94.3 |
+| Captions under 75% OCR confidence | 3 |
 
 | words on screen at once | captions |
 |---|---|
-| 1 | 5 |
-| 2 | 59 |
-| 3 | 49 |
-| 4 | 10 |
+| 1 | 6 |
+| 2 | 60 |
+| 3 | 51 |
+| 4 | 8 |
 | 5 | 1 |
 | 6 | 0 |
 
 ### Full script
 
-> He jumps onto a stranger's yacht and smashes his shoulder into the door. Over and over. If the owners come back now, he's not walking off this boat alive. 26 days earlier, a 14 year old girl steps outside her house. A strange car pulls up. A grown man is at the wheel. He drives off with her. She's gone. Frank Gervasi is. Her dad is terrified. Every day he drives up and down the island with her picture, begging for help. He offers $15,000 fo anyone who brings her home. Meanwhile, police say that man trades her to other men for money and drugs. They keep her drugged. They do terrible things to her. Now she's hidden ona yacht behind a net, and the owner is about to sail away with the dad's little girl on board. Then on day 26, a woman calls. Your daughter is on a boat. I'm too scared to go near it. Those are very dangerous men. He calls the police, but he gets there first. He is furious. He does not wait. He hits the door. It bursts open. Dark. Silent. Every room is empty. Then at the very back, behind the net, something moves. Oh my God! Dad! What are you doing here? She throws her arms around him. He doesn't let go. Minutes later, the police pull up. So does the yacht's owner. Right into their arms. e But how did the woman on the phone know she is one of them? The night before, she traded his daughter to a drug dealer. Then she called for the $15,000. She doesn't She gets 12 years in prison. 13 people end up in handcuffs. The yacht owner and the man accused of taking her now face life in prison She said they were very dangerous men. But the most dangerous man on that dock was a dad.
+> He jumps onto a stranger's yacht and smashes his shoulder into the door. Over and over. if the owners come back now, he's not walking off this boat alive. 26 days earlier, a 14 year old girl steps outside her house. A strange car pulls up. A grown man is at the wheel. He drives off with her. She's gone. Frank Gervasi is. Her dad is terrified. Every day he drives up and down the island with her picture, begging for help. He offers $15,000 to anyone who brings her home. Meanwhile, police say that man trades her to other men for money and drugs. They keep her drugged. They do terrible things to her. Now she's hidden on a yacht behind a net, and the owner is about to sail away with the dad's little girl on board. Then on day 26, a woman calls. Your daughter boat. I'm too scared to go near it. Those are very dangerous men. He calls the police, but he gets there first. He is furious. He does not wait. He hits the door. It bursts open. Dark. Silent. Every room is empty. Then at the very back, behind the net, something moves. Oh my God! Dad! What are you doing here? She throws her arms around him. He doesn't let go. Minutes later, the police pull up. So does the yacht's owner. Drunk. , Right into their arms. But how did the woman on the phone know she is one of them? The night before, she traded his daughter to a drug dealer. Then she called for the $15,000. She doesn't get a She gets 12 years in prison. 13 people end up in handcuffs. The yacht owner and the man accused of taking her now face life in prison. She said they were very dangerous men. But the most dangerous man on that dock was a dad.
 
 ## 8. Pacing curve (runtime split into 10 equal slices)
 
@@ -233,12 +240,12 @@ Frames with visual weight in the centre third horizontally: **95.9%**
 | 1 | 0.0-11.9 | 3 | 161.9 | 3.895 | 84.0 | 148.3 | -17.86 |
 | 2 | 11.9-23.7 | 5 | 166.9 | 1.855 | 103.2 | 119.5 | -18.66 |
 | 3 | 23.7-35.6 | 4 | 141.6 | 2.479 | 99.4 | 121.2 | -18.63 |
-| 4 | 35.6-47.4 | 2 | 182.1 | 3.049 | 77.9 | 130.9 | -19.5 |
-| 5 | 47.4-59.3 | 3 | 172.0 | 2.816 | 88.6 | 138.4 | -16.03 |
+| 4 | 35.6-47.4 | 2 | 187.2 | 3.049 | 77.9 | 130.9 | -19.5 |
+| 5 | 47.4-59.3 | 3 | 156.8 | 2.816 | 88.6 | 138.4 | -16.03 |
 | 6 | 59.3-71.2 | 3 | 146.7 | 4.104 | 72.5 | 150.8 | -18.35 |
 | 7 | 71.2-83.0 | 2 | 146.7 | 2.999 | 76.2 | 131.8 | -23.25 |
-| 8 | 83.0-94.9 | 3 | 166.9 | 2.572 | 80.6 | 159.0 | -20.9 |
-| 9 | 94.9-106.8 | 4 | 141.6 | 3.497 | 91.7 | 130.6 | -20.32 |
+| 8 | 83.0-94.9 | 3 | 172.0 | 2.572 | 80.6 | 159.0 | -20.9 |
+| 9 | 94.9-106.8 | 4 | 151.7 | 3.497 | 91.7 | 130.6 | -20.32 |
 | 10 | 106.8-118.6 | 2 | 166.9 | 2.787 | 82.3 | 126.0 | -21.77 |
 
 **First 3 seconds:** 1 shot(s), 10 words, mean motion 6.38. First sentence: "He jumps onto a stranger's yacht and smashes his shoulder into the door." (first full stop at 4.421 s).
@@ -257,24 +264,24 @@ Frames with visual weight in the centre third horizontally: **95.9%**
 | 8 | 22.94-24.02 | 1.084 | CUT | push-in | 4.73 | -0.9/11.0 | WS | eye | pickup on empty road | dawn, fog | Her dad |
 | 9 | 24.07-27.07 | 3.003 | CUT | push-in | 4.513 | 2.7/30.0 | MCU | eye | dad gripping wheel | truck cab | is terrified. Every day he drives up |
 | 10 | 27.40-29.53 | 2.127 | WHIP | push-in | 2.008 | 31.4/-9.1 | WS | eye | blue pickup by sea | sunset | the island with her picture, begging for help. |
-| 11 | 29.66-33.03 | 3.378 | FGWIPE | push-in | 1.496 | -17.7/2.4 | MS | eye | dad holding missing poster | truck window, night | He offers $15,000 fo anyone |
+| 11 | 29.66-33.03 | 3.378 | FGWIPE | push-in | 1.496 | -17.7/2.4 | MS | eye | dad holding missing poster | truck window, night | He offers $15,000 to anyone |
 | 12 | 33.08-35.99 | 2.92 | CUT | static / subtle drift | 1.092 | 0.7/0.9 | MS | eye | old couple, police | night street | who brings her home. Meanwhile, police say that |
 | 13 | 36.04-42.83 | 6.798 | CUT | push-in | 8.574 | 13.1/-0.8 | MS | eye | drug handoff, girl in background | night, rain | man trades her to other men for money and drugs. They keep her drugged. They do terrible things to her. |
-| 14 | 43.29-48.72 | 5.422 | WHIP | push-in | 3.961 | -159.4/117.2 | CU | eye | girl behind net | pink net foreground | ona yacht behind a net, and the owner is about to sail away with the dad's |
+| 14 | 43.29-48.72 | 5.422 | WHIP | push-in | 3.73 | -159.4/117.2 | CU | eye | girl behind net | pink net foreground | Now she's hidden on a yacht behind a net, and the owner is about to sail away with the dad's |
 | 15 | 48.84-52.39 | 3.545 | CUT | pull-out | 0.03 | -11.3/16.6 | MS | eye | drunk yacht captain at wheel | moon | little girl on board. Then on day 26, |
 | 16 | 52.47-53.68 | 1.21 | ZOOM | pull-out | 0.727 | -3.1/-5.7 | MS | eye | dad's fist on table, phone | diner | a woman calls. |
-| 17 | 54.01-60.02 | 6.006 | WHIP | push-in | 3.389 | -38.1/2.3 | MS | eye | woman on phone in diner | neon diner | Your daughter is on a boat. I'm too scared to go near it. Those are very dangerous men. He calls |
+| 17 | 54.01-60.02 | 6.006 | WHIP | push-in | 3.389 | -38.1/2.3 | MS | eye | woman on phone in diner | neon diner | Your daughter boat. I'm too scared to go near it. Those are very dangerous men. He calls |
 | 18 | 60.06-63.77 | 3.712 | CUT | pan/truck camera-right | 1.111 | -192.9/42.0 | MS | eye | dad running | street, night | the police, but he gets there first. He is furious. |
 | 19 | 64.15-70.11 | 5.964 | WHIP | push-in | 3.516 | 11.9/5.4 | MS | eye | dad bursting through door | doorway | He does not wait. He hits the door. It bursts open. Dark. Silent. Every room |
 | 20 | 70.15-81.21 | 11.053 | CUT | push-in | 250.418 | 45.8/-25.5 | CU | eye | girl behind net, eyes | net blur | is empty. Then at the very back, behind the net, something moves. Oh my God! Dad! What are you doing here? She throws her |
 | 21 | 81.29-82.37 | 1.084 | WHIP | push-in | 1.35 | -1.8/17.6 | MS | eye | girl hugs dad | cabin | arms around him. |
 | 22 | 82.46-83.67 | 1.21 | CUT | static camera, subject motion | 1.043 | 3.8/-1.0 | CU | eye | dad crying, holding daughter | - | He doesn't let go. |
 | 23 | 83.71-85.84 | 2.127 | CUT | push-in | 5.535 | 38.5/5.5 | WS | eye | police car arrives | dock, moon | Minutes later, the police pull up. |
-| 24 | 86.04-91.26 | 5.214 | WHIP | push-in | 2.81 | 16.6/3.8 | MS | eye | captain drunk with bottle | dock | So does the yacht's owner. Right into their arms. e But how did the woman on |
+| 24 | 86.04-91.26 | 5.214 | WHIP | push-in | 2.81 | 16.6/3.8 | MS | eye | captain drunk with bottle | dock | So does the yacht's owner. Drunk. , Right into their arms. But how did the woman on |
 | 25 | 91.59-95.43 | 3.837 | WHIP | push-in | 3.869 | -10.6/25.5 | MS | eye | woman informant | diner, lamp | the phone know she is one of them? The night before, |
 | 26 | 95.80-97.76 | 1.96 | WHIP | static / subtle drift | 0.993 | -2.2/-0.4 | WS | eye | man, girl, woman outside motel | night | his daughter to a drug dealer. |
 | 27 | 98.10-100.64 | 2.544 | WHIP | push-in | 3.216 | -0.9/18.1 | MCU | eye | informant wiping tear | diner | Then she called for the $15,000. |
-| 28 | 100.68-104.86 | 4.171 | CUT | push-in | 1.426 | 41.0/-0.7 | MCU | eye | informant behind bars | cell | She doesn't She gets 12 years in prison. |
-| 29 | 105.48-107.73 | 2.252 | WHIP | pull-out | 0.067 | -221.2/-4.1 | MS | eye | three suspects handcuffed | jail | end up in handcuffs. The yacht owner |
-| 30 | 108.07-114.11 | 6.048 | WHIP | push-in | 2.042 | -58.1/0.4 | MS | eye | captain behind bars | cell | and the man accused of taking her now face life in prison She said they were very dangerous men. |
+| 28 | 100.68-104.86 | 4.171 | CUT | push-in | 1.426 | 41.0/-0.7 | MCU | eye | informant behind bars | cell | She doesn't get a She gets 12 years in prison. |
+| 29 | 105.48-107.73 | 2.252 | WHIP | pull-out | 0.208 | -221.2/-4.1 | MS | eye | three suspects handcuffed | jail | end up in handcuffs. The yacht owner |
+| 30 | 108.07-114.11 | 6.048 | WHIP | push-in | 2.042 | -58.1/0.4 | MS | eye | captain behind bars | cell | and the man accused of taking her now face life in prison. She said they were very dangerous men. |
 | 31 | 114.32-118.62 | 4.296 | WHIP | push-in | 12.269 | -158.3/53.4 | MCU | eye | dad holding daughter | sunset dock | But the most dangerous man on that dock was a dad. |

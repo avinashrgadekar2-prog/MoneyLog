@@ -1,0 +1,2348 @@
+{
+ "videos": {
+  "01": {
+   "title": "He Built The Monster That Killed Him",
+   "dur_s": 76.375,
+   "res": "1080x1920",
+   "shots": 26,
+   "shots_per_min": 20.43,
+   "median_shot_s": 2.312,
+   "cut_pct": 36.0,
+   "whip_pct": 44.0,
+   "other_tr_pct": 20.0,
+   "push_pull_shot_pct": 84.6,
+   "crash_zooms_per_min": 14.14,
+   "luma": 114.723,
+   "contrast": 48.839,
+   "sat": 141.55,
+   "lufs": -16.1,
+   "words": 216,
+   "wpm": 170.4,
+   "caption_cov_pct": 85.9,
+   "sentences": 17,
+   "first_sentence": "A wild horse charges at the young emperor, and a poor stable boy jumps in and stops it to thank him.",
+   "last_sentence": "The next day, he crowns himself Emperor and his family rules the Empire for the next 190 years."
+  },
+  "02": {
+   "title": "He Burned Alive To Save 400 Strangers",
+   "dur_s": 97.014,
+   "res": "1080x1920",
+   "shots": 33,
+   "shots_per_min": 20.41,
+   "median_shot_s": 2.419,
+   "cut_pct": 36.4,
+   "whip_pct": 33.3,
+   "other_tr_pct": 30.3,
+   "push_pull_shot_pct": 84.8,
+   "crash_zooms_per_min": 22.88,
+   "luma": 96.523,
+   "contrast": 52.847,
+   "sat": 121.14,
+   "lufs": -16.5,
+   "words": 255,
+   "wpm": 158.7,
+   "caption_cov_pct": 85.8,
+   "sentences": 33,
+   "first_sentence": "He's standing in fire on a speeding train and he refuses to jump behind him.",
+   "last_sentence": "A year later, his wife and little son stand before the President of India to receive the medal he earned with his life."
+  },
+  "03": {
+   "title": "He Paid To Feed His Killers",
+   "dur_s": 90.542,
+   "res": "1080x1920",
+   "shots": 35,
+   "shots_per_min": 23.19,
+   "median_shot_s": 2.042,
+   "cut_pct": 32.4,
+   "whip_pct": 52.9,
+   "other_tr_pct": 14.7,
+   "push_pull_shot_pct": 80.0,
+   "crash_zooms_per_min": 15.9,
+   "luma": 115.867,
+   "contrast": 41.073,
+   "sat": 140.062,
+   "lufs": -15.5,
+   "words": 235,
+   "wpm": 156.2,
+   "caption_cov_pct": 83.7,
+   "sentences": 30,
+   "first_sentence": "He's being dragged toward a pit full of starving hunting dogs.",
+   "last_sentence": "He lets every one of them go free."
+  },
+  "04": {
+   "title": "He Planted Flowers For His Blind Wife",
+   "dur_s": 91.125,
+   "res": "1080x1920",
+   "shots": 26,
+   "shots_per_min": 17.12,
+   "median_shot_s": 2.833,
+   "cut_pct": 24.0,
+   "whip_pct": 56.0,
+   "other_tr_pct": 20.0,
+   "push_pull_shot_pct": 92.3,
+   "crash_zooms_per_min": 26.34,
+   "luma": 110.643,
+   "contrast": 47.829,
+   "sat": 123.242,
+   "lufs": -17.1,
+   "words": 223,
+   "wpm": 149.3,
+   "caption_cov_pct": 84.4,
+   "sentences": 30,
+   "first_sentence": "He spent two years planting thousands of flowers for a wife who can't see a single one.",
+   "last_sentence": "He couldn't fix her eyes, so he gave her a reason to go outside."
+  },
+  "05": {
+   "title": "He Scammed The Wrong Cowboy",
+   "dur_s": 82.042,
+   "res": "1080x1920",
+   "shots": 22,
+   "shots_per_min": 16.09,
+   "median_shot_s": 2.646,
+   "cut_pct": 38.1,
+   "whip_pct": 38.1,
+   "other_tr_pct": 23.8,
+   "push_pull_shot_pct": 77.3,
+   "crash_zooms_per_min": 19.01,
+   "luma": 108.826,
+   "contrast": 45.62,
+   "sat": 121.846,
+   "lufs": -16.1,
+   "words": 210,
+   "wpm": 154.0,
+   "caption_cov_pct": 86.5,
+   "sentences": 23,
+   "first_sentence": "He jumps out of a moving train and a cowboy jumps right after.",
+   "last_sentence": "He never walks out."
+  },
+  "06": {
+   "title": "History's Most Shameless Gold Digger",
+   "dur_s": 80.33,
+   "res": "1080x1920",
+   "shots": 22,
+   "shots_per_min": 16.43,
+   "median_shot_s": 3.441,
+   "cut_pct": 38.1,
+   "whip_pct": 19.0,
+   "other_tr_pct": 42.9,
+   "push_pull_shot_pct": 100.0,
+   "crash_zooms_per_min": 27.64,
+   "luma": 97.529,
+   "contrast": 53.307,
+   "sat": 134.217,
+   "lufs": -17.4,
+   "words": 207,
+   "wpm": 155.9,
+   "caption_cov_pct": 88.3,
+   "sentences": 16,
+   "first_sentence": "She turned down princes and kings, then handed a scrap of paper to a penniless manipulator, asking him to marry her.",
+   "last_sentence": "She walked away from him."
+  },
+  "07": {
+   "title": "How 22 Orphans Saved Millions of Lives",
+   "dur_s": 87.125,
+   "res": "1080x1920",
+   "shots": 22,
+   "shots_per_min": 15.15,
+   "median_shot_s": 3.521,
+   "cut_pct": 61.9,
+   "whip_pct": 28.6,
+   "other_tr_pct": 9.5,
+   "push_pull_shot_pct": 86.4,
+   "crash_zooms_per_min": 21.35,
+   "luma": 121.139,
+   "contrast": 50.124,
+   "sat": 102.948,
+   "lufs": -16.6,
+   "words": 224,
+   "wpm": 159.8,
+   "caption_cov_pct": 86.1,
+   "sentences": 32,
+   "first_sentence": "He cuts a crying 3 year olds arm with a tiny blade.",
+   "last_sentence": "It crossed the world in the arms of brave little orphans."
+  },
+  "08": {
+   "title": "How a Chinese Spy Destroyed An Empire",
+   "dur_s": 104.771,
+   "res": "1080x1920",
+   "shots": 21,
+   "shots_per_min": 12.03,
+   "median_shot_s": 4.838,
+   "cut_pct": 35.0,
+   "whip_pct": 25.0,
+   "other_tr_pct": 40.0,
+   "push_pull_shot_pct": 95.2,
+   "crash_zooms_per_min": 17.75,
+   "luma": 99.621,
+   "contrast": 50.734,
+   "sat": 130.626,
+   "lufs": -9.1,
+   "words": 279,
+   "wpm": 160.1,
+   "caption_cov_pct": 91.3,
+   "sentences": 42,
+   "first_sentence": "They couldn't beat an empire with an army, so they trained a village girl to destroy it with love.",
+   "last_sentence": "Xi Shi."
+  },
+  "09": {
+   "title": "How A Whole Town Got Away With Murder",
+   "dur_s": 101.875,
+   "res": "1080x1920",
+   "shots": 29,
+   "shots_per_min": 17.08,
+   "median_shot_s": 2.542,
+   "cut_pct": 42.9,
+   "whip_pct": 50.0,
+   "other_tr_pct": 7.1,
+   "push_pull_shot_pct": 82.8,
+   "crash_zooms_per_min": 20.61,
+   "luma": 106.715,
+   "contrast": 49.699,
+   "sat": 120.369,
+   "lufs": -16.2,
+   "words": 259,
+   "wpm": 154.1,
+   "caption_cov_pct": 86.0,
+   "sentences": 37,
+   "first_sentence": "He shoots a 70 year old grocer in the neck over some candy.",
+   "last_sentence": "45 years later, not one person has ever been charged."
+  },
+  "10": {
+   "title": "How He Became California's First Millionaire",
+   "dur_s": 100.167,
+   "res": "480x854",
+   "shots": 30,
+   "shots_per_min": 17.97,
+   "median_shot_s": 2.812,
+   "cut_pct": 24.1,
+   "whip_pct": 58.6,
+   "other_tr_pct": 17.2,
+   "push_pull_shot_pct": 93.3,
+   "crash_zooms_per_min": 23.96,
+   "luma": 132.441,
+   "contrast": 49.399,
+   "sat": 116.38,
+   "lufs": -15.7,
+   "words": 250,
+   "wpm": 151.3,
+   "caption_cov_pct": 82.9,
+   "sentences": 17,
+   "first_sentence": "He bought every shovel in town, but there's nothing to dig His store is packed with pans and pickaxes that nobody is buying Everyone in town thinks he's going crazy.",
+   "last_sentence": "It was in selling the tools to find it."
+  },
+  "11": {
+   "title": "How He Won the Impossible Medal Twice",
+   "dur_s": 85.377,
+   "res": "1080x1920",
+   "shots": 27,
+   "shots_per_min": 18.97,
+   "median_shot_s": 2.628,
+   "cut_pct": 34.6,
+   "whip_pct": 46.2,
+   "other_tr_pct": 19.2,
+   "push_pull_shot_pct": 74.1,
+   "crash_zooms_per_min": 15.46,
+   "luma": 103.369,
+   "contrast": 47.401,
+   "sat": 119.45,
+   "lufs": -17.1,
+   "words": 233,
+   "wpm": 165.0,
+   "caption_cov_pct": 91.0,
+   "sentences": 27,
+   "first_sentence": "He walks straight toward a gunman while everyone else runs the other way.",
+   "last_sentence": "His name was Dan Stockwell."
+  },
+  "12": {
+   "title": "She Ate Toothpaste for 39 Days",
+   "dur_s": 91.049,
+   "res": "1080x1920",
+   "shots": 17,
+   "shots_per_min": 11.2,
+   "median_shot_s": 4.379,
+   "cut_pct": 62.5,
+   "whip_pct": 18.8,
+   "other_tr_pct": 18.8,
+   "push_pull_shot_pct": 100.0,
+   "crash_zooms_per_min": 25.7,
+   "luma": 95.742,
+   "contrast": 46.433,
+   "sat": 123.521,
+   "lufs": -16.9,
+   "words": 222,
+   "wpm": 148.1,
+   "caption_cov_pct": 85.4,
+   "sentences": 41,
+   "first_sentence": "She squeezes a tiny bit of toothpaste onto her tongue.",
+   "last_sentence": "She loses her toes and 40 pounds, but they both survive."
+  },
+  "13": {
+   "title": "The Most Dangerous Man Is A Dad",
+   "dur_s": 118.618,
+   "res": "1080x1920",
+   "shots": 31,
+   "shots_per_min": 15.68,
+   "median_shot_s": 3.378,
+   "cut_pct": 43.3,
+   "whip_pct": 46.7,
+   "other_tr_pct": 10.0,
+   "push_pull_shot_pct": 80.6,
+   "crash_zooms_per_min": 18.72,
+   "luma": 85.642,
+   "contrast": 47.369,
+   "sat": 135.649,
+   "lufs": -17.4,
+   "words": 316,
+   "wpm": 161.0,
+   "caption_cov_pct": 86.2,
+   "sentences": 44,
+   "first_sentence": "He jumps onto a stranger's yacht and smashes his shoulder into the door.",
+   "last_sentence": "But the most dangerous man on that dock was a dad."
+  },
+  "14": {
+   "title": "The World's Youngest Soldier of WWII",
+   "dur_s": 104.875,
+   "res": "1080x1920",
+   "shots": 21,
+   "shots_per_min": 12.01,
+   "median_shot_s": 3.375,
+   "cut_pct": 60.0,
+   "whip_pct": 15.0,
+   "other_tr_pct": 25.0,
+   "push_pull_shot_pct": 81.0,
+   "crash_zooms_per_min": 24.03,
+   "luma": 100.287,
+   "contrast": 47.152,
+   "sat": 90.547,
+   "lufs": -16.5,
+   "words": 288,
+   "wpm": 168.0,
+   "caption_cov_pct": 85.5,
+   "sentences": 30,
+   "first_sentence": "The youngest soldier of World War Two, is only six years old.",
+   "last_sentence": "He lost his whole family to the war and found a new one in the middle of it."
+  },
+  "15": {
+   "title": "They Sent Divers Into A Desert Mine",
+   "dur_s": 105.147,
+   "res": "1080x1920",
+   "shots": 26,
+   "shots_per_min": 14.84,
+   "median_shot_s": 4.13,
+   "cut_pct": 40.0,
+   "whip_pct": 44.0,
+   "other_tr_pct": 16.0,
+   "push_pull_shot_pct": 84.6,
+   "crash_zooms_per_min": 28.53,
+   "luma": 86.882,
+   "contrast": 44.261,
+   "sat": 120.075,
+   "lufs": -17.7,
+   "words": 272,
+   "wpm": 158.5,
+   "caption_cov_pct": 85.4,
+   "sentences": 33,
+   "first_sentence": "He taps on the rock again and again.",
+   "last_sentence": "I'm going back to the mine."
+  },
+  "16": {
+   "title": "Why Millions Cheer A Real Killer",
+   "dur_s": 105.542,
+   "res": "480x854",
+   "shots": 25,
+   "shots_per_min": 14.21,
+   "median_shot_s": 3.833,
+   "cut_pct": 41.7,
+   "whip_pct": 12.5,
+   "other_tr_pct": 45.8,
+   "push_pull_shot_pct": 84.0,
+   "crash_zooms_per_min": 28.42,
+   "luma": 102.254,
+   "contrast": 50.906,
+   "sat": 117.965,
+   "lufs": -15.9,
+   "words": 284,
+   "wpm": 161.9,
+   "caption_cov_pct": 85.7,
+   "sentences": 43,
+   "first_sentence": "Six men ride up to the farm and shoot a man dead.",
+   "last_sentence": "Those guns were bought to bury his father's killers."
+  },
+  "17": {
+   "title": "The Smartest Man on Earth's Dumbest Mistake",
+   "dur_s": 84.833,
+   "res": "1080x1920",
+   "shots": 25,
+   "shots_per_min": 17.68,
+   "median_shot_s": 2.75,
+   "cut_pct": 33.3,
+   "whip_pct": 29.2,
+   "other_tr_pct": 37.5,
+   "push_pull_shot_pct": 80.0,
+   "crash_zooms_per_min": 12.02,
+   "luma": 97.758,
+   "contrast": 56.415,
+   "sat": 117.494,
+   "lufs": -16.5,
+   "words": 201,
+   "wpm": 144.3,
+   "caption_cov_pct": 90.6,
+   "sentences": 35,
+   "first_sentence": "One of the smartest men on earth, is about to lose a fortune over one dumb decision.",
+   "last_sentence": "Calculate the motion of the stars, but not the madness of people."
+  }
+ },
+ "pooled": {
+  "corpus": {
+   "videos": 17,
+   "frames": 38547,
+   "duration_s": 1606.81,
+   "duration_per_video": {
+    "n": 17,
+    "mean": 94.518,
+    "sd": 11.055,
+    "min": 76.375,
+    "p10": 81.357,
+    "median": 91.125,
+    "p90": 105.305,
+    "max": 118.618
+   },
+   "resolutions": {
+    "1080x1920": 15,
+    "480x854": 2
+   },
+   "fps": {
+    "24.0": 10,
+    "23.976": 7
+   },
+   "shots": 438,
+   "transitions": 422,
+   "captions": 1684
+  },
+  "shot_len_s": {
+   "n": 438,
+   "mean": 3.52,
+   "sd": 2.664,
+   "min": 0.042,
+   "p10": 0.863,
+   "median": 2.792,
+   "p90": 7.072,
+   "max": 16.516
+  },
+  "shot_len_bins_pct": {
+   "<1 s": 13.0,
+   "1-2 s": 20.8,
+   "2-3 s": 18.7,
+   "3-5 s": 23.7,
+   ">=5 s": 23.7
+  },
+  "shots_per_min": {
+   "n": 17,
+   "mean": 16.499,
+   "sd": 3.113,
+   "min": 11.2,
+   "p10": 12.022,
+   "median": 16.43,
+   "p90": 20.418,
+   "max": 23.19
+  },
+  "first_shot_len_s": {
+   "n": 17,
+   "mean": 4.862,
+   "sd": 2.42,
+   "min": 0.875,
+   "p10": 1.685,
+   "median": 4.671,
+   "p90": 8.278,
+   "max": 9.875
+  },
+  "last_shot_len_s": {
+   "n": 17,
+   "mean": 5.35,
+   "sd": 2.884,
+   "min": 1.0,
+   "p10": 2.609,
+   "median": 4.504,
+   "p90": 9.806,
+   "max": 11.553
+  },
+  "transition_types": {
+   "CUT": {
+    "count": 165,
+    "pct": 39.1
+   },
+   "WHIP": {
+    "count": 159,
+    "pct": 37.7
+   },
+   "ZOOM": {
+    "count": 50,
+    "pct": 11.8
+   },
+   "FGWIPE": {
+    "count": 18,
+    "pct": 4.3
+   },
+   "MATCH": {
+    "count": 10,
+    "pct": 2.4
+   },
+   "WIPE": {
+    "count": 7,
+    "pct": 1.7
+   },
+   "DISSOLVE": {
+    "count": 6,
+    "pct": 1.4
+   },
+   "MORPH": {
+    "count": 4,
+    "pct": 0.9
+   },
+   "STREAK": {
+    "count": 2,
+    "pct": 0.5
+   },
+   "FADE": {
+    "count": 1,
+    "pct": 0.2
+   }
+  },
+  "transition_type_pct_per_video": {
+   "WHIP": {
+    "n": 17,
+    "mean": 35.873,
+    "sd": 14.324,
+    "min": 12.5,
+    "p10": 17.25,
+    "median": 36.0,
+    "p90": 54.165,
+    "max": 58.621
+   },
+   "CUT": {
+    "n": 17,
+    "mean": 40.25,
+    "sd": 11.136,
+    "min": 24.0,
+    "p10": 29.067,
+    "median": 38.095,
+    "p90": 60.762,
+    "max": 62.5
+   },
+   "MORPH": {
+    "n": 17,
+    "mean": 1.045,
+    "sd": 1.896,
+    "min": 0.0,
+    "p10": 0.0,
+    "median": 0.0,
+    "p90": 4.305,
+    "max": 5.0
+   },
+   "WIPE": {
+    "n": 17,
+    "mean": 1.607,
+    "sd": 2.638,
+    "min": 0.0,
+    "p10": 0.0,
+    "median": 0.0,
+    "p90": 5.281,
+    "max": 8.333
+   },
+   "ZOOM": {
+    "n": 17,
+    "mean": 12.36,
+    "sd": 8.118,
+    "min": 0.0,
+    "p10": 3.641,
+    "median": 11.765,
+    "p90": 22.679,
+    "max": 30.0
+   },
+   "STREAK": {
+    "n": 17,
+    "mean": 0.471,
+    "sd": 1.882,
+    "min": 0.0,
+    "p10": 0.0,
+    "median": 0.0,
+    "p90": 0.0,
+    "max": 8.0
+   },
+   "FGWIPE": {
+    "n": 17,
+    "mean": 4.133,
+    "sd": 5.619,
+    "min": 0.0,
+    "p10": 0.0,
+    "median": 0.0,
+    "p90": 13.427,
+    "max": 16.667
+   },
+   "FADE": {
+    "n": 17,
+    "mean": 0.178,
+    "sd": 0.713,
+    "min": 0.0,
+    "p10": 0.0,
+    "median": 0.0,
+    "p90": 0.0,
+    "max": 3.03
+   },
+   "DISSOLVE": {
+    "n": 17,
+    "mean": 1.455,
+    "sd": 2.596,
+    "min": 0.0,
+    "p10": 0.0,
+    "median": 0.0,
+    "p90": 4.405,
+    "max": 9.524
+   },
+   "MATCH": {
+    "n": 17,
+    "mean": 2.627,
+    "sd": 4.997,
+    "min": 0.0,
+    "p10": 0.0,
+    "median": 0.0,
+    "p90": 10.0,
+    "max": 16.667
+   }
+  },
+  "videos_using_type": {
+   "WHIP": 17,
+   "CUT": 17,
+   "MORPH": 4,
+   "WIPE": 5,
+   "ZOOM": 16,
+   "STREAK": 1,
+   "FGWIPE": 8,
+   "FADE": 1,
+   "DISSOLVE": 5,
+   "MATCH": 4
+  },
+  "transition_len_frames_by_type": {
+   "WHIP": {
+    "n": 159,
+    "mean": 5.509,
+    "sd": 2.973,
+    "min": 1.0,
+    "p10": 3.0,
+    "median": 5.0,
+    "p90": 10.0,
+    "max": 17.0
+   },
+   "CUT": {
+    "n": 165,
+    "mean": 1.242,
+    "sd": 0.552,
+    "min": 1.0,
+    "p10": 1.0,
+    "median": 1.0,
+    "p90": 2.0,
+    "max": 4.0
+   },
+   "MORPH": {
+    "n": 4,
+    "mean": 8.25,
+    "sd": 3.345,
+    "min": 3.0,
+    "p10": 4.5,
+    "median": 9.0,
+    "p90": 11.4,
+    "max": 12.0
+   },
+   "WIPE": {
+    "n": 7,
+    "mean": 3.714,
+    "sd": 2.433,
+    "min": 1.0,
+    "p10": 1.6,
+    "median": 2.0,
+    "p90": 6.8,
+    "max": 8.0
+   },
+   "ZOOM": {
+    "n": 50,
+    "mean": 6.08,
+    "sd": 2.869,
+    "min": 1.0,
+    "p10": 3.0,
+    "median": 5.5,
+    "p90": 10.0,
+    "max": 13.0
+   },
+   "STREAK": {
+    "n": 2,
+    "mean": 8.0,
+    "sd": 3.0,
+    "min": 5.0,
+    "p10": 5.6,
+    "median": 8.0,
+    "p90": 10.4,
+    "max": 11.0
+   },
+   "FGWIPE": {
+    "n": 18,
+    "mean": 3.889,
+    "sd": 2.514,
+    "min": 1.0,
+    "p10": 1.0,
+    "median": 3.5,
+    "p90": 8.0,
+    "max": 9.0
+   },
+   "FADE": {
+    "n": 1,
+    "mean": 1.0,
+    "sd": 0.0,
+    "min": 1.0,
+    "p10": 1.0,
+    "median": 1.0,
+    "p90": 1.0,
+    "max": 1.0
+   },
+   "DISSOLVE": {
+    "n": 6,
+    "mean": 2.167,
+    "sd": 1.462,
+    "min": 1.0,
+    "p10": 1.0,
+    "median": 1.5,
+    "p90": 4.0,
+    "max": 5.0
+   },
+   "MATCH": {
+    "n": 10,
+    "mean": 1.5,
+    "sd": 1.5,
+    "min": 1.0,
+    "p10": 1.0,
+    "median": 1.0,
+    "p90": 1.5,
+    "max": 6.0
+   }
+  },
+  "whip_streak_camera_direction": {
+   "left": 71,
+   "right": 39,
+   "down": 26,
+   "up": 25
+  },
+  "in_shot_motion_events_per_min": {
+   "n": 17,
+   "mean": 10.513,
+   "sd": 4.181,
+   "min": 5.267,
+   "p10": 6.366,
+   "median": 9.736,
+   "p90": 16.999,
+   "max": 19.767
+  },
+  "flashes_total": 12,
+  "transition_types_by_third": {
+   "first third": {
+    "CUT": 54,
+    "WHIP": 48,
+    "ZOOM": 17,
+    "FGWIPE": 6,
+    "MATCH": 6,
+    "MORPH": 4,
+    "WIPE": 3,
+    "DISSOLVE": 2
+   },
+   "middle third": {
+    "WHIP": 58,
+    "CUT": 57,
+    "ZOOM": 18,
+    "FGWIPE": 5,
+    "MATCH": 2,
+    "DISSOLVE": 1,
+    "WIPE": 1
+   },
+   "last third": {
+    "CUT": 54,
+    "WHIP": 53,
+    "ZOOM": 15,
+    "FGWIPE": 7,
+    "DISSOLVE": 3,
+    "WIPE": 3,
+    "STREAK": 2,
+    "MATCH": 2,
+    "FADE": 1
+   }
+  },
+  "camera_move_per_shot": {
+   "push-in": {
+    "count": 230,
+    "pct": 52.5
+   },
+   "pull-out": {
+    "count": 144,
+    "pct": 32.9
+   },
+   "static camera, subject motion": {
+    "count": 24,
+    "pct": 5.5
+   },
+   "pan/truck camera-right": {
+    "count": 16,
+    "pct": 3.7
+   },
+   "static / subtle drift": {
+    "count": 10,
+    "pct": 2.3
+   },
+   "pan/truck camera-left": {
+    "count": 6,
+    "pct": 1.4
+   },
+   "tilt/crane camera-up": {
+    "count": 5,
+    "pct": 1.1
+   },
+   "tilt/crane camera-down": {
+    "count": 3,
+    "pct": 0.7
+   }
+  },
+  "scale_total_per_shot": {
+   "n": 438,
+   "mean": 3.641,
+   "sd": 14.878,
+   "min": 0.005,
+   "p10": 0.296,
+   "median": 1.206,
+   "p90": 5.385,
+   "max": 250.418
+  },
+  "zoom_pct_per_s_per_shot": {
+   "n": 438,
+   "mean": 69.942,
+   "sd": 254.621,
+   "min": 0.0,
+   "p10": 3.9,
+   "median": 22.85,
+   "p90": 88.65,
+   "max": 3025.2
+  },
+  "crash_zooms_per_min": {
+   "n": 17,
+   "mean": 21.321,
+   "sd": 5.033,
+   "min": 12.02,
+   "p10": 14.932,
+   "median": 21.35,
+   "p90": 27.952,
+   "max": 28.53
+  },
+  "crash_zooms_total": {
+   "total": 576,
+   "zoom_in": 320,
+   "zoom_out": 256
+  },
+  "motion_frame_classes_pct": {
+   "static_frames_pct": {
+    "n": 17,
+    "mean": 8.235,
+    "sd": 4.695,
+    "min": 0.8,
+    "p10": 2.2,
+    "median": 8.7,
+    "p90": 14.44,
+    "max": 15.5
+   },
+   "slow_pct": {
+    "n": 17,
+    "mean": 34.335,
+    "sd": 6.131,
+    "min": 25.5,
+    "p10": 26.66,
+    "median": 34.0,
+    "p90": 41.54,
+    "max": 47.0
+   },
+   "medium_pct": {
+    "n": 17,
+    "mean": 27.994,
+    "sd": 4.866,
+    "min": 20.4,
+    "p10": 21.02,
+    "median": 26.5,
+    "p90": 34.98,
+    "max": 36.7
+   },
+   "fast_pct": {
+    "n": 17,
+    "mean": 29.441,
+    "sd": 5.849,
+    "min": 17.7,
+    "p10": 22.84,
+    "median": 29.8,
+    "p90": 36.32,
+    "max": 41.5
+   }
+  },
+  "mean_motion_per_shot": {
+   "n": 438,
+   "mean": 3.518,
+   "sd": 2.019,
+   "min": 0.031,
+   "p10": 1.505,
+   "median": 3.168,
+   "p90": 5.995,
+   "max": 14.464
+  },
+  "subject_motion_per_shot": {
+   "n": 438,
+   "mean": 3.276,
+   "sd": 1.914,
+   "min": 0.031,
+   "p10": 1.407,
+   "median": 3.013,
+   "p90": 5.541,
+   "max": 14.199
+  },
+  "shot_size": {
+   "MS": {
+    "count": 192,
+    "pct": 43.8
+   },
+   "WS": {
+    "count": 99,
+    "pct": 22.6
+   },
+   "MCU": {
+    "count": 51,
+    "pct": 11.6
+   },
+   "CU": {
+    "count": 46,
+    "pct": 10.5
+   },
+   "INS": {
+    "count": 23,
+    "pct": 5.3
+   },
+   "EWS": {
+    "count": 20,
+    "pct": 4.6
+   },
+   "ECU": {
+    "count": 7,
+    "pct": 1.6
+   }
+  },
+  "camera_angle": {
+   "eye": {
+    "count": 330,
+    "pct": 75.3
+   },
+   "high": {
+    "count": 35,
+    "pct": 8.0
+   },
+   "back": {
+    "count": 31,
+    "pct": 7.1
+   },
+   "low": {
+    "count": 30,
+    "pct": 6.8
+   },
+   "top": {
+    "count": 12,
+    "pct": 2.7
+   }
+  },
+  "first_shot_size": {
+   "MS": 5,
+   "MCU": 4,
+   "CU": 3,
+   "WS": 3,
+   "ECU": 1,
+   "EWS": 1
+  },
+  "last_shot_size": {
+   "MS": 10,
+   "WS": 5,
+   "EWS": 1,
+   "MCU": 1
+  },
+  "shot_size_change_between_consecutive_shots": {
+   "same": 110,
+   "one_step": 50,
+   "two_plus_steps": 215,
+   "n": 375,
+   "pct_same": 29.3,
+   "pct_two_plus": 57.3
+  },
+  "setting_keywords_shots": {
+   "night": 29,
+   "day": 24,
+   "dusk": 22,
+   "sunset": 13,
+   "interior": 12,
+   "dawn": 2
+  },
+  "frame_light_colour": {
+   "luma": {
+    "n": 38547,
+    "mean": 103.956,
+    "sd": 30.669,
+    "min": 0.0,
+    "p10": 64.101,
+    "median": 104.476,
+    "p90": 144.134,
+    "max": 244.088
+   },
+   "contrast": {
+    "n": 38547,
+    "mean": 48.733,
+    "sd": 11.325,
+    "min": 0.0,
+    "p10": 34.501,
+    "median": 48.661,
+    "p90": 63.255,
+    "max": 99.28
+   },
+   "p1": {
+    "n": 38547,
+    "mean": 13.813,
+    "sd": 14.256,
+    "min": 0.0,
+    "p10": 1.0,
+    "median": 10.0,
+    "p90": 31.0,
+    "max": 159.0
+   },
+   "p5": {
+    "n": 38547,
+    "mean": 30.748,
+    "sd": 22.676,
+    "min": 0.0,
+    "p10": 5.0,
+    "median": 27.0,
+    "p90": 61.0,
+    "max": 235.0
+   },
+   "p50": {
+    "n": 38547,
+    "mean": 102.903,
+    "sd": 40.282,
+    "min": 0.0,
+    "p10": 52.0,
+    "median": 99.0,
+    "p90": 160.0,
+    "max": 248.0
+   },
+   "p95": {
+    "n": 38547,
+    "mean": 180.632,
+    "sd": 32.986,
+    "min": 0.0,
+    "p10": 136.0,
+    "median": 186.0,
+    "p90": 217.0,
+    "max": 253.0
+   },
+   "p99": {
+    "n": 38547,
+    "mean": 200.57,
+    "sd": 26.716,
+    "min": 0.0,
+    "p10": 169.0,
+    "median": 204.0,
+    "p90": 230.0,
+    "max": 255.0
+   },
+   "shadow_pct": {
+    "n": 38547,
+    "mean": 20.543,
+    "sd": 19.312,
+    "min": 0.0,
+    "p10": 2.74,
+    "median": 14.454,
+    "p90": 46.894,
+    "max": 100.0
+   },
+   "high_pct": {
+    "n": 38547,
+    "mean": 4.543,
+    "sd": 6.883,
+    "min": 0.0,
+    "p10": 0.008,
+    "median": 1.436,
+    "p90": 14.062,
+    "max": 98.394
+   },
+   "crushed_pct": {
+    "n": 38547,
+    "mean": 2.784,
+    "sd": 5.429,
+    "min": 0.0,
+    "p10": 0.13,
+    "median": 0.654,
+    "p90": 7.783,
+    "max": 100.0
+   },
+   "clipped_pct": {
+    "n": 38547,
+    "mean": 0.049,
+    "sd": 0.746,
+    "min": 0.0,
+    "p10": 0.0,
+    "median": 0.0,
+    "p90": 0.003,
+    "max": 49.19
+   },
+   "sat": {
+    "n": 38547,
+    "mean": 121.919,
+    "sd": 27.091,
+    "min": 0.0,
+    "p10": 88.877,
+    "median": 120.747,
+    "p90": 156.686,
+    "max": 254.289
+   },
+   "warmth": {
+    "n": 38547,
+    "mean": 11.858,
+    "sd": 38.506,
+    "min": -121.197,
+    "p10": -37.459,
+    "median": 11.127,
+    "p90": 60.977,
+    "max": 218.727
+   },
+   "lab_a": {
+    "n": 38547,
+    "mean": 11.765,
+    "sd": 6.983,
+    "min": -20.615,
+    "p10": 3.744,
+    "median": 11.158,
+    "p90": 21.026,
+    "max": 63.073
+   },
+   "lab_b": {
+    "n": 38547,
+    "mean": -0.353,
+    "sd": 12.767,
+    "min": -48.625,
+    "p10": -17.085,
+    "median": -0.749,
+    "p90": 16.131,
+    "max": 77.791
+   },
+   "shadow_a": {
+    "n": 38547,
+    "mean": 4.723,
+    "sd": 4.914,
+    "min": -20.569,
+    "p10": -1.402,
+    "median": 4.802,
+    "p90": 10.354,
+    "max": 38.846
+   },
+   "shadow_b": {
+    "n": 38547,
+    "mean": -7.893,
+    "sd": 10.785,
+    "min": -54.621,
+    "p10": -22.381,
+    "median": -6.879,
+    "p90": 4.598,
+    "max": 29.382
+   },
+   "high_a": {
+    "n": 38547,
+    "mean": 14.138,
+    "sd": 9.611,
+    "min": -20.863,
+    "p10": 2.306,
+    "median": 13.544,
+    "p90": 27.255,
+    "max": 45.671
+   },
+   "high_b": {
+    "n": 38547,
+    "mean": 22.755,
+    "sd": 19.191,
+    "min": -27.941,
+    "p10": -0.561,
+    "median": 20.464,
+    "p90": 47.763,
+    "max": 81.511
+   },
+   "sharp": {
+    "n": 38547,
+    "mean": 1537.192,
+    "sd": 1179.891,
+    "min": 0.0,
+    "p10": 437.32,
+    "median": 1215.87,
+    "p90": 3015.862,
+    "max": 8583.678
+   }
+  },
+  "frame_dynamic_range": {
+   "n": 38547,
+   "mean": 186.757,
+   "sd": 28.046,
+   "min": 0.0,
+   "p10": 153.0,
+   "median": 189.0,
+   "p90": 218.0,
+   "max": 252.0
+  },
+  "frame_look": {
+   "vignette": {
+    "n": 38547,
+    "mean": 0.944,
+    "sd": 0.498,
+    "min": 0.0,
+    "p10": 0.502,
+    "median": 0.885,
+    "p90": 1.4,
+    "max": 38.469
+   },
+   "grain": {
+    "n": 38543,
+    "mean": 2.973,
+    "sd": 2.039,
+    "min": 0.018,
+    "p10": 0.909,
+    "median": 2.564,
+    "p90": 5.601,
+    "max": 19.593
+   },
+   "colorfulness": {
+    "n": 38547,
+    "mean": 73.637,
+    "sd": 21.85,
+    "min": 0.0,
+    "p10": 45.0,
+    "median": 72.74,
+    "p90": 102.14,
+    "max": 146.62
+   },
+   "neutral_pct": {
+    "n": 38547,
+    "mean": 7.741,
+    "sd": 8.661,
+    "min": 0.0,
+    "p10": 0.69,
+    "median": 4.62,
+    "p90": 19.374,
+    "max": 100.0
+   },
+   "weight_cx": {
+    "n": 38547,
+    "mean": 0.501,
+    "sd": 0.056,
+    "min": 0.021,
+    "p10": 0.441,
+    "median": 0.5,
+    "p90": 0.558,
+    "max": 0.963
+   },
+   "weight_cy": {
+    "n": 38547,
+    "mean": 0.48,
+    "sd": 0.079,
+    "min": 0.045,
+    "p10": 0.381,
+    "median": 0.478,
+    "p90": 0.579,
+    "max": 0.992
+   },
+   "symmetry": {
+    "n": 38547,
+    "mean": 0.367,
+    "sd": 0.26,
+    "min": -0.688,
+    "p10": 0.029,
+    "median": 0.379,
+    "p90": 0.7,
+    "max": 0.978
+   },
+   "dof_ratio": {
+    "n": 38547,
+    "mean": 303.941,
+    "sd": 4987.225,
+    "min": 0.0,
+    "p10": 1.369,
+    "median": 10.256,
+    "p90": 358.939,
+    "max": 901402.771
+   },
+   "bright_cx": {
+    "n": 38547,
+    "mean": 0.5,
+    "sd": 0.131,
+    "min": 0.094,
+    "p10": 0.325,
+    "median": 0.501,
+    "p90": 0.668,
+    "max": 0.923
+   },
+   "bright_cy": {
+    "n": 38547,
+    "mean": 0.506,
+    "sd": 0.18,
+    "min": 0.041,
+    "p10": 0.258,
+    "median": 0.51,
+    "p90": 0.745,
+    "max": 0.943
+   }
+  },
+  "weight_in_centre_third_pct": 98.3,
+  "dark_frames_pct": 7.5,
+  "bright_frames_pct": 2.3,
+  "per_video_light": {
+   "luma_0_255": {
+    "n": 17,
+    "mean": 104.468,
+    "sd": 11.634,
+    "min": 85.642,
+    "p10": 92.198,
+    "median": 102.254,
+    "p90": 117.976,
+    "max": 132.441
+   },
+   "contrast_sd": {
+    "n": 17,
+    "mean": 48.789,
+    "sd": 3.51,
+    "min": 41.073,
+    "p10": 45.076,
+    "median": 48.839,
+    "p90": 53.031,
+    "max": 56.415
+   },
+   "shadow_pct_under50": {
+    "n": 17,
+    "mean": 20.182,
+    "sd": 7.999,
+    "min": 6.804,
+    "p10": 10.426,
+    "median": 19.36,
+    "p90": 28.551,
+    "max": 38.924
+   },
+   "highlight_pct_over200": {
+    "n": 17,
+    "mean": 4.614,
+    "sd": 1.569,
+    "min": 2.05,
+    "p10": 2.534,
+    "median": 4.427,
+    "p90": 6.756,
+    "max": 7.676
+   }
+  },
+  "hue_distribution_pct": {
+   "000-030": 23.46,
+   "030-060": 8.6,
+   "060-090": 0.81,
+   "090-120": 0.62,
+   "120-150": 1.33,
+   "150-180": 1.56,
+   "180-210": 5.19,
+   "210-240": 32.66,
+   "240-270": 4.12,
+   "270-300": 1.74,
+   "300-330": 2.33,
+   "330-360": 9.89,
+   "neutral(<40 sat)": 7.7
+  },
+  "pooled_palette": [
+   {
+    "hex": "#2A2F45",
+    "share_pct": 12.2,
+    "L": 20.2,
+    "a": 4.5,
+    "b": -13.9
+   },
+   {
+    "hex": "#101218",
+    "share_pct": 11.6,
+    "L": 5.7,
+    "a": 1.2,
+    "b": -3.4
+   },
+   {
+    "hex": "#364B7D",
+    "share_pct": 11.2,
+    "L": 32.8,
+    "a": 8.8,
+    "b": -30.5
+   },
+   {
+    "hex": "#737090",
+    "share_pct": 9.6,
+    "L": 48.9,
+    "a": 8.6,
+    "b": -16.7
+   },
+   {
+    "hex": "#54443E",
+    "share_pct": 9.4,
+    "L": 30.5,
+    "a": 6.6,
+    "b": 6.2
+   },
+   {
+    "hex": "#E69281",
+    "share_pct": 9.3,
+    "L": 68.8,
+    "a": 30.6,
+    "b": 22.2
+   },
+   {
+    "hex": "#936355",
+    "share_pct": 8.4,
+    "L": 46.9,
+    "a": 18.8,
+    "b": 16.9
+   },
+   {
+    "hex": "#A1A9C4",
+    "share_pct": 7.8,
+    "L": 69.4,
+    "a": 4.0,
+    "b": -14.6
+   },
+   {
+    "hex": "#E7C5B6",
+    "share_pct": 6.6,
+    "L": 82.1,
+    "a": 10.5,
+    "b": 12.2
+   },
+   {
+    "hex": "#D76D4E",
+    "share_pct": 6.0,
+    "L": 58.1,
+    "a": 39.7,
+    "b": 36.3
+   },
+   {
+    "hex": "#3962B0",
+    "share_pct": 4.4,
+    "L": 42.7,
+    "a": 12.3,
+    "b": -45.5
+   },
+   {
+    "hex": "#E0AC5C",
+    "share_pct": 3.6,
+    "L": 73.9,
+    "a": 10.7,
+    "b": 49.0
+   }
+  ],
+  "per_video_colour": {
+   "saturation_0_255": {
+    "n": 17,
+    "mean": 122.181,
+    "sd": 12.261,
+    "min": 90.547,
+    "p10": 111.007,
+    "median": 121.14,
+    "p90": 137.414,
+    "max": 141.55
+   },
+   "colourfulness": {
+    "n": 17,
+    "mean": 74.127,
+    "sd": 11.907,
+    "min": 48.206,
+    "p10": 62.752,
+    "median": 71.757,
+    "p90": 89.563,
+    "max": 93.851
+   },
+   "neutral_pixels_pct": {
+    "n": 17,
+    "mean": 7.753,
+    "sd": 2.329,
+    "min": 5.121,
+    "p10": 5.631,
+    "median": 7.493,
+    "p90": 10.313,
+    "max": 14.746
+   },
+   "warmth_R_minus_B": {
+    "n": 17,
+    "mean": 12.17,
+    "sd": 14.932,
+    "min": -16.729,
+    "p10": -8.21,
+    "median": 13.652,
+    "p90": 31.121,
+    "max": 37.379
+   }
+  },
+  "per_video_weight_in_centre_third_pct": {
+   "n": 17,
+   "mean": 98.282,
+   "sd": 1.404,
+   "min": 94.7,
+   "p10": 96.02,
+   "median": 98.9,
+   "p90": 99.38,
+   "max": 99.8
+  },
+  "audio": {
+   "integrated_LUFS": {
+    "n": 17,
+    "mean": -16.135,
+    "sd": 1.861,
+    "min": -17.7,
+    "p10": -17.4,
+    "median": -16.5,
+    "p90": -15.62,
+    "max": -9.1
+   },
+   "loudness_range_LU": {
+    "n": 17,
+    "mean": 3.547,
+    "sd": 0.62,
+    "min": 2.1,
+    "p10": 2.78,
+    "median": 3.6,
+    "p90": 4.26,
+    "max": 4.7
+   },
+   "true_peak_dBFS": {
+    "n": 17,
+    "mean": -0.647,
+    "sd": 0.501,
+    "min": -1.5,
+    "p10": -1.14,
+    "median": -0.7,
+    "p90": 0.1,
+    "max": 0.4
+   },
+   "rms_dbfs_mean": {
+    "n": 17,
+    "mean": -19.315,
+    "sd": 2.123,
+    "min": -21.06,
+    "p10": -20.678,
+    "median": -19.78,
+    "p90": -18.59,
+    "max": -11.31
+   },
+   "silence_total_s": {
+    "n": 17,
+    "mean": 0.375,
+    "sd": 0.348,
+    "min": 0.0,
+    "p10": 0.0,
+    "median": 0.375,
+    "p90": 0.791,
+    "max": 1.292
+   },
+   "onsets_per_s": {
+    "n": 17,
+    "mean": 4.575,
+    "sd": 0.472,
+    "min": 3.423,
+    "p10": 4.117,
+    "median": 4.659,
+    "p90": 5.052,
+    "max": 5.309
+   },
+   "strong_onsets_per_s": {
+    "n": 17,
+    "mean": 1.292,
+    "sd": 0.129,
+    "min": 1.089,
+    "p10": 1.186,
+    "median": 1.24,
+    "p90": 1.501,
+    "max": 1.557
+   },
+   "tempo_bpm": {
+    "n": 17,
+    "mean": 120.776,
+    "sd": 7.16,
+    "min": 110.0,
+    "p10": 110.0,
+    "median": 120.2,
+    "p90": 127.28,
+    "max": 136.0
+   },
+   "spectral_centroid_hz_mean": {
+    "n": 17,
+    "mean": 2179.024,
+    "sd": 97.905,
+    "min": 1992.3,
+    "p10": 2070.08,
+    "median": 2189.2,
+    "p90": 2284.62,
+    "max": 2361.5
+   },
+   "verified_transitions_near_onset_pct": {
+    "n": 17,
+    "mean": 59.718,
+    "sd": 9.754,
+    "min": 44.0,
+    "p10": 50.0,
+    "median": 56.2,
+    "p90": 72.48,
+    "max": 80.0
+   },
+   "chance_near_onset_pct": {
+    "n": 17,
+    "mean": 66.406,
+    "sd": 5.222,
+    "min": 53.8,
+    "p10": 61.28,
+    "median": 66.2,
+    "p90": 72.06,
+    "max": 74.5
+   },
+   "verified_transitions_near_strong_onset_pct": {
+    "n": 17,
+    "mean": 14.888,
+    "sd": 5.802,
+    "min": 3.8,
+    "p10": 6.98,
+    "median": 16.7,
+    "p90": 20.0,
+    "max": 25.0
+   },
+   "chance_near_strong_onset_pct": {
+    "n": 17,
+    "mean": 20.712,
+    "sd": 1.974,
+    "min": 17.1,
+    "p10": 19.22,
+    "median": 19.8,
+    "p90": 23.92,
+    "max": 24.5
+   },
+   "band_energy_pct": {
+    "sub_bass_20_60": {
+     "n": 17,
+     "mean": 3.454,
+     "sd": 2.904,
+     "min": 1.26,
+     "p10": 1.654,
+     "median": 2.76,
+     "p90": 4.912,
+     "max": 14.21
+    },
+    "bass_60_250": {
+     "n": 17,
+     "mean": 49.652,
+     "sd": 5.326,
+     "min": 33.53,
+     "p10": 46.676,
+     "median": 49.84,
+     "p90": 53.432,
+     "max": 61.9
+    },
+    "low_mid_250_500": {
+     "n": 17,
+     "mean": 23.431,
+     "sd": 2.989,
+     "min": 15.82,
+     "p10": 19.692,
+     "median": 24.27,
+     "p90": 26.268,
+     "max": 27.08
+    },
+    "mid_500_2k": {
+     "n": 17,
+     "mean": 17.129,
+     "sd": 2.907,
+     "min": 12.9,
+     "p10": 13.612,
+     "median": 17.22,
+     "p90": 19.796,
+     "max": 25.15
+    },
+    "upper_mid_2k_4k": {
+     "n": 17,
+     "mean": 2.045,
+     "sd": 0.514,
+     "min": 1.52,
+     "p10": 1.552,
+     "median": 1.97,
+     "p90": 2.562,
+     "max": 3.66
+    },
+    "presence_4k_6k": {
+     "n": 17,
+     "mean": 1.208,
+     "sd": 0.265,
+     "min": 0.85,
+     "p10": 0.978,
+     "median": 1.11,
+     "p90": 1.612,
+     "max": 1.81
+    },
+    "air_6k_11k": {
+     "n": 17,
+     "mean": 3.048,
+     "sd": 0.831,
+     "min": 2.15,
+     "p10": 2.328,
+     "median": 2.88,
+     "p90": 3.67,
+     "max": 5.83
+    }
+   }
+  },
+  "pacing_curve_mean": [
+   {
+    "slice": 1,
+    "new_shots": 2.88,
+    "words_per_min": 173.56,
+    "motion": 4.14,
+    "luma": 102.46,
+    "saturation": 121.22,
+    "rms_dbfs": -18.91
+   },
+   {
+    "slice": 2,
+    "new_shots": 2.88,
+    "words_per_min": 151.98,
+    "motion": 3.5,
+    "luma": 101.29,
+    "saturation": 124.61,
+    "rms_dbfs": -18.79
+   },
+   {
+    "slice": 3,
+    "new_shots": 2.53,
+    "words_per_min": 154.08,
+    "motion": 3.68,
+    "luma": 103.1,
+    "saturation": 122.33,
+    "rms_dbfs": -19.51
+   },
+   {
+    "slice": 4,
+    "new_shots": 2.53,
+    "words_per_min": 157.38,
+    "motion": 3.94,
+    "luma": 109.15,
+    "saturation": 120.69,
+    "rms_dbfs": -19.47
+   },
+   {
+    "slice": 5,
+    "new_shots": 2.41,
+    "words_per_min": 155.76,
+    "motion": 3.48,
+    "luma": 107.49,
+    "saturation": 119.22,
+    "rms_dbfs": -19.57
+   },
+   {
+    "slice": 6,
+    "new_shots": 2.65,
+    "words_per_min": 158.21,
+    "motion": 3.97,
+    "luma": 104.39,
+    "saturation": 123.06,
+    "rms_dbfs": -18.97
+   },
+   {
+    "slice": 7,
+    "new_shots": 2.71,
+    "words_per_min": 150.86,
+    "motion": 4.19,
+    "luma": 105.49,
+    "saturation": 121.59,
+    "rms_dbfs": -19.1
+   },
+   {
+    "slice": 8,
+    "new_shots": 2.59,
+    "words_per_min": 162.04,
+    "motion": 3.84,
+    "luma": 105.47,
+    "saturation": 122.22,
+    "rms_dbfs": -18.56
+   },
+   {
+    "slice": 9,
+    "new_shots": 2.76,
+    "words_per_min": 157.25,
+    "motion": 3.36,
+    "luma": 94.44,
+    "saturation": 125.75,
+    "rms_dbfs": -19.12
+   },
+   {
+    "slice": 10,
+    "new_shots": 1.82,
+    "words_per_min": 136.46,
+    "motion": 3.28,
+    "luma": 111.35,
+    "saturation": 121.15,
+    "rms_dbfs": -20.98
+   }
+  ],
+  "hook_first_3s": {
+   "shots": {
+    "n": 17,
+    "mean": 1.176,
+    "sd": 0.381,
+    "min": 1.0,
+    "p10": 1.0,
+    "median": 1.0,
+    "p90": 2.0,
+    "max": 2.0
+   },
+   "words": {
+    "n": 17,
+    "mean": 10.118,
+    "sd": 1.49,
+    "min": 8.0,
+    "p10": 8.0,
+    "median": 10.0,
+    "p90": 12.0,
+    "max": 13.0
+   },
+   "mean_motion": {
+    "n": 17,
+    "mean": 3.985,
+    "sd": 1.526,
+    "min": 1.376,
+    "p10": 1.772,
+    "median": 4.436,
+    "p90": 6.192,
+    "max": 6.38
+   },
+   "time_to_first_full_stop_s": {
+    "n": 17,
+    "mean": 5.301,
+    "sd": 2.059,
+    "min": 2.92,
+    "p10": 3.543,
+    "median": 4.458,
+    "p90": 7.428,
+    "max": 11.5
+   },
+   "motion_whole_video": {
+    "n": 17,
+    "mean": 3.4,
+    "sd": 0.572,
+    "min": 2.32,
+    "p10": 2.715,
+    "median": 3.393,
+    "p90": 4.109,
+    "max": 4.598
+   }
+  },
+  "script_per_video": {
+   "captions": {
+    "n": 17,
+    "mean": 99.059,
+    "sd": 14.346,
+    "min": 78.0,
+    "p10": 83.8,
+    "median": 93.0,
+    "p90": 121.2,
+    "max": 126.0
+   },
+   "words": {
+    "n": 17,
+    "mean": 245.529,
+    "sd": 32.318,
+    "min": 201.0,
+    "p10": 208.8,
+    "median": 235.0,
+    "p90": 285.6,
+    "max": 316.0
+   },
+   "words_per_min": {
+    "n": 17,
+    "mean": 157.447,
+    "sd": 6.753,
+    "min": 144.3,
+    "p10": 148.82,
+    "median": 158.5,
+    "p90": 166.2,
+    "max": 170.4
+   },
+   "words_per_caption_mean": {
+    "n": 17,
+    "mean": 2.485,
+    "sd": 0.135,
+    "min": 2.23,
+    "p10": 2.292,
+    "median": 2.54,
+    "p90": 2.628,
+    "max": 2.65
+   },
+   "caption_dur_mean_s": {
+    "n": 17,
+    "mean": 0.829,
+    "sd": 0.052,
+    "min": 0.705,
+    "p10": 0.761,
+    "median": 0.839,
+    "p90": 0.876,
+    "max": 0.909
+   },
+   "caption_dur_median_s": {
+    "n": 17,
+    "mean": 0.791,
+    "sd": 0.07,
+    "min": 0.625,
+    "p10": 0.717,
+    "median": 0.792,
+    "p90": 0.875,
+    "max": 0.876
+   },
+   "gap_median_s": {
+    "n": 17,
+    "mean": 0.103,
+    "sd": 0.021,
+    "min": 0.083,
+    "p10": 0.083,
+    "median": 0.084,
+    "p90": 0.125,
+    "max": 0.125
+   },
+   "caption_coverage_pct": {
+    "n": 17,
+    "mean": 86.512,
+    "sd": 2.351,
+    "min": 82.9,
+    "p10": 84.12,
+    "median": 85.9,
+    "p90": 90.76,
+    "max": 91.3
+   },
+   "first_caption_t": {
+    "n": 17,
+    "mean": 0.103,
+    "sd": 0.025,
+    "min": 0.083,
+    "p10": 0.083,
+    "median": 0.083,
+    "p90": 0.125,
+    "max": 0.167
+   },
+   "sentences": {
+    "n": 17,
+    "mean": 31.176,
+    "sd": 8.726,
+    "min": 16.0,
+    "p10": 17.0,
+    "median": 32.0,
+    "p90": 42.4,
+    "max": 44.0
+   },
+   "words_per_sentence_mean": {
+    "n": 17,
+    "mean": 8.501,
+    "sd": 2.548,
+    "min": 5.41,
+    "p10": 6.256,
+    "median": 7.73,
+    "p90": 12.802,
+    "max": 14.71
+   },
+   "questions": {
+    "n": 17,
+    "mean": 0.647,
+    "sd": 1.081,
+    "min": 0.0,
+    "p10": 0.0,
+    "median": 0.0,
+    "p90": 2.0,
+    "max": 4.0
+   },
+   "exclamations": {
+    "n": 17,
+    "mean": 0.529,
+    "sd": 0.696,
+    "min": 0.0,
+    "p10": 0.0,
+    "median": 0.0,
+    "p90": 1.4,
+    "max": 2.0
+   },
+   "numbers": {
+    "n": 17,
+    "mean": 2.824,
+    "sd": 2.093,
+    "min": 0.0,
+    "p10": 0.6,
+    "median": 3.0,
+    "p90": 5.4,
+    "max": 7.0
+   },
+   "mean_ocr_conf": {
+    "n": 17,
+    "mean": 94.5,
+    "sd": 0.647,
+    "min": 92.9,
+    "p10": 93.7,
+    "median": 94.6,
+    "p90": 95.1,
+    "max": 95.2
+   },
+   "entrance_frames_to_full_median": {
+    "n": 17,
+    "mean": 0.765,
+    "sd": 0.546,
+    "min": 0.0,
+    "p10": 0.0,
+    "median": 1.0,
+    "p90": 1.0,
+    "max": 2.0
+   },
+   "caption_box_h_px_median": {
+    "n": 17,
+    "mean": 71.529,
+    "sd": 6.154,
+    "min": 63.0,
+    "p10": 65.0,
+    "median": 70.0,
+    "p90": 79.4,
+    "max": 80.0
+   },
+   "caption_center_y_pct_median": {
+    "n": 17,
+    "mean": 79.929,
+    "sd": 1.218,
+    "min": 78.2,
+    "p10": 78.56,
+    "median": 79.95,
+    "p90": 81.58,
+    "max": 82.8
+   },
+   "caption_center_x_pct_median": {
+    "n": 17,
+    "mean": 49.947,
+    "sd": 0.047,
+    "min": 49.9,
+    "p10": 49.9,
+    "median": 49.95,
+    "p90": 50.0,
+    "max": 50.0
+   }
+  },
+  "script_tail_s": {
+   "n": 17,
+   "mean": 0.861,
+   "sd": 0.775,
+   "min": 0.083,
+   "p10": 0.084,
+   "median": 0.668,
+   "p90": 1.943,
+   "max": 2.916
+  },
+  "words_per_caption_dist_pct": {
+   "1": 7.4,
+   "2": 47.4,
+   "3": 35.7,
+   "4": 8.8,
+   "5": 0.7,
+   "6": 0.0
+  },
+  "caption_dur_s": {
+   "n": 1684,
+   "mean": 0.825,
+   "sd": 0.318,
+   "min": 0.083,
+   "p10": 0.43,
+   "median": 0.792,
+   "p90": 1.25,
+   "max": 2.294
+  },
+  "sentence_len_words": {
+   "n": 530,
+   "mean": 7.875,
+   "sd": 5.522,
+   "min": 1.0,
+   "p10": 2.0,
+   "median": 6.5,
+   "p90": 15.0,
+   "max": 38.0
+  },
+  "sentence_len_bins_pct": {
+   "1-3": 19.1,
+   "4-6": 30.9,
+   "7-10": 24.7,
+   "11-15": 15.5,
+   "16+": 9.8
+  },
+  "sentence_first_word_top": {
+   "The": {
+    "count": 83,
+    "pct": 15.7
+   },
+   "He": {
+    "count": 70,
+    "pct": 13.2
+   },
+   "Then": {
+    "count": 22,
+    "pct": 4.2
+   },
+   "She": {
+    "count": 18,
+    "pct": 3.4
+   },
+   "A": {
+    "count": 16,
+    "pct": 3.0
+   },
+   "So": {
+    "count": 16,
+    "pct": 3.0
+   },
+   "And": {
+    "count": 16,
+    "pct": 3.0
+   },
+   "They": {
+    "count": 11,
+    "pct": 2.1
+   },
+   "But": {
+    "count": 10,
+    "pct": 1.9
+   },
+   "His": {
+    "count": 10,
+    "pct": 1.9
+   },
+   "Now": {
+    "count": 9,
+    "pct": 1.7
+   },
+   "He's": {
+    "count": 9,
+    "pct": 1.7
+   },
+   "It": {
+    "count": 8,
+    "pct": 1.5
+   },
+   "Her": {
+    "count": 8,
+    "pct": 1.5
+   },
+   "One": {
+    "count": 7,
+    "pct": 1.3
+   },
+   "It's": {
+    "count": 6,
+    "pct": 1.1
+   },
+   "Frank": {
+    "count": 6,
+    "pct": 1.1
+   },
+   "For": {
+    "count": 5,
+    "pct": 0.9
+   },
+   "Three": {
+    "count": 5,
+    "pct": 0.9
+   },
+   "No": {
+    "count": 5,
+    "pct": 0.9
+   }
+  },
+  "total_words": 4125,
+  "top_content_words": {
+   "one": 33,
+   "out": 28,
+   "man": 22,
+   "years": 20,
+   "now": 18,
+   "old": 18,
+   "he's": 17,
+   "every": 17,
+   "back": 15,
+   "over": 15,
+   "only": 14,
+   "into": 14,
+   "two": 14,
+   "right": 13,
+   "just": 13,
+   "day": 13,
+   "gold": 13,
+   "boy": 12,
+   "money": 12,
+   "people": 12,
+   "it's": 11,
+   "days": 11,
+   "down": 11,
+   "emperor": 10,
+   "whole": 10,
+   "too": 10,
+   "later": 10,
+   "walks": 10,
+   "all": 10,
+   "can't": 10,
+   "frank": 10,
+   "town": 10,
+   "next": 9,
+   "train": 9,
+   "never": 9,
+   "year": 9,
+   "dogs": 9,
+   "she's": 9,
+   "kid": 9,
+   "runs": 8
+  },
+  "connective_counts": {
+   "but": 28,
+   "so": 27,
+   "then": 30,
+   "now": 18,
+   "until": 4,
+   "because": 1,
+   "and": 118,
+   "when": 4,
+   "while": 3,
+   "after": 4,
+   "just": 13,
+   "only": 14,
+   "even": 5,
+   "still": 4
+  },
+  "connectives_per_100_words": {
+   "but": 0.68,
+   "so": 0.65,
+   "then": 0.73,
+   "now": 0.44,
+   "until": 0.1,
+   "because": 0.02,
+   "and": 2.86,
+   "when": 0.1,
+   "while": 0.07,
+   "after": 0.1,
+   "just": 0.32,
+   "only": 0.34,
+   "even": 0.12,
+   "still": 0.1
+  },
+  "pronoun_share_pct": {
+   "he": 2.93,
+   "his": 1.92,
+   "him": 1.45,
+   "she": 0.9,
+   "her": 1.14,
+   "they": 0.68,
+   "you": 0.29,
+   "i": 0.05,
+   "we": 0.0
+  },
+  "quotes_direct_speech": {
+   "videos_with_quotes": 10
+  },
+  "tense_after_subject_pronoun": {
+   "present_s_form": 113,
+   "past_form": 34,
+   "present_pct": 76.9
+  },
+  "first_but_at_pct_runtime": {
+   "n": 9,
+   "mean": 44.144,
+   "sd": 22.73,
+   "min": 16.0,
+   "p10": 21.12,
+   "median": 38.5,
+   "p90": 77.82,
+   "max": 84.3
+  },
+  "videos_with_But": 9,
+  "first_number_at_pct_runtime": {
+   "n": 15,
+   "mean": 21.12,
+   "sd": 25.598,
+   "min": 0.7,
+   "p10": 2.28,
+   "median": 9.4,
+   "p90": 51.64,
+   "max": 97.1
+  },
+  "videos_with_number": 15,
+  "first_question_at_pct_runtime": {
+   "n": 7,
+   "mean": 45.314,
+   "sd": 26.774,
+   "min": 11.4,
+   "p10": 14.34,
+   "median": 38.5,
+   "p90": 77.68,
+   "max": 79.9
+  },
+  "videos_with_question": 7,
+  "first_sentence_first_word": {
+   "He": 8,
+   "He's": 2,
+   "She": 2,
+   "A": 1,
+   "They": 1,
+   "The": 1,
+   "Six": 1,
+   "One": 1
+  },
+  "first_sentence_present_tense": 9,
+  "first_sentence_words": {
+   "n": 17,
+   "mean": 15.118,
+   "sd": 5.166,
+   "min": 8.0,
+   "p10": 10.6,
+   "median": 13.0,
+   "p90": 21.0,
+   "max": 30.0
+  },
+  "last_sentence_words": {
+   "n": 17,
+   "mean": 10.353,
+   "sd": 5.368,
+   "min": 2.0,
+   "p10": 4.6,
+   "median": 10.0,
+   "p90": 18.0,
+   "max": 23.0
+  },
+  "title_words": {
+   "n": 17,
+   "mean": 6.529,
+   "sd": 0.776,
+   "min": 5.0,
+   "p10": 5.6,
+   "median": 7.0,
+   "p90": 7.0,
+   "max": 8.0
+  },
+  "title_first_word": {
+   "He": 5,
+   "How": 5,
+   "The": 3,
+   "History": 1,
+   "She": 1,
+   "They": 1,
+   "Why": 1
+  },
+  "title_has_number": 3,
+  "title_superlative": 9
+ }
+}

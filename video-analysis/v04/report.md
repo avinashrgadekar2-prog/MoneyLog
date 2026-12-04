@@ -66,11 +66,18 @@ Units: pixels per frame measured at 270x480 (multiply by 4 for 1080x1920). Image
 
 Shots with >=15% push-in: **14**; with >=15% pull-out: **10**. Frames where the camera is scaling in: 46.2%, scaling out: 35.6%.
 
+**Crash zooms** (>=3 consecutive frames each scaling >=4% in one direction): **40** (23 in, 17 out) = 26.34 per minute.
+
 | metric | mean | sd | min | p10 | median | p90 | max |
 |---|---|---|---|---|---|---|---|
-| Total scale change per shot (x) | 1.773 | 1.984 | 0.189 | 0.33 | 1.272 | 4.159 | 7.85 |
-| Zoom speed per shot (|%/s|) | 65.388 | 154.659 | 1.6 | 3.7 | 17.8 | 109.45 | 817.3 |
-| Camera roll (|deg| per frame) | 0.926 | 7.727 | 0.0 | 0.003 | 0.05 | 0.74 | 153.713 |
+| Crash zoom length (frames) | 12.575 | 8.441 | 3.0 | 4.0 | 11.5 | 24.1 | 36.0 |
+| Crash zoom total scale (x) | 3.962 | 9.991 | 0.014 | 0.146 | 1.421 | 6.809 | 62.426 |
+
+| metric | mean | sd | min | p10 | median | p90 | max |
+|---|---|---|---|---|---|---|---|
+| Total scale change per shot (x) | 1.784 | 1.977 | 0.189 | 0.36 | 1.272 | 4.159 | 7.85 |
+| Zoom speed per shot (|%/s|) | 64.292 | 154.723 | 1.6 | 3.7 | 17.8 | 109.45 | 817.3 |
+| Camera roll (|deg| per frame) | 0.041 | 0.088 | 0.0 | 0.0 | 0.006 | 0.119 | 0.922 |
 | Tracking inlier fraction | 0.64 | 0.307 | 0.0 | 0.163 | 0.683 | 1.0 | 1.0 |
 
 ## 3. Light, contrast, shadow
@@ -198,18 +205,18 @@ Frames with visual weight in the centre third horizontally: **99.3%**
 | Words | 223 |
 | Words per minute | 149.3 |
 | Words per caption (mean) | 2.51 |
-| Caption on-screen time mean / median (s) | 0.869 / 0.833 |
+| Caption on-screen time mean / median (s) | 0.864 / 0.833 |
 | Gap between captions (median s) | 0.125 |
-| Runtime covered by captions | 84.9% |
+| Runtime covered by captions | 84.4% |
 | First caption at (s) | 0.125 |
 | Sentences | 30 |
 | Words per sentence (mean) | 7.43 |
 | Questions / exclamations | 1 / 0 |
 | Numerals | 5 |
-| Caption height (px at 1080 wide, median) | 81.0 |
+| Caption height (px at 1080 wide, median) | 79.0 |
 | Caption centre (x%, y% of frame) | 49.9 / 81.5 |
-| Mean OCR confidence | 95.5 |
-| Captions under 75% OCR confidence | 0 |
+| Mean OCR confidence | 94.9 |
+| Captions under 75% OCR confidence | 1 |
 
 | words on screen at once | captions |
 |---|---|
@@ -247,7 +254,7 @@ Frames with visual weight in the centre third horizontally: **99.3%**
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | 0.00-4.25 | 4.25 | START | pull-out | 0.438 | -111.3/16.2 | MS | high | old farmer (headband, blue jacket) kneeling, planting flowers | pink flowers, daylight | He spent two years planting thousands of flowers for a wife |
 | 2 | 4.46-8.17 | 3.708 | ZOOM | pan/truck camera-right | 0.918 | -53.8/-3.1 | ECU | low | wife in dark glasses, wide-lens face | warm | who can't see a single one. She won't even leave the house |
-| 3 | 8.67-16.04 | 7.375 | WHIP | pull-out | 0.26 | 48.4/-13.8 | EWS | high | cow barn, 60 cows in rows | barn interior, centre light | They milk 60 cows together. The plan, retire and finally travel the country together. |
+| 3 | 8.67-16.04 | 7.375 | WHIP | pull-out | 0.319 | 48.4/-13.8 | EWS | high | cow barn, 60 cows in rows | barn interior, centre light | They milk 60 cows together. The plan, retire and finally travel the country together. |
 | 4 | 16.08-23.21 | 7.125 | CUT | pull-out | 0.864 | 13.9/-0.3 | CU | eye | wife, eyes wide (going blind) | warm | Then at 52, diabetes attacks her eyes. One week later, she's completely blind. |
 | 5 | 23.58-26.54 | 2.958 | WHIP | push-in | 1.631 | -28.0/-5.1 | MS | high | farmer at table with map | blue interior | She stops going out. She just |
 | 6 | 27.00-30.29 | 3.292 | WHIP | pull-out | 0.772 | -39.6/11.9 | WS | eye | wife alone on sofa | dark blue room | alone in the dark. And he feels |
@@ -262,7 +269,7 @@ Frames with visual weight in the centre third horizontally: **99.3%**
 | 15 | 58.33-60.58 | 2.25 | WHIP | push-in | 1.733 | 45.3/-17.4 | WS | low | farmer under tree planting | sunset | down the trees with his own hands, and he plants |
 | 16 | 60.67-62.50 | 1.833 | WHIP | pull-out | 0.4 | -128.3/-6.9 | MCU | eye | farmer holding flower | pink dusk | every day |
 | 17 | 62.54-62.71 | 0.167 | MATCH | pull-out | 0.798 | -1.6/0.7 | WS | high | farmer planting in dark field | night mist |  |
-| 18 | 62.75-63.33 | 0.583 | CUT | pull-out | 0.47 | -0.3/-15.6 | EWS | back | farmer from behind in ploughed field | sunset | for two years. |
+| 18 | 62.75-63.33 | 0.583 | CUT | pull-out | 0.694 | -0.3/-15.6 | EWS | back | farmer from behind in ploughed field | sunset | for two years. |
 | 19 | 63.58-63.79 | 0.208 | MATCH | push-in | 1.586 | -1.6/0.7 | MS | eye | farmer kneeling at night | night, blue |  |
 | 20 | 63.83-72.29 | 8.458 | CUT | push-in | 2.257 | -6.5/-1.7 | EWS | high | farmhouse amid pink flower sea | daylight haze | Then spring comes. The whole farm turns pink. He walks her outside. She breathes in and stops. |
 | 21 | 72.33-74.75 | 2.417 | CUT | push-in | 3.295 | -0.1/6.6 | MS | eye | wife and farmer, "what is that?" | barn door | What is that? Your garden. |

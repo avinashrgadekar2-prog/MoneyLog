@@ -68,11 +68,18 @@ Units: pixels per frame measured at 270x480 (multiply by 4 for 1080x1920). Image
 
 Shots with >=15% push-in: **8**; with >=15% pull-out: **9**. Frames where the camera is scaling in: 38.6%, scaling out: 42.1%.
 
+**Crash zooms** (>=3 consecutive frames each scaling >=4% in one direction): **42** (19 in, 23 out) = 24.03 per minute.
+
 | metric | mean | sd | min | p10 | median | p90 | max |
 |---|---|---|---|---|---|---|---|
-| Total scale change per shot (x) | 1.553 | 1.955 | 0.051 | 0.238 | 0.953 | 2.915 | 8.787 |
-| Zoom speed per shot (|%/s|) | 27.9 | 31.014 | 1.1 | 3.1 | 23.6 | 59.7 | 142.5 |
-| Camera roll (|deg| per frame) | 0.436 | 2.545 | 0.0 | 0.007 | 0.075 | 0.843 | 100.315 |
+| Crash zoom length (frames) | 10.024 | 6.292 | 3.0 | 3.0 | 10.0 | 18.7 | 26.0 |
+| Crash zoom total scale (x) | 2.042 | 3.938 | 0.057 | 0.292 | 0.859 | 4.1 | 25.127 |
+
+| metric | mean | sd | min | p10 | median | p90 | max |
+|---|---|---|---|---|---|---|---|
+| Total scale change per shot (x) | 1.554 | 1.955 | 0.051 | 0.238 | 0.953 | 2.915 | 8.787 |
+| Zoom speed per shot (|%/s|) | 27.852 | 31.021 | 1.1 | 3.1 | 23.5 | 59.7 | 142.5 |
+| Camera roll (|deg| per frame) | 0.064 | 0.197 | 0.0 | 0.0 | 0.008 | 0.152 | 2.445 |
 | Tracking inlier fraction | 0.592 | 0.288 | 0.0 | 0.183 | 0.606 | 0.98 | 1.0 |
 
 ## 3. Light, contrast, shadow
@@ -196,27 +203,27 @@ Frames with visual weight in the centre third horizontally: **98.2%**
 
 | measure | value |
 |---|---|
-| Captions | 111 |
+| Captions | 110 |
 | Words | 288 |
 | Words per minute | 168.0 |
-| Words per caption (mean) | 2.59 |
-| Caption on-screen time mean / median (s) | 0.817 / 0.792 |
-| Gap between captions (median s) | 0.083 |
-| Runtime covered by captions | 86.5% |
+| Words per caption (mean) | 2.62 |
+| Caption on-screen time mean / median (s) | 0.815 / 0.792 |
+| Gap between captions (median s) | 0.084 |
+| Runtime covered by captions | 85.5% |
 | First caption at (s) | 0.083 |
 | Sentences | 30 |
 | Words per sentence (mean) | 9.6 |
 | Questions / exclamations | 0 / 0 |
 | Numerals | 0 |
-| Caption height (px at 1080 wide, median) | 77.0 |
+| Caption height (px at 1080 wide, median) | 72.5 |
 | Caption centre (x%, y% of frame) | 50.0 / 80.3 |
-| Mean OCR confidence | 94.5 |
-| Captions under 75% OCR confidence | 1 |
+| Mean OCR confidence | 94.2 |
+| Captions under 75% OCR confidence | 2 |
 
 | words on screen at once | captions |
 |---|---|
-| 1 | 8 |
-| 2 | 43 |
+| 1 | 6 |
+| 2 | 44 |
 | 3 | 48 |
 | 4 | 10 |
 | 5 | 2 |
@@ -224,22 +231,22 @@ Frames with visual weight in the centre third horizontally: **98.2%**
 
 ### Full script
 
-> The youngest soldier of World War Two, is only six years old. He's digging througha fallen bunker until his fingers bleed. Buried under the logs is the only family he has left. Months earlier, German soldiers storm his village. The boy watches in horror as they hang his big brother, then shoot his mother dead as she tries to save him. A neighbor pushes him out a window. Run into the forest as fast as you can. For weeks he hides there, starving, freezing, and covered in bug bites until soldiers find him. They wrap him in a horse blanket and carry him to their major. When they ask about his mom, he can't stop crying. The major should send him to an orphanage. Instead, he kneels down next to him. I've got nobody back home either, kid. So from now on, we're family. And this. Is your home. They sell him a tiny uniform with shiny officer straps. Every morning he salutes. He runs letters and bullets to the trenches and even catches two German spies hiding in a haystack. Three times the war almost kills him. He knew he drowns crossing a river. His car hits and German pilots spot his shiny straps and shoot him in the heel. Then a bomb hits the major's bunker and the roof falls in on top of him. Only the boy es if. He digs until his fingers bleed, but the logs won't move. So he runs through the explosions for help. They pull the major out alive for saving his life. The boy gets the medal for Combat Merit. He's seven. He lost his whole family to the war and found a new one int middle of it.
+> The youngest soldier of World War Two, is only six years old. He's digging through a fallen bunker until his fingers bleed. Buried under the logs is the only family he has left. Months earlier, German soldiers storm his village. The boy watches in horror as they hang his big brother, then shoot his mother dead as she tries to save him. A neighbor pushes him out a window. Run into the forest as fast as you can. For weeks he hides there, starving, freezing, and covered in bug bites until soldiers find him. They wrap him in a horse blanket and carry him to their major. When they ask about his mom, he can't stop crying. The major should send him to an orphanage. Instead, he kneels down next to him. I've got nobody back home either, kid. So from now on, we're family. And this. Is your home. They sell him uniform with shiny officer straps. Every morning he salutes. He runs letters and bullets to the trenches and even catches two German spies hiding in a haystack. Three times the war almost kills him. He knew he drowns crossing a river. His car hits and German pilots spot his shiny straps and shoot him in the heel. Then a bomb hits the major's bunker and the roof falls in on top of him. Only the boy sees It. He digs until his fingers bleed, but the logs won't move. So he runs through the explosions for help. They pull the major out alive for saving his life. The boy gets the medal for Combat Merit. He's seven. He lost his whole family to the war and found a new one in the middle of it.
 
 ## 8. Pacing curve (runtime split into 10 equal slices)
 
 | slice | seconds | new shots | words/min | motion | luma | saturation | audio RMS dBFS |
 |---|---|---|---|---|---|---|---|
-| 1 | 0.0-10.5 | 2 | 165.9 | 3.591 | 66.1 | 93.2 | -19.01 |
+| 1 | 0.0-10.5 | 2 | 171.6 | 3.591 | 66.1 | 93.2 | -19.01 |
 | 2 | 10.5-21.0 | 3 | 148.7 | 3.702 | 120.6 | 83.4 | -19.5 |
 | 3 | 21.0-31.5 | 2 | 177.4 | 4.93 | 94.9 | 102.0 | -18.89 |
 | 4 | 31.5-42.0 | 2 | 200.2 | 4.339 | 88.9 | 90.6 | -21.16 |
 | 5 | 42.0-52.4 | 1 | 143.0 | 3.081 | 102.1 | 73.6 | -21.69 |
-| 6 | 52.4-62.9 | 3 | 143.0 | 4.157 | 95.8 | 86.8 | -18.74 |
+| 6 | 52.4-62.9 | 3 | 131.6 | 4.157 | 95.8 | 86.8 | -18.74 |
 | 7 | 62.9-73.4 | 1 | 154.5 | 3.561 | 131.2 | 93.7 | -18.39 |
 | 8 | 73.4-83.9 | 1 | 194.5 | 3.376 | 102.8 | 95.5 | -17.11 |
 | 9 | 83.9-94.4 | 6 | 165.9 | 4.309 | 81.9 | 99.8 | -18.26 |
-| 10 | 94.4-104.9 | 0 | 154.5 | 3.513 | 118.4 | 87.0 | -24.56 |
+| 10 | 94.4-104.9 | 0 | 160.2 | 3.513 | 118.4 | 87.0 | -24.56 |
 
 **First 3 seconds:** 1 shot(s), 9 words, mean motion 3.461. First sentence: "The youngest soldier of World War Two, is only six years old." (first full stop at 4.292 s).
 
@@ -247,7 +254,7 @@ Frames with visual weight in the centre third horizontally: **98.2%**
 
 | # | time (s) | dur | in | camera move (measured) | scale x | image shift x/y % | shot size | angle | subject / props | setting / light | narration over shot |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 0.00-8.12 | 8.125 | START | static camera, subject motion | 1.089 | -1.4/-4.2 | MS | high | 6-year-old in uniform digging logs | burning bunker | The youngest soldier of World War Two, is only six years old. He's digging througha fallen bunker until his fingers bleed. |
+| 1 | 0.00-8.12 | 8.125 | START | static camera, subject motion | 1.089 | -1.4/-4.2 | MS | high | 6-year-old in uniform digging logs | burning bunker | The youngest soldier of World War Two, is only six years old. He's digging through a fallen bunker until his fingers bleed. |
 | 2 | 8.33-12.33 | 4.0 | WHIP | push-in | 2.601 | 2.5/0.7 | MS | eye | boy seen through hole, hand foreground | dark rubble | the logs is the only family he has left. Months earlier, |
 | 3 | 12.67-16.04 | 3.375 | MORPH | pull-out | 0.299 | 7.9/-3.1 | WS | back | boy watching soldiers march into village | village, day | German soldiers storm his village. The boy watches |
 | 4 | 16.08-17.67 | 1.583 | CUT | pull-out | 0.238 | 35.4/14.2 | CU | eye | boy horrified, mother's hand on shoulder | house interior | in horror as they hang |
@@ -256,15 +263,15 @@ Frames with visual weight in the centre third horizontally: **98.2%**
 | 7 | 30.04-31.58 | 1.542 | MATCH | static camera, subject motion | 0.952 | -14.2/2.8 | WS | high | boy curled up at night | blue night forest | and covered |
 | 8 | 31.62-38.08 | 6.458 | MATCH | push-in | 1.421 | -37.4/35.4 | MS | eye | soldiers wrapping boy in blanket | forest, dawn | in bug bites until soldiers find him. They wrap him in a horse blanket and carry him to their major. When they ask |
 | 9 | 38.25-46.50 | 8.25 | FGWIPE | pull-out | 0.607 | -118.2/7.2 | MS | eye | major (moustache) | bunker, dusk | about his mom, he can't stop crying. The major should send him to an orphanage. Instead, he kneels down next to him. |
-| 10 | 46.54-56.79 | 10.25 | CUT | push-in | 8.787 | -21.7/-17.2 | MS | eye | major kneeling to boy | forest light | I've got nobody back home either, kid. So from now on, we're family. And this. Is your home. They sell him a tiny uniform with shiny |
+| 10 | 46.54-56.79 | 10.25 | CUT | push-in | 8.787 | -21.7/-17.2 | MS | eye | major kneeling to boy | forest light | I've got nobody back home either, kid. So from now on, we're family. And this. Is your home. They sell him uniform with shiny |
 | 11 | 56.83-59.92 | 3.083 | CUT | pull-out | 0.265 | 80.6/39.8 | MS | eye | boy saluting in tiny uniform | bunker logs | officer straps. Every morning he salutes. |
 | 12 | 60.00-62.75 | 2.75 | WHIP | pan/truck camera-right | 0.964 | -226.7/-14.6 | MS | eye | boy carrying ammo to trenches | trench | He runs letters and bullets to the trenches |
 | 13 | 62.92-66.54 | 3.625 | WHIP | push-in | 1.218 | -262.5/22.9 | WS | eye | boy at haystack, spies | wheat field | and even catches two German spies hiding in a haystack. |
-| 14 | 66.58-75.33 | 8.75 | CUT | pull-out | 0.09 | 191.9/34.3 | MS | eye | boy drowning underwater | river, bubbles | Three times the war almost kills him. He knew he drowns crossing a river. His car hits and German pilots spot his shiny |
-| 15 | 75.38-84.38 | 9.0 | CUT | pull-out | 0.662 | 9.5/-6.6 | MS | eye | boy crawling, shoulder straps glint | dusk field | straps and shoot him in the heel. Then a bomb hits the major's bunker and the roof falls in on top of him. Only the boy es if. |
+| 14 | 66.58-75.33 | 8.75 | CUT | pull-out | 0.102 | 191.9/34.3 | MS | eye | boy drowning underwater | river, bubbles | Three times the war almost kills him. He knew he drowns crossing a river. His car hits and German pilots spot his shiny |
+| 15 | 75.38-84.38 | 9.0 | CUT | pull-out | 0.662 | 9.5/-6.6 | MS | eye | boy crawling, shoulder straps glint | dusk field | straps and shoot him in the heel. Then a bomb hits the major's bunker and the roof falls in on top of him. Only the boy sees It. |
 | 16 | 84.42-84.83 | 0.417 | CUT | static / subtle drift | 0.953 | 1.8/-1.3 | CU | eye | boy watching bunker burn | fire behind | He digs |
 | 17 | 84.88-87.42 | 2.542 | CUT | push-in | 1.873 | -0.8/5.4 | MS | high | boy digging logs, fingers bleed | bunker, fire | until his fingers bleed, but the logs |
 | 18 | 87.75-89.00 | 1.25 | FGWIPE | pull-out | 0.296 | 8.3/-29.8 | WS | high | boy on collapsed bunker | logs | So he runs |
 | 19 | 89.04-90.25 | 1.208 | CUT | push-in | 2.915 | 37.7/23.9 | MS | eye | boy running through explosions | fire | through the explosions |
 | 20 | 90.29-93.67 | 3.375 | CUT | push-in | 2.646 | -83.7/19.5 | MS | eye | major pulled out alive | smoke | for help. They pull the major out alive for saving |
-| 21 | 93.75-104.88 | 11.125 | CUT | pull-out | 0.051 | -29.6/1.2 | MS | eye | boy with medal among soldiers | forest, backlight | his life. The boy gets the medal for Combat Merit. He's seven. He lost his whole family to the war and found a new one int middle of it. |
+| 21 | 93.75-104.88 | 11.125 | CUT | pull-out | 0.051 | -29.6/1.2 | MS | eye | boy with medal among soldiers | forest, backlight | his life. The boy gets the medal for Combat Merit. He's seven. He lost his whole family to the war and found a new one in the middle of it. |

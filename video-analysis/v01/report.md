@@ -206,26 +206,26 @@ Frames with visual weight in the centre third horizontally: **98.3%**
 
 | measure | value |
 |---|---|
-| Captions | 92 |
-| Words | 215 |
-| Words per minute | 169.6 |
-| Words per caption (mean) | 2.34 |
-| Caption on-screen time mean / median (s) | 0.714 / 0.645 |
+| Captions | 93 |
+| Words | 216 |
+| Words per minute | 170.4 |
+| Words per caption (mean) | 2.32 |
+| Caption on-screen time mean / median (s) | 0.705 / 0.625 |
 | Gap between captions (median s) | 0.125 |
-| Runtime covered by captions | 86.1% |
+| Runtime covered by captions | 85.9% |
 | First caption at (s) | 0.125 |
 | Sentences | 17 |
-| Words per sentence (mean) | 12.65 |
+| Words per sentence (mean) | 12.71 |
 | Questions / exclamations | 0 / 0 |
 | Numerals | 1 |
-| Caption height (px at 1080 wide, median) | 80.5 |
+| Caption height (px at 1080 wide, median) | 80.0 |
 | Caption centre (x%, y% of frame) | 49.9 / 79.6 |
-| Mean OCR confidence | 94.7 |
+| Mean OCR confidence | 94.5 |
 | Captions under 75% OCR confidence | 1 |
 
 | words on screen at once | captions |
 |---|---|
-| 1 | 8 |
+| 1 | 9 |
 | 2 | 49 |
 | 3 | 32 |
 | 4 | 2 |
@@ -234,7 +234,7 @@ Frames with visual weight in the centre third horizontally: **98.3%**
 
 ### Full script
 
-> A wild horse charges at the young emperor, and a poor stable boy jumps in and stops it to thank him. The Emperor makes him his best friend, then his top adviser, then a noble, then head of the whole army. The Emperor even gives him his own girlfriend to marry. Not bad for a guy who used to clean up horse poop, but the stable boy always wants more. Only one man is in his way. The Emperor's uncle, who really runs the empire. So he tells the emperor your uncle is planning to kill you. Then he stabs the uncle to death right in front of him. Now the stable boy has more money and more soldiers than the Emperor, so the Emperor asks for some of his money back. The stable boy looks him in the eye and says no. Now the Emperor is scared, but it's too late. One night, while the emperor is passed out drunk, the stable boy's soldiers surround his bed. The emperor wakes up and sees his best friend at the door. Thank God you're here. But the stable boy doesn't move. He just watches as they kill him. The next day, he crowns himself Emperor and his family rules the Empire for the next 190 years.
+> A wild horse charges at the young emperor, and a poor stable boy jumps in and stops it to thank him. The Emperor makes him his best friend, then his top adviser, then a noble, then head of the whole army. The Emperor even gives him his own girlfriend to marry. Not bad for a guy who used to clean up horse poop, but the stable boy always wants more. Only one man is in his way. The Emperor's uncle, who really runs the empire. So he tells the emperor your uncle is planning to kill you. Then he stabs the uncle to death right in front of him. Now the stable boy has more money and more soldiers than the Emperor, so the Emperor asks for some of his money back. The stable boy looks him in the eye "and and says no. Now the Emperor is scared, but it's too late. One night, while the emperor is passed out drunk, the stable boy's soldiers surround his bed. The emperor wakes up and sees his best friend at the door. Thank God you're here. But the stable boy doesn't move. He just watches as they kill him. The next day, he crowns himself Emperor and his family rules the Empire for the next 190 years.
 
 ## 8. Pacing curve (runtime split into 10 equal slices)
 
@@ -246,7 +246,7 @@ Frames with visual weight in the centre third horizontally: **98.3%**
 | 4 | 22.9-30.6 | 1 | 157.1 | 3.202 | 120.1 | 134.6 | -19.9 |
 | 5 | 30.6-38.2 | 4 | 172.8 | 4.046 | 127.9 | 139.2 | -18.97 |
 | 6 | 38.2-45.8 | 3 | 212.1 | 2.575 | 129.2 | 134.8 | -17.66 |
-| 7 | 45.8-53.5 | 4 | 133.6 | 4.025 | 128.5 | 143.6 | -20.59 |
+| 7 | 45.8-53.5 | 4 | 141.4 | 4.025 | 128.5 | 143.6 | -20.59 |
 | 8 | 53.5-61.1 | 2 | 180.7 | 2.148 | 72.8 | 145.3 | -18.59 |
 | 9 | 61.1-68.7 | 3 | 180.7 | 3.451 | 91.3 | 140.9 | -16.9 |
 | 10 | 68.7-76.4 | 1 | 117.8 | 1.249 | 139.6 | 140.8 | -18.09 |
@@ -272,7 +272,7 @@ Frames with visual weight in the centre third horizontally: **98.3%**
 | 13 | 38.12-40.12 | 2.0 | CUT | pull-out | 0.153 | 1.1/-9.6 | CU | eye | boy smiling, gold glitter bokeh behind | gold glitter | the stable boy has more money |
 | 14 | 40.17-43.00 | 2.833 | CUT | push-in | 5.365 | -49.7/12.7 | EWS | top | throne room red carpet, tiny figures, gold flying | throne hall | and more soldiers than the Emperor, so the Emperor asks |
 | 15 | 43.04-45.17 | 2.125 | CUT | tilt/crane camera-up | 1.108 | 3.1/39.1 | MS | eye | emperor laughing, offering hand | guards behind | for some of his money back. |
-| 16 | 45.38-49.00 | 3.625 | WHIP | push-in | 3.641 | -1.6/0.6 | MCU | eye | boy before pile of gold, refuses | gold mound | boy looks him in the eye and says no. |
+| 16 | 45.38-49.00 | 3.625 | WHIP | push-in | 3.641 | -1.6/0.6 | MCU | eye | boy before pile of gold, refuses | gold mound | boy looks him in the eye "and and says no. |
 | 17 | 49.17-50.75 | 1.583 | WHIP | pull-out | 0.805 | -51.1/14.0 | CU | eye | emperor laughing, eyes shut | gold | Now the Emperor is scared, |
 | 18 | 51.17-51.75 | 0.583 | ZOOM | push-in | 1.418 | 0.3/-0.1 | EWS | top | boy in centre ringed by guards | gold glitter edge | but it's |
 | 19 | 51.96-52.62 | 0.667 | ZOOM | push-in | 7.017 | 4.9/-9.2 | INS | top | crown seen from above | - | too late. |

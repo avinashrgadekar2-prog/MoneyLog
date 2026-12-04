@@ -66,11 +66,18 @@ Units: pixels per frame measured at 270x480 (multiply by 4 for 1080x1920). Image
 
 Shots with >=15% push-in: **15**; with >=15% pull-out: **7**. Frames where the camera is scaling in: 56.0%, scaling out: 32.5%.
 
+**Crash zooms** (>=3 consecutive frames each scaling >=4% in one direction): **37** (23 in, 14 out) = 27.64 per minute.
+
 | metric | mean | sd | min | p10 | median | p90 | max |
 |---|---|---|---|---|---|---|---|
-| Total scale change per shot (x) | 3.976 | 6.071 | 0.122 | 0.593 | 1.623 | 12.959 | 25.917 |
-| Zoom speed per shot (|%/s|) | 189.123 | 489.513 | 3.5 | 7.32 | 27.5 | 123.18 | 1980.9 |
-| Camera roll (|deg| per frame) | 0.399 | 3.184 | 0.0 | 0.006 | 0.067 | 0.597 | 91.497 |
+| Crash zoom length (frames) | 12.27 | 6.158 | 3.0 | 5.0 | 12.0 | 20.0 | 30.0 |
+| Crash zoom total scale (x) | 2.992 | 4.98 | 0.059 | 0.169 | 1.633 | 5.273 | 28.358 |
+
+| metric | mean | sd | min | p10 | median | p90 | max |
+|---|---|---|---|---|---|---|---|
+| Total scale change per shot (x) | 3.97 | 6.074 | 0.122 | 0.587 | 1.623 | 12.959 | 25.917 |
+| Zoom speed per shot (|%/s|) | 189.25 | 489.466 | 3.5 | 7.57 | 27.5 | 123.18 | 1980.9 |
+| Camera roll (|deg| per frame) | 0.081 | 0.181 | 0.0 | 0.0 | 0.019 | 0.187 | 1.758 |
 | Tracking inlier fraction | 0.653 | 0.278 | 0.0 | 0.237 | 0.693 | 0.991 | 1.0 |
 
 ## 3. Light, contrast, shadow
@@ -194,45 +201,45 @@ Frames with visual weight in the centre third horizontally: **98.1%**
 
 | measure | value |
 |---|---|
-| Captions | 77 |
-| Words | 205 |
-| Words per minute | 154.3 |
-| Words per caption (mean) | 2.66 |
-| Caption on-screen time mean / median (s) | 0.934 / 0.917 |
-| Gap between captions (median s) | 0.084 |
-| Runtime covered by captions | 89.6% |
-| First caption at (s) | 0.125 |
-| Sentences | 17 |
-| Words per sentence (mean) | 12.06 |
+| Captions | 78 |
+| Words | 207 |
+| Words per minute | 155.9 |
+| Words per caption (mean) | 2.65 |
+| Caption on-screen time mean / median (s) | 0.909 / 0.876 |
+| Gap between captions (median s) | 0.125 |
+| Runtime covered by captions | 88.3% |
+| First caption at (s) | 0.167 |
+| Sentences | 16 |
+| Words per sentence (mean) | 12.94 |
 | Questions / exclamations | 0 / 0 |
 | Numerals | 1 |
-| Caption height (px at 1080 wide, median) | 77.0 |
-| Caption centre (x%, y% of frame) | 50.0 / 79.9 |
-| Mean OCR confidence | 94.8 |
+| Caption height (px at 1080 wide, median) | 79.0 |
+| Caption centre (x%, y% of frame) | 50.0 / 79.95 |
+| Mean OCR confidence | 94.5 |
 | Captions under 75% OCR confidence | 1 |
 
 | words on screen at once | captions |
 |---|---|
-| 1 | 5 |
+| 1 | 6 |
 | 2 | 29 |
-| 3 | 30 |
-| 4 | 13 |
+| 3 | 29 |
+| 4 | 14 |
 | 5 | 0 |
 | 6 | 0 |
 
 ### Full script
 
-> She turned down princes and kings, then handed a scrap of paper to a penniless manipulator, asking him to marry her. At 43, she was Europe's richest heiress and the king's cousin. But he was only aftersher money and status was a cruel player, pulling women in, then going cold. He went after her slowly, but as her honest friend. He listened to her for hours, gave her advice and swore 'he wanted nothing for himself. he showed her no interest while charming other women if right in front of her, and she fell head over heels for him. So she proposed. The king said yes until the court snapped, and he canceled it three days before the wedding. A year later, the king locked him in an alpine prison. His crime insulting the king's mistress and being bait for his cousin's fortune. Outside, she fought ten years trading royal lands to free him. He walked out, gambled her money and cheated on her. She threw him out, made him crawl the castle hall on his knees, then banned him forever on her deathbed. He came knocking for her fortune. The door never opened. He walked away with a castle. She walked away from him.
+> She turned down princes and kings, then handed a scrap of paper to a penniless manipulator, asking him to marry her. At 43, she was Europe's richest heiress and the king's cousin. But he was only money and status was a cruel player, pulling women in, then going cold. He went after her slowly, not as a lover but as her 'honest friend. He listened to her for hours, gave her advice and swore he wanted nothing for himself. he showed her no interest while charming other women right in front of her, and she fell head over heels for him. So she proposed. The king said yes until the court snapped, and he' canceled it three days before the wedding. A year later, the king locked him in an alpine prison. His crime insulting the king's mistress and being bait for his cousin's fortune. Outside, she fought ten years trading royal lands to free him. He walked out, gambled her money and cheated on her. She threw him out, made him crawl the castle hall on his knees, then banned him forever on her deathbed. He came knocking for her fortune. The door never opened. He walked away with a castle. She walked away from him.
 
 ## 8. Pacing curve (runtime split into 10 equal slices)
 
 | slice | seconds | new shots | words/min | motion | luma | saturation | audio RMS dBFS |
 |---|---|---|---|---|---|---|---|
 | 1 | 0.0-8.0 | 2 | 156.9 | 5.158 | 105.0 | 123.4 | -20.36 |
-| 2 | 8.0-16.1 | 3 | 141.9 | 4.382 | 114.4 | 150.5 | -19.46 |
-| 3 | 16.1-24.1 | 1 | 149.4 | 3.098 | 90.9 | 122.6 | -20.41 |
+| 2 | 8.0-16.1 | 3 | 134.4 | 4.382 | 114.4 | 150.5 | -19.46 |
+| 3 | 16.1-24.1 | 1 | 179.3 | 3.098 | 90.9 | 122.6 | -20.41 |
 | 4 | 24.1-32.1 | 0 | 141.9 | 3.954 | 113.2 | 132.0 | -21.3 |
-| 5 | 32.1-40.2 | 2 | 171.8 | 3.208 | 119.6 | 115.1 | -20.47 |
+| 5 | 32.1-40.2 | 2 | 164.3 | 3.208 | 119.6 | 115.1 | -20.47 |
 | 6 | 40.2-48.2 | 4 | 209.1 | 7.037 | 106.6 | 135.6 | -18.83 |
 | 7 | 48.2-56.2 | 2 | 134.4 | 6.181 | 78.2 | 128.4 | -18.89 |
 | 8 | 56.2-64.3 | 4 | 149.4 | 4.61 | 121.0 | 107.4 | -20.24 |
@@ -250,13 +257,13 @@ Frames with visual weight in the centre third horizontally: **98.1%**
 | 3 | 9.18-13.30 | 4.129 | MORPH | pull-out | 0.122 | -36.1/-17.5 | MS | eye | princess and king behind gold pile | gold foreground | she was Europe's richest heiress and the king's cousin. But he was |
 | 4 | 13.64-16.02 | 2.377 | ZOOM | push-in | 3.881 | -2.5/-0.7 | CU | eye | suitor (tricorn, long hair) behind gold | gold coins foreground | money and status |
 | 5 | 16.06-20.44 | 4.379 | CUT | push-in | 1.359 | 17.7/0.3 | MS | eye | suitor pulling woman close | court | was a cruel player, pulling women in, then going cold. He went after her |
-| 6 | 20.48-32.32 | 11.845 | FGWIPE | push-in | 3.745 | -70.2/-14.4 | MS | back | princess and suitor in gallery | tall windows, pink light | slowly, but as her honest friend. He listened to her for hours, gave her advice and swore 'he wanted nothing for himself. he showed her |
-| 7 | 32.37-38.37 | 6.006 | CUT | push-in | 2.152 | -11.8/7.7 | MCU | eye | suitor grinning, courtiers behind | court | no interest while charming other women if right in front of her, and she fell head over heels for him. |
+| 6 | 20.48-32.32 | 11.845 | FGWIPE | push-in | 3.745 | -70.2/-14.4 | MS | back | princess and suitor in gallery | tall windows, pink light | slowly, not as a lover but as her 'honest friend. He listened to her for hours, gave her advice and swore he wanted nothing for himself. he showed her |
+| 7 | 32.37-38.37 | 6.006 | CUT | push-in | 2.152 | -11.8/7.7 | MCU | eye | suitor grinning, courtiers behind | court | no interest while charming other women right in front of her, and she fell head over heels for him. |
 | 8 | 38.62-41.38 | 2.753 | ZOOM | pull-out | 0.675 | 2.8/29.9 | WS | eye | king on throne, princess, suitor | throne dais | So she proposed. The king said yes |
 | 9 | 41.54-42.92 | 1.376 | ZOOM | pull-out | 0.469 | -1.6/-40.9 | EWS | high | throne room, red carpet, court | bright | until the court snapped, |
-| 10 | 43.34-45.96 | 2.628 | ZOOM | pull-out | 0.588 | 39.0/-23.9 | MS | eye | princess, wedding dress, suitor | throne | and he canceled it three days before the wedding. |
+| 10 | 43.34-45.96 | 2.628 | ZOOM | pull-out | 0.588 | 39.0/-23.9 | MS | eye | princess, wedding dress, suitor | throne | and he' canceled it three days before the wedding. |
 | 11 | 46.13-47.01 | 0.876 | WHIP | pull-out | 0.636 | 1.8/4.0 | MCU | low | suitor in chair, shocked | interior |  |
-| 12 | 47.13-53.39 | 6.256 | ZOOM | pull-out | 0.709 | -282.9/-64.9 | MS | eye | suitor behind prison bars | cell, shadow bars | in an alpine prison. His crime insulting the king's mistress and being bait |
+| 12 | 47.13-53.39 | 6.256 | ZOOM | pull-out | 0.587 | -282.9/-64.9 | MS | eye | suitor behind prison bars | cell, shadow bars | in an alpine prison. His crime insulting the king's mistress and being bait |
 | 13 | 53.59-54.60 | 1.001 | ZOOM | pull-out | 0.742 | 0.3/-3.2 | MS | eye | dark figure crouched, candle | dungeon, candle light | for his cousin's fortune. |
 | 14 | 54.80-58.31 | 3.503 | DISSOLVE | push-in | 2.453 | 135.9/-0.5 | MS | high | princess writing letters by candelabra | study, candle | Outside, she fought ten years trading royal |
 | 15 | 58.43-58.64 | 0.209 | WHIP | push-in | 1.886 | 9.8/14.0 | INS | eye | dark wooden panel | dark | lands to free him. |

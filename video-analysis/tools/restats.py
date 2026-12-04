@@ -2,6 +2,26 @@
 import sys, json, re, numpy as np, csv
 V = sys.argv[1]; p = f'{V}/script2.json'; d = json.load(open(p))
 caps = d['captions']
+from spellchecker import SpellChecker
+_WF = SpellChecker().word_frequency
+def _fix(w):   # split OCR-joined words ("alittle" -> "a little"); fix l/I confusion; record every change
+    core = re.sub(r"[^A-Za-z]", "", w)
+    if core[:1] == 'l' and len(core) > 2 and _WF[core.lower()] == 0 and _WF[('i' + core[1:]).lower()] >= 100: return w.replace(core, 'I' + core[1:])
+    if len(core) < 3 or _WF[core.lower()] > 0 or core[0].isupper(): return w   # only unknown, lower-case tokens
+    best = None
+    for k in range(1, len(core)):
+        a, b = core[:k], core[k:]
+        if (len(a) > 1 or a.lower() in ('a', 'i')) and (len(b) > 1 or b.lower() in ('a', 'i')):
+            f = min(_WF[a.lower()], _WF[b.lower()]) * (1000 if a.lower() == 'a' else 1)   # article + noun first
+            if f >= 1000 and (best is None or f > best[0]): best = (f, a, b)
+    return w.replace(core, best[1] + ' ' + best[2]) if best else w
+if 'ocr_raw_text' not in d: d['ocr_raw_text'] = [c['text'] for c in caps]
+for c, raw in zip(caps, d['ocr_raw_text']): c['text'] = raw      # always start from the raw voted OCR text
+fixes = []
+for c in caps:
+    nt = ' '.join('is' if w == 'ts' else _fix(w) for w in c['text'].split())
+    if nt != c['text']: fixes.append(dict(t0=c['t0'], before=c['text'], after=nt)); c['text'] = nt
+d['ocr_word_fixes'] = fixes
 with open(f'{V}/frames.csv') as fh: rows = list(csv.DictReader(fh))
 total = float(rows[-1]['t'])
 for c in caps:
