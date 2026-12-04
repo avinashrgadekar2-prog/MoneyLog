@@ -1,0 +1,156 @@
+[
+ {
+  "scene": "horse",
+  "t0": 0.0,
+  "tr": "START",
+  "move": "out",
+  "crash_t": 4.167
+ },
+ {
+  "scene": "horse",
+  "t0": 4.167,
+  "tr": "CUT",
+  "move": "in",
+  "crash_t": null
+ },
+ {
+  "scene": "emp_cu",
+  "t0": 6.0,
+  "tr": "WHIP",
+  "move": "in",
+  "crash_t": 8.042
+ },
+ {
+  "scene": "hire",
+  "t0": 8.833,
+  "tr": "CUT",
+  "move": "out",
+  "crash_t": null
+ },
+ {
+  "scene": "basil_cu",
+  "t0": 11.208,
+  "tr": "ZOOM",
+  "move": "in",
+  "crash_t": 14.292
+ },
+ {
+  "scene": "door",
+  "t0": 15.958,
+  "tr": "WHIP",
+  "move": "in",
+  "crash_t": 20.5
+ },
+ {
+  "scene": "wedding",
+  "t0": 22.875,
+  "tr": "CUT",
+  "move": "out",
+  "crash_t": 25.167
+ },
+ {
+  "scene": "throne",
+  "t0": 26.125,
+  "tr": "WHIP",
+  "move": "in",
+  "crash_t": null
+ },
+ {
+  "scene": "bardas_cu",
+  "t0": 28.958,
+  "tr": "CUT",
+  "move": "in",
+  "crash_t": 30.667
+ },
+ {
+  "scene": "whisper",
+  "t0": 32.458,
+  "tr": "WHIP",
+  "move": "in",
+  "crash_t": 35.75
+ },
+ {
+  "scene": "tent",
+  "t0": 36.75,
+  "tr": "CUT",
+  "move": "out",
+  "crash_t": null
+ },
+ {
+  "scene": "emp_shock",
+  "t0": 40.625,
+  "tr": "WHIP",
+  "move": "in",
+  "crash_t": null
+ },
+ {
+  "scene": "crown",
+  "t0": 42.208,
+  "tr": "ZOOM",
+  "move": "out",
+  "crash_t": 43.875
+ },
+ {
+  "scene": "drinking",
+  "t0": 45.417,
+  "tr": "CUT",
+  "move": "in",
+  "crash_t": 49.292
+ },
+ {
+  "scene": "basil_dark",
+  "t0": 50.542,
+  "tr": "WHIP",
+  "move": "in",
+  "crash_t": 52.292
+ },
+ {
+  "scene": "feast",
+  "t0": 53.667,
+  "tr": "CUT",
+  "move": "out",
+  "crash_t": null
+ },
+ {
+  "scene": "lock",
+  "t0": 58.292,
+  "tr": "WHIP",
+  "move": "in",
+  "crash_t": 60.167
+ },
+ {
+  "scene": "bed",
+  "t0": 61.375,
+  "tr": "CUT",
+  "move": "in",
+  "crash_t": null
+ },
+ {
+  "scene": "doorway",
+  "t0": 63.083,
+  "tr": "ZOOM",
+  "move": "in",
+  "crash_t": null
+ },
+ {
+  "scene": "shadow",
+  "t0": 64.583,
+  "tr": "CUT",
+  "move": "in",
+  "crash_t": null
+ },
+ {
+  "scene": "dawn",
+  "t0": 66.458,
+  "tr": "WHIP",
+  "move": "out",
+  "crash_t": 69.0
+ },
+ {
+  "scene": "dynasty",
+  "t0": 71.25,
+  "tr": "WHIP",
+  "move": "out",
+  "crash_t": 73.833
+ }
+]

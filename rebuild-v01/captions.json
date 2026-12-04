@@ -1,0 +1,558 @@
+{
+ "captions": [
+  {
+   "text": "A horse goes",
+   "t0": 0.125,
+   "t1": 1.048,
+   "sent": 0,
+   "idx": 0
+  },
+  {
+   "text": "wild in the",
+   "t0": 1.131,
+   "t1": 1.803,
+   "sent": 0,
+   "idx": 1
+  },
+  {
+   "text": "palace stables,",
+   "t0": 1.886,
+   "t1": 3.061,
+   "sent": 0,
+   "idx": 2
+  },
+  {
+   "text": "and a peasant",
+   "t0": 3.144,
+   "t1": 4.067,
+   "sent": 0,
+   "idx": 3
+  },
+  {
+   "text": "groom wrestles it",
+   "t0": 4.151,
+   "t1": 5.074,
+   "sent": 0,
+   "idx": 4
+  },
+  {
+   "text": "to the ground.",
+   "t0": 5.157,
+   "t1": 5.829,
+   "sent": 0,
+   "idx": 5
+  },
+  {
+   "text": "The young emperor",
+   "t0": 6.012,
+   "t1": 7.062,
+   "sent": 1,
+   "idx": 0
+  },
+  {
+   "text": "is watching the",
+   "t0": 7.146,
+   "t1": 7.969,
+   "sent": 1,
+   "idx": 1
+  },
+  {
+   "text": "whole thing.",
+   "t0": 8.053,
+   "t1": 8.65,
+   "sent": 1,
+   "idx": 2
+  },
+  {
+   "text": "He hires the",
+   "t0": 8.833,
+   "t1": 9.892,
+   "sent": 2,
+   "idx": 0
+  },
+  {
+   "text": "groom on",
+   "t0": 9.975,
+   "t1": 10.463,
+   "sent": 2,
+   "idx": 1
+  },
+  {
+   "text": "the spot.",
+   "t0": 10.546,
+   "t1": 11.034,
+   "sent": 2,
+   "idx": 2
+  },
+  {
+   "text": "His name is",
+   "t0": 11.217,
+   "t1": 12.163,
+   "sent": 3,
+   "idx": 0
+  },
+  {
+   "text": "Basil.",
+   "t0": 12.246,
+   "t1": 12.677,
+   "sent": 3,
+   "idx": 1
+  },
+  {
+   "text": "He's huge,",
+   "t0": 12.761,
+   "t1": 13.449,
+   "sent": 3,
+   "idx": 2
+  },
+  {
+   "text": "charming and",
+   "t0": 13.532,
+   "t1": 14.221,
+   "sent": 3,
+   "idx": 3
+  },
+  {
+   "text": "completely fearless.",
+   "t0": 14.304,
+   "t1": 15.764,
+   "sent": 3,
+   "idx": 4
+  },
+  {
+   "text": "Within a few",
+   "t0": 15.948,
+   "t1": 16.874,
+   "sent": 4,
+   "idx": 0
+  },
+  {
+   "text": "years,",
+   "t0": 16.957,
+   "t1": 17.126,
+   "sent": 4,
+   "idx": 1
+  },
+  {
+   "text": "Basil is the",
+   "t0": 17.21,
+   "t1": 18.136,
+   "sent": 4,
+   "idx": 2
+  },
+  {
+   "text": "emperor's chamberlain,",
+   "t0": 18.219,
+   "t1": 19.65,
+   "sent": 4,
+   "idx": 3
+  },
+  {
+   "text": "the man who",
+   "t0": 19.733,
+   "t1": 20.407,
+   "sent": 4,
+   "idx": 4
+  },
+  {
+   "text": "sleeps right outside",
+   "t0": 20.49,
+   "t1": 21.669,
+   "sent": 4,
+   "idx": 5
+  },
+  {
+   "text": "his bedroom door.",
+   "t0": 21.752,
+   "t1": 22.678,
+   "sent": 4,
+   "idx": 6
+  },
+  {
+   "text": "The emperor even",
+   "t0": 22.862,
+   "t1": 24.038,
+   "sent": 5,
+   "idx": 0
+  },
+  {
+   "text": "makes him marry",
+   "t0": 24.121,
+   "t1": 25.087,
+   "sent": 5,
+   "idx": 1
+  },
+  {
+   "text": "his own mistress.",
+   "t0": 25.17,
+   "t1": 25.926,
+   "sent": 5,
+   "idx": 2
+  },
+  {
+   "text": "Only one man",
+   "t0": 26.11,
+   "t1": 27.406,
+   "sent": 6,
+   "idx": 0
+  },
+  {
+   "text": "stands in",
+   "t0": 27.489,
+   "t1": 27.958,
+   "sent": 6,
+   "idx": 1
+  },
+  {
+   "text": "Basil's way.",
+   "t0": 28.041,
+   "t1": 28.785,
+   "sent": 6,
+   "idx": 2
+  },
+  {
+   "text": "Bardas,",
+   "t0": 28.969,
+   "t1": 29.31,
+   "sent": 7,
+   "idx": 0
+  },
+  {
+   "text": "the emperor's uncle,",
+   "t0": 29.393,
+   "t1": 30.582,
+   "sent": 7,
+   "idx": 1
+  },
+  {
+   "text": "who really runs",
+   "t0": 30.665,
+   "t1": 31.43,
+   "sent": 7,
+   "idx": 2
+  },
+  {
+   "text": "the empire.",
+   "t0": 31.513,
+   "t1": 32.278,
+   "sent": 7,
+   "idx": 3
+  },
+  {
+   "text": "So Basil starts",
+   "t0": 32.461,
+   "t1": 33.57,
+   "sent": 8,
+   "idx": 0
+  },
+  {
+   "text": "whispering.",
+   "t0": 33.653,
+   "t1": 34.463,
+   "sent": 8,
+   "idx": 1
+  },
+  {
+   "text": "Your uncle wants",
+   "t0": 34.546,
+   "t1": 35.655,
+   "sent": 8,
+   "idx": 2
+  },
+  {
+   "text": "your throne.",
+   "t0": 35.738,
+   "t1": 36.548,
+   "sent": 8,
+   "idx": 3
+  },
+  {
+   "text": "On a military",
+   "t0": 36.731,
+   "t1": 38.114,
+   "sent": 9,
+   "idx": 0
+  },
+  {
+   "text": "campaign,",
+   "t0": 38.197,
+   "t1": 38.602,
+   "sent": 9,
+   "idx": 1
+  },
+  {
+   "text": "right in front",
+   "t0": 38.686,
+   "t1": 39.335,
+   "sent": 9,
+   "idx": 2
+  },
+  {
+   "text": "of the emperor,",
+   "t0": 39.419,
+   "t1": 40.557,
+   "sent": 9,
+   "idx": 3
+  },
+  {
+   "text": "Basil cuts",
+   "t0": 40.64,
+   "t1": 41.29,
+   "sent": 9,
+   "idx": 4
+  },
+  {
+   "text": "Bardas down.",
+   "t0": 41.373,
+   "t1": 42.023,
+   "sent": 9,
+   "idx": 5
+  },
+  {
+   "text": "A month later,",
+   "t0": 42.206,
+   "t1": 43.081,
+   "sent": 10,
+   "idx": 0
+  },
+  {
+   "text": "Basil is",
+   "t0": 43.164,
+   "t1": 43.799,
+   "sent": 10,
+   "idx": 1
+  },
+  {
+   "text": "crowned co-emperor.",
+   "t0": 43.883,
+   "t1": 45.237,
+   "sent": 10,
+   "idx": 2
+  },
+  {
+   "text": "But the emperor",
+   "t0": 45.42,
+   "t1": 46.304,
+   "sent": 11,
+   "idx": 0
+  },
+  {
+   "text": "is drinking more",
+   "t0": 46.387,
+   "t1": 47.271,
+   "sent": 11,
+   "idx": 1
+  },
+  {
+   "text": "and more every",
+   "t0": 47.354,
+   "t1": 48.432,
+   "sent": 11,
+   "idx": 2
+  },
+  {
+   "text": "day,",
+   "t0": 48.515,
+   "t1": 48.625,
+   "sent": 11,
+   "idx": 3
+  },
+  {
+   "text": "and he finds",
+   "t0": 48.708,
+   "t1": 49.205,
+   "sent": 11,
+   "idx": 4
+  },
+  {
+   "text": "a new favourite.",
+   "t0": 49.289,
+   "t1": 50.366,
+   "sent": 11,
+   "idx": 5
+  },
+  {
+   "text": "Basil knows what",
+   "t0": 50.549,
+   "t1": 51.465,
+   "sent": 12,
+   "idx": 0
+  },
+  {
+   "text": "happens to",
+   "t0": 51.549,
+   "t1": 52.215,
+   "sent": 12,
+   "idx": 1
+  },
+  {
+   "text": "old favourites.",
+   "t0": 52.299,
+   "t1": 53.465,
+   "sent": 12,
+   "idx": 2
+  },
+  {
+   "text": "One night in",
+   "t0": 53.648,
+   "t1": 54.476,
+   "sent": 13,
+   "idx": 0
+  },
+  {
+   "text": "867,",
+   "t0": 54.559,
+   "t1": 55.614,
+   "sent": 13,
+   "idx": 1
+  },
+  {
+   "text": "the emperor passes",
+   "t0": 55.697,
+   "t1": 56.98,
+   "sent": 13,
+   "idx": 2
+  },
+  {
+   "text": "out after",
+   "t0": 57.064,
+   "t1": 57.663,
+   "sent": 13,
+   "idx": 3
+  },
+  {
+   "text": "a feast.",
+   "t0": 57.747,
+   "t1": 58.119,
+   "sent": 13,
+   "idx": 4
+  },
+  {
+   "text": "The lock on",
+   "t0": 58.302,
+   "t1": 59.025,
+   "sent": 14,
+   "idx": 0
+  },
+  {
+   "text": "his bedroom door",
+   "t0": 59.108,
+   "t1": 60.1,
+   "sent": 14,
+   "idx": 1
+  },
+  {
+   "text": "has been broken.",
+   "t0": 60.183,
+   "t1": 61.175,
+   "sent": 14,
+   "idx": 2
+  },
+  {
+   "text": "He wakes up",
+   "t0": 61.358,
+   "t1": 62.272,
+   "sent": 15,
+   "idx": 0
+  },
+  {
+   "text": "to see his",
+   "t0": 62.355,
+   "t1": 63.02,
+   "sent": 15,
+   "idx": 1
+  },
+  {
+   "text": "best friend in",
+   "t0": 63.103,
+   "t1": 63.768,
+   "sent": 15,
+   "idx": 2
+  },
+  {
+   "text": "the doorway,",
+   "t0": 63.851,
+   "t1": 64.515,
+   "sent": 15,
+   "idx": 3
+  },
+  {
+   "text": "with armed men",
+   "t0": 64.599,
+   "t1": 65.513,
+   "sent": 15,
+   "idx": 4
+  },
+  {
+   "text": "behind him.",
+   "t0": 65.596,
+   "t1": 66.26,
+   "sent": 15,
+   "idx": 5
+  },
+  {
+   "text": "By morning,",
+   "t0": 66.444,
+   "t1": 67.004,
+   "sent": 16,
+   "idx": 0
+  },
+  {
+   "text": "the stable boy",
+   "t0": 67.087,
+   "t1": 67.861,
+   "sent": 16,
+   "idx": 1
+  },
+  {
+   "text": "from the provinces",
+   "t0": 67.945,
+   "t1": 68.933,
+   "sent": 16,
+   "idx": 2
+  },
+  {
+   "text": "is the only",
+   "t0": 69.017,
+   "t1": 69.791,
+   "sent": 16,
+   "idx": 3
+  },
+  {
+   "text": "emperor of Rome.",
+   "t0": 69.874,
+   "t1": 71.077,
+   "sent": 16,
+   "idx": 4
+  },
+  {
+   "text": "His family rules",
+   "t0": 71.261,
+   "t1": 72.373,
+   "sent": 17,
+   "idx": 0
+  },
+  {
+   "text": "the empire for",
+   "t0": 72.456,
+   "t1": 73.369,
+   "sent": 17,
+   "idx": 1
+  },
+  {
+   "text": "the next",
+   "t0": 73.453,
+   "t1": 73.768,
+   "sent": 17,
+   "idx": 2
+  },
+  {
+   "text": "189 years.",
+   "t0": 73.851,
+   "t1": 76.06,
+   "sent": 17,
+   "idx": 3
+  }
+ ],
+ "tempo": 1.041969596827495
+}
