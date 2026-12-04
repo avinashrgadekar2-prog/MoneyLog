@@ -130,34 +130,45 @@ def scene4(pose):      # WS, mountain of gold coins at sunset, tiny figure (pull
     a.text(540, 330, '$$$,$$$,$$$', 92, PAL['gold'], stroke=8)
     return a.done()
 SCENES = [scene1, scene3, scene4]
-print('drawing scenes'); ART = [[f(p) for p in range(4)] for f in SCENES]
+import art
+from multiprocessing import Pool
+def _r(ij): return art.SCENES[ij[0]](ij[1])
+print('drawing scenes')
+_cache = os.path.join(OUT, 'art_cache.npy')
+if os.path.exists(_cache) and os.path.getmtime(_cache) > os.path.getmtime(os.path.join(OUT, 'art.py')):
+    _all = list(np.load(_cache))
+else:
+    with Pool(4) as _p: _all = _p.map(_r, [(i, p) for i in range(3) for p in range(4)])
+    np.save(_cache, np.stack(_all))
+ART = [_all[i*4:(i+1)*4] for i in range(3)]
 # ---------- edit plan (measured: first shot longest; CUT/WHIP/ZOOM mix; push-in 52% / pull-out 33%) ----------
 SHOTS = [dict(a=0, b=68, sc=0), dict(a=68, b=136, sc=1), dict(a=136, b=240, sc=2)]
 TR = {68: ('WHIP', 5, 'left'), 136: ('CUT', 1, None)}
 def ease(x): return x*x*(3-2*x)
 def cam(f):
-    if f >= 226: return cam_(225)          # final hold: last ~0.6 s static (measured static frames 8.7%, motion drops in the last 10%)
+    if f >= 223: return cam_(222)          # final hold: last ~0.6 s static (measured static frames 8.7%, motion drops in the last 10%)
     return cam_(f)
 def cam_(f):
     """(scene, scale, cx, cy) in design coords. Crash zoom = >=3 frames each scaling >=4%. Constant drift: measured static frames only 8.7%."""
     if f < 68:                       # shot 1: push-in 1.00->1.30 + drift; crash zoom onto the pizza boxes on 'for two pizzas' (f 40-49)
-        s = 1.0 + 0.45*ease(min(f, 40)/40)**0.7; cx, cy = 760 - 10.0*min(f, 40) + 25*math.sin(f/3.5), 1080 - 3*min(f, 40)
+        if f < 20: s = 2.1*(1.0/2.1)**(f/20); cx, cy = 540, 560 + 400*f/20 + 30*math.sin(f/2)   # open on his face, fast pull-out reveal (<4%/frame: not a crash zoom)
+        else: s = 1.0 + 0.45*ease((min(f, 40)-20)/20)**0.8; cx = 540 - 4*(f-20); cy = 960 + 7*(f-20)   # fast opening move (measured hook motion 4.4 vs 3.4 average)
         if f >= 40:
-            e = ease(min(1, (f-40)/9)); s = 1.45*(1 + 0.30*e) + 0.012*(f-49 if f > 49 else 0); cx = 360 + 450*e + 6.0*max(0, f-49) + 20*math.sin(f/3); cy = 960 + 250*e
+            e = ease(min(1, (f-40)/9)); s = 1.45*(1 + 0.30*e) + 0.012*(f-49 if f > 49 else 0); cx = 460 + 350*e + 6.0*max(0, f-49) + 20*math.sin(f/3); cy = 1100 + 300*e
         return 0, s, cx, cy
     if f < 136:                      # shot 2: whip landing, push-in + tilt down the receipt, crash in on '41 dollars' (f 103-111)
-        t = f-68; s = 1.25 + 0.010*t; cx, cy = 540, 640 + 7*min(t, 35)
+        t = f-68; s = 1.25 + 0.006*t; cx, cy = 540 + 8*math.sin(t/5), 760 + 3.6*min(t, 35)
         if f >= 103:
-            e = ease(min(1, (f-103)/8)); s *= 1 + 0.6*e; cx = 540 + 150*e; cy = 885 + 80*e + 2.5*max(0, f-111)
+            e = ease(min(1, (f-103)/8)); s *= 1 + 0.6*e; cx = 540 + 150*e; cy = 886 + 80*e + 0.8*max(0, f-111)
         return 1, s, cx, cy
-    t = f-136; s = 1.45 - 0.30*ease(min(1, t/12)) + 0.004*t; cy = 1250 - 5*min(t, 53)     # shot 3: reveal + tilt up the coin mountain; crash in on 'hundreds of millions' (f 189-198)
+    t = f-136; s = 1.95 - 0.82*ease(min(1, t/14)) + 0.003*t; cy = 1250 - 4.5*min(t, 14) - 2.2*max(0, min(t, 53)-14)     # shot 3: reveal + tilt up the coin mountain; crash in on 'hundreds of millions' (f 189-198)
     if f >= 189:
-        e = ease(min(1, (f-189)/9)); s *= 1 + 0.7*e; cy = 985 - 360*e - 3*max(0, f-198)
+        e = ease(min(1, (f-189)/9)); s *= (1 + 0.7*e)*(1 + 0.009*max(0, f-198)); cy = 1101 - 476*e - 5*max(0, f-198)
     return 2, s, 540 + 40*math.sin(f/9), cy
-COIN_R = rng.uniform(26, 48, 40); COIN_X = rng.uniform(0, W, 40); COIN_V = rng.uniform(22, 42, 40); COIN_P = rng.uniform(0, H, 40)
+COIN_R = rng.uniform(26, 52, 60); COIN_X = rng.uniform(0, W, 60); COIN_V = rng.uniform(34, 64, 60); COIN_P = rng.uniform(0, H, 60)
 def coins_fall(img, f, n, f0):
     """animated on twos: coins raining through frame (subject motion; measured local motion ~3 px/frame at 270x480)"""
-    ff = (f//2)*2 - f0
+    ff = f - f0
     for i in range(n):
         y = (COIN_P[i] + COIN_V[i]*ff) % (H + 200) - 100; x = COIN_X[i] + 30*math.sin(ff/7 + i); r = int(COIN_R[i]); sq = abs(math.cos(ff/5 + i))*0.8 + 0.2
         cv2.ellipse(img, (int(x), int(y)), (r, max(3, int(r*sq))), (i*23) % 180, 0, 360, (92, 172, 224), -1, cv2.LINE_AA)
@@ -174,7 +185,8 @@ def grade(img):
     lab[..., 0] = 128 + (lab[..., 0] - 128)*1.18; lab[..., 1:] = 128 + (lab[..., 1:] - 128)*1.12
     lab[..., 2] += (-7*(1-L)**2 + 5*L**2); lab[..., 1] += 4*L**2
     out = cv2.cvtColor(np.clip(lab, 0, 255).astype(np.uint8), cv2.COLOR_LAB2BGR).astype(np.float32) * VIG
-    out += rng.normal(0, 5.0, (H, W, 1)).astype(np.float32)
+    out = cv2.GaussianBlur(out, (0, 0), 1.0)                                     # soften ink edges (measured sharpness 1216 vs 2687)
+    out += rng.normal(0, 3.0, (H, W, 1)).astype(np.float32) + rng.normal(0, 1.6, (H, W, 3)).astype(np.float32)   # luma + colour grain
     return np.clip(out, 0, 255).astype(np.uint8)
 # ---------- narration + captions (measured: 158 wpm, 2-3 words/caption, first caption 0.083 s, centre y 80%) ----------
 CAPS = [['He pays', '10,000 bitcoin', 'for two pizzas.'], ['In 2010,', "that's about", '41 dollars.'], ['But today,', 'those same two pizzas', 'are worth', 'hundreds of millions.']]
@@ -217,7 +229,7 @@ def caption(img, f):
 # ---------- render ----------
 os.makedirs(f'{OUT}/frames', exist_ok=True)
 for f in range(N):
-    pose = ((min(f, 225))//2) % 4                                                              # drawn animation on twos
+    pose = ((min(f, 222))//2) % 4                                                              # drawn animation on twos
     sc, s, cx, cy = cam(f); img = render_cam(sc, s, cx, cy, pose)
     for tf, (kind, L_, dirn) in TR.items():
         if kind == 'WHIP' and tf-3 <= f < tf+2:                                    # 5-frame whip, camera moves left -> image flows right
@@ -231,8 +243,8 @@ for f in range(N):
             acc = img.astype(np.float32)
             for j in range(1, 6): acc += cv2.resize(img, None, fx=1+0.025*j, fy=1+0.025*j)[int(H*0.0125*j):int(H*0.0125*j)+H, int(W*0.0125*j):int(W*0.0125*j)+W].astype(np.float32)
             img = (acc/6).astype(np.uint8)
-    if 68 <= f < 136 and f >= 103: img = coins_fall(img, f, 14, 103)            # coins burst when the $41 lands
-    if f >= 136: img = coins_fall(img, min(f, 225), 26, 136)                               # coins rain over the mountain
+    if 68 <= f < 136 and f >= 103: img = coins_fall(img, f, 5, 103)            # coins burst when the $41 lands
+    if f >= 136: img = coins_fall(img, min(f, 222), int(np.interp(f, [136, 150, 175, 189, 200, 226], [50, 40, 6, 6, 40, 40])), 136)                               # coins rain over the mountain
     img = caption(grade(img), f)
     cv2.imwrite(f'{OUT}/frames/{f:04d}.png', img)
 print('frames done')

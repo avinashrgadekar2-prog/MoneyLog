@@ -2,6 +2,17 @@
 
 `test10.mp4`: 1080x1920, 24 fps, 10.0 s, 3.7 Mbps. Everything in it is original: the art is drawn in code, and the script and sound were made for this test.
 
+**Art (version 2, `art.py`)**: drawn in code with an ink-and-texture toolkit modelled on traits seen in the source frames:
+- Thin, tapered dark-plum ink lines, also used inside shapes (brows, lids, lash ticks, wrinkles, hatching).
+- Flat fills with airbrushed light and a saturated rim light.
+- Dry-brush stipple in patches.
+- Light flecks on dark cloth.
+- Paper grain.
+- Soft-focus painterly backgrounds behind sharp foregrounds.
+- Animation on twos with line boil.
+
+The detail measures moved toward the originals (table at the end of `measured_vs_target.md`). Distinct colours per frame are still about 20% below the originals.
+
 **Story**: Bitcoin Pizza Day. On 22 May 2010, 10,000 BTC paid for two pizzas, worth about $41 at the time. Check the current value before publishing.
 
 **Narration**: a placeholder voice, the offline Flite text-to-speech built into ffmpeg. Swap in a real voice-over; the caption timings in `captions.json` assume speech at 158 words per minute.
@@ -28,4 +39,4 @@ All 28 checked metrics fall inside the p10–p90 range of the 17 videos. See [me
 ```
 python3 make.py
 ```
-Then run `tools/frames.py`, `tools/look.py` and `tools/camera.py` on `test10.mp4`, followed by `python3 compare.py`.
+`art.py` draws the scenes, cached in `art_cache.npy`. Then run `tools/frames.py`, `tools/look.py` and `tools/camera.py` on `test10.mp4`, followed by `python3 compare.py`.
